@@ -1,0 +1,129 @@
+name: Channel Publish (Reel + Story + Short)
+
+# How to use: push a branch named publish/<slug> that adds
+#   inbox/<slug>/video.mp4
+#   inbox/<slug>/post.json   (channel, caption, youtube_title, youtube_description, targets)
+# The video never lands on main. After posting, the result is saved to
+# data/publish_results/<slug>.json on main and the publish/<slug> branch is deleted.
+
+on:
+  push:
+    branches: ["publish/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: channel-publish-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    outputs:
+      slug: ${{ steps.read.outputs.slug }}
+      channel: ${{ steps.read.outputs.channel }}
+      environment: ${{ steps.read.outputs.environment }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: read
+        shell: bash
+        run: |
+          set -euo pipefail
+          slug="${GITHUB_REF_NAME#publish/}"
+          test -f "inbox/$slug/video.mp4" || { echo "inbox/$slug/video.mp4 missing"; exit 1; }
+          test -f "inbox/$slug/post.json" || { echo "inbox/$slug/post.json missing"; exit 1; }
+          python3 - "$slug" <<'PY' >> "$GITHUB_OUTPUT"
+          import json, sys
+          slug = sys.argv[1]
+          post = json.load(open(f"inbox/{slug}/post.json"))
+          channels = json.load(open("config/publish_channels.json"))["channels"]
+          ch = post["channel"]
+          if ch not in channels:
+              raise SystemExit(f"Unknown channel {ch}")
+          print(f"slug={slug}")
+          print(f"channel={ch}")
+          print(f"environment={channels[ch].get('environment', '')}")
+          PY
+
+  # Channel with its own GitHub Environment (normal case)
+  publish-env:
+    needs: prepare
+    if: needs.prepare.outputs.environment != ''
+    runs-on: ubuntu-24.04
+    environment: ${{ needs.prepare.outputs.environment }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - run: pip install -q boto3 requests google-api-python-client google-auth
+      - name: Publish
+        env:
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: python publish_channel.py "inbox/${{ needs.prepare.outputs.slug }}" --result result.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: result, path: result.json, if-no-files-found: ignore }
+
+  # Channel without its own Environment yet (uses repo-level secrets)
+  publish-repo:
+    needs: prepare
+    if: needs.prepare.outputs.environment == ''
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - run: pip install -q boto3 requests google-api-python-client google-auth
+      - name: Publish
+        env:
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: python publish_channel.py "inbox/${{ needs.prepare.outputs.slug }}" --result result.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: result, path: result.json, if-no-files-found: ignore }
+
+  record:
+    needs: [prepare, publish-env, publish-repo]
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { name: result, path: incoming }
+      - name: Save result on main and delete the publish branch
+        shell: bash
+        run: |
+          set -uo pipefail
+          slug="${{ needs.prepare.outputs.slug }}"
+          mkdir -p data/publish_results
+          if [ -f incoming/result.json ]; then
+            cp incoming/result.json "data/publish_results/$slug.json"
+            { echo '## Publish result'; echo '```json'; cat incoming/result.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo '{"slug":"'"$slug"'","error":"publish job crashed; see Actions log"}' > "data/publish_results/$slug.json"
+          fi
+          git config user.name "property-social-bot"
+          git config user.email "actions@github.com"
+          git add "data/publish_results/$slug.json"
+          git commit -m "Channel publish result: $slug [automated]" || true
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin main && break; sleep 5; done
+          git push origin --delete "publish/$slug" || true

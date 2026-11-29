@@ -1,0 +1,15 @@
+{
+  "_help": "One entry per property channel. No secrets here. 'environment' is the GitHub Environment that holds this channel's tokens (empty = use the repo-level secrets). Publishing is refused unless the token's Instagram username / YouTube channel id match the values below.",
+  "channels": {
+    "smartbuycart7": {
+      "label": "SmartBuyCart7 (Coimbatore Veedu Builders)",
+      "environment": "",
+      "instagram_username": "smartbuycart7",
+      "youtube_channel_id": "",
+      "brand_line": "Coimbatore Veedu Builders | Olive Tree Realty",
+      "phone": "7845844721",
+      "caption_language": "Thanglish (Tamil in English letters) + English",
+      "focus": "Plots, villas and independent houses around Coimbatore"
+    }
+  }
+}
