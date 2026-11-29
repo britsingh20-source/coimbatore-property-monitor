@@ -1,0 +1,32 @@
+{
+  "account": "smartbuycart7",
+  "reel": {
+    "creation_id": "17910196659599708",
+    "media_id": "17933954859431759",
+    "processing": {
+      "id": "17910196659599708",
+      "status": "Finished: Media has been uploaded and it is ready to be published.",
+      "status_code": "FINISHED"
+    },
+    "verification": {
+      "id": "17933954859431759",
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgTvFpdxZ8o/",
+      "timestamp": "2026-11-29T02:16:43+0000"
+    },
+    "channel": "real_estate"
+  },
+  "story": {
+    "creation_id": "17910196704599708",
+    "media_id": "18394024369235973",
+    "verification": {
+      "id": "18394024369235973",
+      "media_product_type": "STORY",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/stories/smartbuycart7/4040780657256061529",
+      "timestamp": "2026-11-29T02:17:18+0000"
+    }
+  },
+  "errors": {}
+}
