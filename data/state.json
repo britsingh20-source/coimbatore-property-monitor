@@ -5,7 +5,7 @@
       "gemini-3.5-flash-lite": {
         "budget_day": "2026-11-29",
         "last_error": "Property video analysis HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
-        "requests": 2
+        "requests": 4
       },
       "gemini-3.6-flash": {
         "blocked_reason": "provider_unavailable",
@@ -623,6 +623,12 @@
       "attempts": 0,
       "first_seen_at": "2026-11-01T16:03:31.433920+00:00",
       "next_retry_at": "2026-11-01T16:03:31.433920+00:00",
+      "status": "discovered"
+    },
+    "26pWFZo11cA": {
+      "attempts": 0,
+      "first_seen_at": "2026-11-29T12:40:50.026088+00:00",
+      "next_retry_at": "2026-11-29T12:40:50.026088+00:00",
       "status": "discovered"
     },
     "2BBpJBvoFFk": {
@@ -3534,6 +3540,14 @@
       "next_retry_at": "2026-10-26T12:58:06.522779+00:00",
       "status": "discovered"
     },
+    "HFXip9M2GYo": {
+      "attempts": 0,
+      "completed_at": "2026-11-29T12:41:10.156548+00:00",
+      "first_seen_at": "2026-11-29T12:40:50.026088+00:00",
+      "last_error": "",
+      "next_retry_at": "2026-11-29T12:40:50.026088+00:00",
+      "status": "video_queued"
+    },
     "HKnOP11ddQU": {
       "attempts": 0,
       "first_seen_at": "2026-10-28T05:39:36.117079+00:00",
@@ -6248,6 +6262,12 @@
       "last_error": "Error code: 503 - {'error': {'message': 'gemini-3.6-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.', 'code': 'service_unavailable'}}",
       "next_retry_at": "2026-11-03T11:31:58.102580+00:00",
       "status": "retry_pending"
+    },
+    "VDsQmZWae14": {
+      "attempts": 0,
+      "first_seen_at": "2026-11-29T12:40:50.026088+00:00",
+      "next_retry_at": "2026-11-29T12:40:50.026088+00:00",
+      "status": "discovered"
     },
     "VGow3nawwPM": {
       "attempts": 0,
@@ -11957,9 +11977,11 @@
     },
     "x5IOD0rSQKM": {
       "attempts": 0,
+      "completed_at": "2026-11-29T12:41:16.264866+00:00",
       "first_seen_at": "2026-11-29T08:43:30.159182+00:00",
+      "last_error": "",
       "next_retry_at": "2026-11-29T08:43:30.159182+00:00",
-      "status": "discovered"
+      "status": "video_queued"
     },
     "x5iNIB1_c8Q": {
       "attempts": 0,
