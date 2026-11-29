@@ -261,4 +261,14 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    import traceback
+
+    try:
+        main()
+    except BaseException as exc:  # always leave a readable result for the record job
+        if isinstance(exc, SystemExit) and exc.code in (0, None):
+            raise
+        out = sys.argv[sys.argv.index("--result") + 1] if "--result" in sys.argv else "result.json"
+        Path(out).write_text(json.dumps({"crash": str(exc), "trace": traceback.format_exc()[-1500:]}, indent=2), encoding="utf-8")
+        raise
