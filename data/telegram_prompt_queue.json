@@ -3212,6 +3212,18 @@
       "uploaded_at": "2026-11-28T15:24:46.668984+00:00",
       "video_id": "pDl2obfw0ig",
       "prompt_deleted_at": "2026-11-28T15:27:26.093271+00:00"
+    },
+    {
+      "video_id": "NlmqKF-vKis",
+      "sent_at": "2026-11-29T00:36:27.994933+00:00",
+      "status": "pending_mobile_upload",
+      "prompt_message_id": 1545
+    },
+    {
+      "video_id": "WdCXHNS0A8Q",
+      "sent_at": "2026-11-29T00:36:39.150932+00:00",
+      "status": "pending_mobile_upload",
+      "prompt_message_id": 1547
     }
   ]
 }
