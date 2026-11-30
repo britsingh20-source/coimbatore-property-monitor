@@ -5,7 +5,7 @@
       "gemini-3.5-flash-lite": {
         "budget_day": "2026-11-30",
         "last_error": "Property video analysis HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
-        "requests": 2
+        "requests": 4
       },
       "gemini-3.6-flash": {
         "blocked_reason": "provider_unavailable",
@@ -659,6 +659,12 @@
       "next_retry_at": "2026-08-04T21:03:07.993508+00:00",
       "status": "video_queued"
     },
+    "2Hp0C3CIcdk": {
+      "attempts": 0,
+      "first_seen_at": "2026-11-30T14:32:05.190466+00:00",
+      "next_retry_at": "2026-11-30T14:32:05.190466+00:00",
+      "status": "discovered"
+    },
     "2Hv1Mh__OUE": {
       "attempts": 0,
       "completed_at": "2026-11-26T15:11:12.104945+00:00",
@@ -970,6 +976,12 @@
       "next_retry_at": "2026-11-12T18:53:49.558942+00:00",
       "status": "discovered"
     },
+    "4OhzNXf5-Y4": {
+      "attempts": 0,
+      "first_seen_at": "2026-11-30T14:32:05.190466+00:00",
+      "next_retry_at": "2026-11-30T14:32:05.190466+00:00",
+      "status": "discovered"
+    },
     "4QM0yDap_Gw": {
       "attempts": 1,
       "completed_at": "2026-08-06T04:19:52.075129+00:00",
@@ -1174,6 +1186,12 @@
       "last_error": "",
       "next_retry_at": "2026-09-13T05:46:39.257185+00:00",
       "status": "video_queued"
+    },
+    "5_KpfHveW6E": {
+      "attempts": 0,
+      "first_seen_at": "2026-11-30T14:32:05.190466+00:00",
+      "next_retry_at": "2026-11-30T14:32:05.190466+00:00",
+      "status": "discovered"
     },
     "5bdsIsL7n9k": {
       "attempts": 0,
@@ -2560,6 +2578,12 @@
       "next_retry_at": "2026-10-17T01:18:40.321029+00:00",
       "status": "discovered"
     },
+    "C4nk6YcIHMM": {
+      "attempts": 0,
+      "first_seen_at": "2026-11-30T14:32:05.190466+00:00",
+      "next_retry_at": "2026-11-30T14:32:05.190466+00:00",
+      "status": "discovered"
+    },
     "C5ADZtuSl3k": {
       "attempts": 0,
       "first_seen_at": "2026-10-01T11:50:29.430555+00:00",
@@ -3095,6 +3119,14 @@
       "first_seen_at": "2026-08-31T07:42:43.734990+00:00",
       "last_error": "",
       "next_retry_at": "2026-08-31T07:42:43.734990+00:00",
+      "status": "video_queued"
+    },
+    "EisGGCShZrU": {
+      "attempts": 0,
+      "completed_at": "2026-11-30T14:32:16.596709+00:00",
+      "first_seen_at": "2026-11-30T14:32:05.190466+00:00",
+      "last_error": "",
+      "next_retry_at": "2026-11-30T14:32:05.190466+00:00",
       "status": "video_queued"
     },
     "EnxsPq4Q2kM": {
@@ -3754,6 +3786,12 @@
       "last_error": "",
       "next_retry_at": "2026-08-04T21:03:07.993508+00:00",
       "status": "video_queued"
+    },
+    "IPEv1TnwtAs": {
+      "attempts": 0,
+      "first_seen_at": "2026-11-30T14:32:05.190466+00:00",
+      "next_retry_at": "2026-11-30T14:32:05.190466+00:00",
+      "status": "discovered"
     },
     "ITba_KyfVHY": {
       "attempts": 3,
@@ -6471,6 +6509,14 @@
       "first_seen_at": "2026-11-25T12:49:51.641326+00:00",
       "last_error": "",
       "next_retry_at": "2026-11-25T12:49:51.641326+00:00",
+      "status": "video_queued"
+    },
+    "W8ix0r-S-Jc": {
+      "attempts": 0,
+      "completed_at": "2026-11-30T14:32:10.355844+00:00",
+      "first_seen_at": "2026-11-30T14:32:05.190466+00:00",
+      "last_error": "",
+      "next_retry_at": "2026-11-30T14:32:05.190466+00:00",
       "status": "video_queued"
     },
     "WAtFGxONo3Y": {
@@ -11261,6 +11307,12 @@
       "next_retry_at": "2026-11-03T17:50:40.006921+00:00",
       "status": "discovered"
     },
+    "skJeYspXTRg": {
+      "attempts": 0,
+      "first_seen_at": "2026-11-30T14:32:05.190466+00:00",
+      "next_retry_at": "2026-11-30T14:32:05.190466+00:00",
+      "status": "discovered"
+    },
     "soHixizrisY": {
       "attempts": 0,
       "first_seen_at": "2026-10-18T14:53:30.226055+00:00",
@@ -11916,6 +11968,12 @@
       "last_error": "Error code: 429 - {'error': {'message': 'Your project has exceeded a quota. See https://ai.dev/rate-limit to manage your rate limits.', 'code': 'too_many_requests'}}",
       "next_retry_at": "2026-10-12T18:12:05.775660+00:00",
       "status": "retry_pending"
+    },
+    "wGMq89HhNmg": {
+      "attempts": 0,
+      "first_seen_at": "2026-11-30T14:32:05.190466+00:00",
+      "next_retry_at": "2026-11-30T14:32:05.190466+00:00",
+      "status": "discovered"
     },
     "wHPLDxMJbpA": {
       "attempts": 0,
