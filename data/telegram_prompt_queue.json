@@ -2807,10 +2807,11 @@
       "prompt_message_id": 1209,
       "r2_key": "social-ready/lTm_inciGAM.mp4",
       "sent_at": "2026-11-18T21:26:32.742140+00:00",
-      "status": "assigned_to_r2_upload",
+      "status": "published",
       "telegram_file_unique_id": "AgAD7yAAAjg28Fc",
       "uploaded_at": "2026-11-19T07:14:05.377939+00:00",
-      "video_id": "lTm_inciGAM"
+      "video_id": "lTm_inciGAM",
+      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
     },
     {
       "prompt_message_id": 1215,
