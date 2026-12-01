@@ -3762,8 +3762,54 @@
           "status": "published"
         },
         "youtube_short": {
-          "error": "('invalid_client: The provided client secret is invalid.', {'error': 'invalid_client', 'error_description': 'The provided client secret is invalid.'})",
-          "status": "credential_blocked"
+          "result": {
+            "snippet": {
+              "categoryId": "22",
+              "channelId": "UCeqXbvH1X-ADM3D59iK1L-A",
+              "channelTitle": "Smart buy cart",
+              "description": "₹1.05 Crore 3BHK BHK Independent House in Pannimadai, Thudiyalur, Coimbatore. Watch the complete property walkthrough.\n\n📍 Location: Pannimadai, Thudiyalur, Coimbatore\n🏡 Property: 3BHK BHK Independent House\n💰 Price: ₹1.05 Crore\n🏗️ Built-up: 2000 sq ft\n🧭 Facing: North\n🚗 Parking: Covered car parking\n\nFor complete details and a site visit, call 9003787621.\nProperty information is based on the source listing. Verify availability, documents, dimensions and price before purchase.\n\n#Shorts #PannimadaiProperty #CoimbatoreProperty #CoimbatoreRealEstate",
+              "liveBroadcastContent": "none",
+              "localized": {
+                "description": "₹1.05 Crore 3BHK BHK Independent House in Pannimadai, Thudiyalur, Coimbatore. Watch the complete property walkthrough.\n\n📍 Location: Pannimadai, Thudiyalur, Coimbatore\n🏡 Property: 3BHK BHK Independent House\n💰 Price: ₹1.05 Crore\n🏗️ Built-up: 2000 sq ft\n🧭 Facing: North\n🚗 Parking: Covered car parking\n\nFor complete details and a site visit, call 9003787621.\nProperty information is based on the source listing. Verify availability, documents, dimensions and price before purchase.\n\n#Shorts #PannimadaiProperty #CoimbatoreProperty #CoimbatoreRealEstate",
+                "title": "₹1.05 Crore 3BHK BHK Independent House in Pannimadai, Thudiyalur, Coimbatore | Site Visit 9003787621"
+              },
+              "publishedAt": "2026-12-01T12:21:42Z",
+              "tags": [
+                "Coimbatore Property",
+                "Coimbatore Real Estate",
+                "Property For Sale",
+                "Shorts"
+              ],
+              "thumbnails": {
+                "default": {
+                  "height": 90,
+                  "url": "https://i.ytimg.com/vi/WuxxY6eZv3g/default.jpg",
+                  "width": 120
+                },
+                "high": {
+                  "height": 360,
+                  "url": "https://i.ytimg.com/vi/WuxxY6eZv3g/hqdefault.jpg",
+                  "width": 480
+                },
+                "medium": {
+                  "height": 180,
+                  "url": "https://i.ytimg.com/vi/WuxxY6eZv3g/mqdefault.jpg",
+                  "width": 320
+                }
+              },
+              "title": "₹1.05 Crore 3BHK BHK Independent House in Pannimadai, Thudiyalur, Coimbatore | Site Visit 9003787621"
+            },
+            "status": {
+              "embeddable": true,
+              "license": "youtube",
+              "privacyStatus": "public",
+              "publicStatsViewable": true,
+              "selfDeclaredMadeForKids": false,
+              "uploadStatus": "uploaded"
+            },
+            "video_id": "WuxxY6eZv3g"
+          },
+          "status": "published"
         }
       },
       "status": "ready_to_publish",
