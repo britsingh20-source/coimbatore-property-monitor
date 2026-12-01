@@ -3222,8 +3222,54 @@
           "status": "published"
         },
         "youtube_short": {
-          "error": "('invalid_client: The provided client secret is invalid.', {'error': 'invalid_client', 'error_description': 'The provided client secret is invalid.'})",
-          "status": "credential_blocked"
+          "result": {
+            "snippet": {
+              "categoryId": "22",
+              "channelId": "UCeqXbvH1X-ADM3D59iK1L-A",
+              "channelTitle": "Smart buy cart",
+              "description": "₹55 LAKHS 2 BHK Independent House in Papampatti, Coimbatore, Tamil Nadu. Watch the complete property walkthrough.\n\n📍 Location: Papampatti, Coimbatore, Tamil Nadu\n🏡 Property: 2 BHK Independent House\n💰 Price: ₹55 LAKHS\n📐 Land: 2.75 Cents\n🏗️ Built-up: 1000 Sq.ft\n🧭 Facing: East\n🛣️ Road: 30 Feet\n🚗 Parking: Covered Car Parking (10 x 17 ft)\n✅ Approval: DTCP & Plan Approved\n\nFor complete details and a site visit, call 9003787621.\nProperty information is based on the source listing. Verify availability, documents, dimensions and price before purchase.\n\n#Shorts #PapampattiProperty #CoimbatoreProperty #CoimbatoreRealEstate",
+              "liveBroadcastContent": "none",
+              "localized": {
+                "description": "₹55 LAKHS 2 BHK Independent House in Papampatti, Coimbatore, Tamil Nadu. Watch the complete property walkthrough.\n\n📍 Location: Papampatti, Coimbatore, Tamil Nadu\n🏡 Property: 2 BHK Independent House\n💰 Price: ₹55 LAKHS\n📐 Land: 2.75 Cents\n🏗️ Built-up: 1000 Sq.ft\n🧭 Facing: East\n🛣️ Road: 30 Feet\n🚗 Parking: Covered Car Parking (10 x 17 ft)\n✅ Approval: DTCP & Plan Approved\n\nFor complete details and a site visit, call 9003787621.\nProperty information is based on the source listing. Verify availability, documents, dimensions and price before purchase.\n\n#Shorts #PapampattiProperty #CoimbatoreProperty #CoimbatoreRealEstate",
+                "title": "₹55 LAKHS 2 BHK Independent House in Papampatti, Coimbatore, Tamil Nadu | Site Visit 9003787621"
+              },
+              "publishedAt": "2026-12-01T12:13:48Z",
+              "tags": [
+                "Coimbatore Property",
+                "Coimbatore Real Estate",
+                "Property For Sale",
+                "Shorts"
+              ],
+              "thumbnails": {
+                "default": {
+                  "height": 90,
+                  "url": "https://i.ytimg.com/vi/2f3TfhP8kWo/default.jpg",
+                  "width": 120
+                },
+                "high": {
+                  "height": 360,
+                  "url": "https://i.ytimg.com/vi/2f3TfhP8kWo/hqdefault.jpg",
+                  "width": 480
+                },
+                "medium": {
+                  "height": 180,
+                  "url": "https://i.ytimg.com/vi/2f3TfhP8kWo/mqdefault.jpg",
+                  "width": 320
+                }
+              },
+              "title": "₹55 LAKHS 2 BHK Independent House in Papampatti, Coimbatore, Tamil Nadu | Site Visit 9003787621"
+            },
+            "status": {
+              "embeddable": true,
+              "license": "youtube",
+              "privacyStatus": "public",
+              "publicStatsViewable": true,
+              "selfDeclaredMadeForKids": false,
+              "uploadStatus": "uploaded"
+            },
+            "video_id": "2f3TfhP8kWo"
+          },
+          "status": "published"
         }
       },
       "status": "ready_to_publish",
