@@ -3013,10 +3013,11 @@
       "prompt_message_id": 1357,
       "r2_key": "social-ready/mf9mWEbJOf8.mp4",
       "sent_at": "2026-11-23T09:01:16.766319+00:00",
-      "status": "assigned_to_r2_upload",
+      "status": "published",
       "telegram_file_unique_id": "AgADrygAAmR8IFQ",
       "uploaded_at": "2026-11-23T10:50:56.189088+00:00",
-      "video_id": "mf9mWEbJOf8"
+      "video_id": "mf9mWEbJOf8",
+      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
     },
     {
       "prompt_message_id": 1371,

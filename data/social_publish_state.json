@@ -3628,8 +3628,54 @@
           "status": "published"
         },
         "youtube_short": {
-          "error": "('invalid_client: The provided client secret is invalid.', {'error': 'invalid_client', 'error_description': 'The provided client secret is invalid.'})",
-          "status": "credential_blocked"
+          "result": {
+            "snippet": {
+              "categoryId": "22",
+              "channelId": "UCeqXbvH1X-ADM3D59iK1L-A",
+              "channelTitle": "Smart buy cart",
+              "description": "92 Lakhs 3 BHK Villa in Vadavalli, Coimbatore. Watch the complete property walkthrough.\n\n📍 Location: Vadavalli, Coimbatore\n🏡 Property: 3 BHK Villa\n💰 Price: 92 Lakhs\n📐 Land: 2.30 Cents (25'0\" x 40'0\")\n🏗️ Built-up: 1700 Sq.Ft.\n🧭 Facing: South facing site, East facing main door\n🚗 Parking: 1 Covered Car Parking\n✅ Approval: DTCP Approved\n\nFor complete details and a site visit, call 9003787621.\nProperty information is based on the source listing. Verify availability, documents, dimensions and price before purchase.\n\n#Shorts #VadavalliProperty #CoimbatoreProperty #CoimbatoreRealEstate",
+              "liveBroadcastContent": "none",
+              "localized": {
+                "description": "92 Lakhs 3 BHK Villa in Vadavalli, Coimbatore. Watch the complete property walkthrough.\n\n📍 Location: Vadavalli, Coimbatore\n🏡 Property: 3 BHK Villa\n💰 Price: 92 Lakhs\n📐 Land: 2.30 Cents (25'0\" x 40'0\")\n🏗️ Built-up: 1700 Sq.Ft.\n🧭 Facing: South facing site, East facing main door\n🚗 Parking: 1 Covered Car Parking\n✅ Approval: DTCP Approved\n\nFor complete details and a site visit, call 9003787621.\nProperty information is based on the source listing. Verify availability, documents, dimensions and price before purchase.\n\n#Shorts #VadavalliProperty #CoimbatoreProperty #CoimbatoreRealEstate",
+                "title": "92 Lakhs 3 BHK Villa in Vadavalli, Coimbatore | Site Visit 9003787621"
+              },
+              "publishedAt": "2026-12-01T12:18:59Z",
+              "tags": [
+                "Coimbatore Property",
+                "Coimbatore Real Estate",
+                "Property For Sale",
+                "Shorts"
+              ],
+              "thumbnails": {
+                "default": {
+                  "height": 90,
+                  "url": "https://i.ytimg.com/vi/pp2VxrwVRyo/default.jpg",
+                  "width": 120
+                },
+                "high": {
+                  "height": 360,
+                  "url": "https://i.ytimg.com/vi/pp2VxrwVRyo/hqdefault.jpg",
+                  "width": 480
+                },
+                "medium": {
+                  "height": 180,
+                  "url": "https://i.ytimg.com/vi/pp2VxrwVRyo/mqdefault.jpg",
+                  "width": 320
+                }
+              },
+              "title": "92 Lakhs 3 BHK Villa in Vadavalli, Coimbatore | Site Visit 9003787621"
+            },
+            "status": {
+              "embeddable": true,
+              "license": "youtube",
+              "privacyStatus": "public",
+              "publicStatsViewable": true,
+              "selfDeclaredMadeForKids": false,
+              "uploadStatus": "uploaded"
+            },
+            "video_id": "pp2VxrwVRyo"
+          },
+          "status": "published"
         }
       },
       "status": "ready_to_publish",
