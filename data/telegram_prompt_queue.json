@@ -1099,10 +1099,11 @@
       "prompt_message_id": 711,
       "r2_key": "social-ready/zclTKyhfHyE.mp4",
       "sent_at": "2026-09-19T13:05:34.247676+00:00",
-      "status": "assigned_to_r2_upload",
+      "status": "published",
       "telegram_file_unique_id": "AgADWCgAAqNDAVY",
       "uploaded_at": "2026-10-03T07:41:45.972427+00:00",
-      "video_id": "zclTKyhfHyE"
+      "video_id": "zclTKyhfHyE",
+      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
     },
     {
       "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
