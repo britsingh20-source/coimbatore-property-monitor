@@ -706,14 +706,14 @@
       "video_id": "Wk1_a_IgZQY"
     },
     {
+      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
       "prompt_message_id": 804,
       "r2_key": "social-ready/eChfOB4E7uw.mp4",
       "sent_at": "2026-09-21T01:58:03.265198+00:00",
       "status": "published",
       "telegram_file_unique_id": "AgADASIAAlFciFU",
       "uploaded_at": "2026-09-21T08:14:59.201428+00:00",
-      "video_id": "eChfOB4E7uw",
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
+      "video_id": "eChfOB4E7uw"
     },
     {
       "sent_at": "2026-09-10T22:39:50.428385+00:00",
@@ -1086,14 +1086,14 @@
       "video_id": "Xk9BaWyCghM"
     },
     {
+      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
       "prompt_message_id": 703,
       "r2_key": "social-ready/hXgwaBvJRjU.mp4",
       "sent_at": "2026-09-19T09:46:01.911573+00:00",
       "status": "published",
       "telegram_file_unique_id": "AgADhiAAAuXccFU",
       "uploaded_at": "2026-09-19T15:36:34.794448+00:00",
-      "video_id": "hXgwaBvJRjU",
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
+      "video_id": "hXgwaBvJRjU"
     },
     {
       "prompt_message_id": 711,
@@ -1261,14 +1261,14 @@
       "video_id": "VGow3nawwPM"
     },
     {
+      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
       "prompt_message_id": 892,
       "r2_key": "social-ready/ouPPfBoU6WU.mp4",
       "sent_at": "2026-09-22T22:18:02.529176+00:00",
       "status": "published",
       "telegram_file_unique_id": "AgADfSAAAlpnoFU",
       "uploaded_at": "2026-09-23T15:02:07.608736+00:00",
-      "video_id": "ouPPfBoU6WU",
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
+      "video_id": "ouPPfBoU6WU"
     },
     {
       "prompt_message_id": 897,
@@ -1295,14 +1295,14 @@
       "video_id": "kASVxzODaoU"
     },
     {
+      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
       "prompt_message_id": 958,
       "r2_key": "social-ready/gIXueoGyB5s.mp4",
       "sent_at": "2026-09-23T23:16:32.897043+00:00",
       "status": "published",
       "telegram_file_unique_id": "AgAD6CEAAlpnqFU",
       "uploaded_at": "2026-09-24T01:57:36.980002+00:00",
-      "video_id": "gIXueoGyB5s",
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
+      "video_id": "gIXueoGyB5s"
     },
     {
       "prompt_message_id": 980,
@@ -2093,14 +2093,14 @@
       "video_id": "G33iOmnTabo"
     },
     {
+      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
       "prompt_message_id": 642,
       "r2_key": "social-ready/ezmLsAuE0i0.mp4",
       "sent_at": "2026-11-01T16:53:21.201721+00:00",
       "status": "published",
       "telegram_file_unique_id": "AgADCSMAAgpvaFc",
       "uploaded_at": "2026-11-06T01:07:49.885778+00:00",
-      "video_id": "ezmLsAuE0i0",
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
+      "video_id": "ezmLsAuE0i0"
     },
     {
       "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
@@ -2279,14 +2279,14 @@
       "video_id": "az4UNCgYpAc"
     },
     {
+      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
       "prompt_message_id": 811,
       "r2_key": "social-ready/aElEVXbu_Uk.mp4",
       "sent_at": "2026-11-08T10:18:01.250023+00:00",
       "status": "published",
       "telegram_file_unique_id": "AgAD2CcAAsAvkFc",
       "uploaded_at": "2026-11-09T03:39:22.229418+00:00",
-      "video_id": "aElEVXbu_Uk",
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
+      "video_id": "aElEVXbu_Uk"
     },
     {
       "prompt_message_id": 813,
@@ -2805,14 +2805,14 @@
       "video_id": "WXGlAwWYA1M"
     },
     {
+      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
       "prompt_message_id": 1209,
       "r2_key": "social-ready/lTm_inciGAM.mp4",
       "sent_at": "2026-11-18T21:26:32.742140+00:00",
       "status": "published",
       "telegram_file_unique_id": "AgAD7yAAAjg28Fc",
       "uploaded_at": "2026-11-19T07:14:05.377939+00:00",
-      "video_id": "lTm_inciGAM",
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
+      "video_id": "lTm_inciGAM"
     },
     {
       "prompt_message_id": 1215,
@@ -2973,14 +2973,14 @@
       "video_id": "QObu-3ZZuDI"
     },
     {
+      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
       "prompt_message_id": 1332,
       "r2_key": "social-ready/_bzICupk000.mp4",
       "sent_at": "2026-11-22T11:20:09.475670+00:00",
       "status": "published",
       "telegram_file_unique_id": "AgADByUAAgqrGFQ",
       "uploaded_at": "2026-11-22T13:39:30.691057+00:00",
-      "video_id": "_bzICupk000",
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
+      "video_id": "_bzICupk000"
     },
     {
       "prompt_message_id": 1345,
@@ -3001,24 +3001,24 @@
       "video_id": "R_rw4XOY0fk"
     },
     {
+      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
       "prompt_message_id": 1355,
       "r2_key": "social-ready/g_uK2o_tBdQ.mp4",
       "sent_at": "2026-11-23T09:01:05.000641+00:00",
       "status": "published",
       "telegram_file_unique_id": "AgAD5SgAAmR8IFQ",
       "uploaded_at": "2026-11-23T11:35:40.352771+00:00",
-      "video_id": "g_uK2o_tBdQ",
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
+      "video_id": "g_uK2o_tBdQ"
     },
     {
+      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
       "prompt_message_id": 1357,
       "r2_key": "social-ready/mf9mWEbJOf8.mp4",
       "sent_at": "2026-11-23T09:01:16.766319+00:00",
       "status": "published",
       "telegram_file_unique_id": "AgADrygAAmR8IFQ",
       "uploaded_at": "2026-11-23T10:50:56.189088+00:00",
-      "video_id": "mf9mWEbJOf8",
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
+      "video_id": "mf9mWEbJOf8"
     },
     {
       "prompt_message_id": 1371,
@@ -3214,152 +3214,156 @@
       "video_id": "619cXnlfca4"
     },
     {
+      "prompt_deleted_at": "2026-11-28T15:27:26.093271+00:00",
       "prompt_message_id": 1518,
       "r2_key": "social-ready/pDl2obfw0ig.mp4",
       "sent_at": "2026-11-28T10:23:24.784613+00:00",
       "status": "published",
       "telegram_file_unique_id": "AgADqSUAAtZOWFQ",
       "uploaded_at": "2026-11-28T15:24:46.668984+00:00",
-      "video_id": "pDl2obfw0ig",
-      "prompt_deleted_at": "2026-11-28T15:27:26.093271+00:00"
+      "video_id": "pDl2obfw0ig"
     },
     {
-      "video_id": "NlmqKF-vKis",
+      "prompt_message_id": 1545,
       "sent_at": "2026-11-29T00:36:27.994933+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1545
+      "video_id": "NlmqKF-vKis"
     },
     {
-      "video_id": "WdCXHNS0A8Q",
+      "prompt_message_id": 1547,
       "sent_at": "2026-11-29T00:36:39.150932+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1547
+      "video_id": "WdCXHNS0A8Q"
     },
     {
-      "video_id": "U8-dTVutgH0",
+      "prompt_message_id": 1556,
       "sent_at": "2026-11-29T08:43:46.205529+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1556
+      "video_id": "U8-dTVutgH0"
     },
     {
-      "video_id": "XbJQhuPFJ6A",
+      "prompt_message_id": 1558,
       "sent_at": "2026-11-29T08:43:56.192355+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1558
+      "video_id": "XbJQhuPFJ6A"
     },
     {
-      "video_id": "HFXip9M2GYo",
+      "prompt_message_id": 1564,
       "sent_at": "2026-11-29T12:41:19.558151+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1564
+      "video_id": "HFXip9M2GYo"
     },
     {
-      "video_id": "x5IOD0rSQKM",
+      "prompt_message_id": 1566,
       "sent_at": "2026-11-29T12:41:33.628622+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1566
+      "video_id": "x5IOD0rSQKM"
     },
     {
-      "video_id": "5QQwDjM7NxI",
+      "prompt_message_id": 1570,
       "sent_at": "2026-11-29T20:57:51.797562+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1570
+      "video_id": "5QQwDjM7NxI"
     },
     {
-      "video_id": "LGcNpdvj4tI",
+      "prompt_message_id": 1572,
       "sent_at": "2026-11-29T20:58:02.796780+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1572
+      "video_id": "LGcNpdvj4tI"
     },
     {
-      "video_id": "-Hw9MoWvmPw",
+      "prompt_message_id": 1576,
       "sent_at": "2026-11-30T00:09:34.655212+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1576
+      "video_id": "-Hw9MoWvmPw"
     },
     {
-      "video_id": "rn_8iV9kpLQ",
+      "prompt_message_id": 1578,
       "sent_at": "2026-11-30T00:09:46.581171+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1578
+      "video_id": "rn_8iV9kpLQ"
     },
     {
-      "video_id": "TaoQIpCYQUM",
+      "prompt_message_id": 1582,
       "sent_at": "2026-11-30T02:58:58.557275+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1582
+      "video_id": "TaoQIpCYQUM"
     },
     {
-      "video_id": "Wdcq5NfXjaA",
+      "prompt_message_id": 1584,
       "sent_at": "2026-11-30T02:59:09.532810+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1584
+      "video_id": "Wdcq5NfXjaA"
     },
     {
-      "video_id": "A_TsUHVcLwg",
+      "prompt_message_id": 1588,
       "sent_at": "2026-11-30T08:15:25.665988+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1588
+      "video_id": "A_TsUHVcLwg"
     },
     {
-      "video_id": "X94XPzqd5hI",
+      "prompt_message_id": 1590,
       "sent_at": "2026-11-30T08:15:37.462276+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1590
+      "video_id": "X94XPzqd5hI"
     },
     {
-      "video_id": "EisGGCShZrU",
+      "prompt_message_id": 1594,
       "sent_at": "2026-11-30T14:32:23.742621+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1594
+      "video_id": "EisGGCShZrU"
     },
     {
-      "video_id": "2Hp0C3CIcdk",
+      "prompt_message_id": 1597,
       "sent_at": "2026-11-30T21:27:13.665648+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1597
+      "video_id": "2Hp0C3CIcdk"
     },
     {
-      "video_id": "4OhzNXf5-Y4",
+      "prompt_message_id": 1599,
       "sent_at": "2026-11-30T21:27:24.567049+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1599
+      "video_id": "4OhzNXf5-Y4"
     },
     {
-      "video_id": "C4nk6YcIHMM",
+      "prompt_message_id": 1605,
       "sent_at": "2026-12-01T05:12:35.868803+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1605
+      "video_id": "C4nk6YcIHMM"
     },
     {
-      "video_id": "q_LL8VTKn2Y",
+      "prompt_message_id": 1607,
       "sent_at": "2026-12-01T05:12:48.774198+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1607
+      "video_id": "q_LL8VTKn2Y"
     },
     {
-      "video_id": "iRJ7U35rG8U",
+      "prompt_message_id": 1611,
       "sent_at": "2026-12-01T10:52:36.296891+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1611
+      "video_id": "iRJ7U35rG8U"
     },
     {
-      "video_id": "tCJr0XmihI4",
+      "prompt_message_id": 1613,
+      "r2_key": "social-ready/tCJr0XmihI4.mp4",
       "sent_at": "2026-12-01T10:52:46.624775+00:00",
-      "status": "pending_mobile_upload",
-      "prompt_message_id": 1613
+      "status": "published",
+      "telegram_file_unique_id": "AgAD0yIAAjhTeFQ",
+      "uploaded_at": "2026-12-02T01:24:52.400227+00:00",
+      "video_id": "tCJr0XmihI4",
+      "prompt_deleted_at": "2026-12-02T01:27:54.572418+00:00"
     },
     {
-      "video_id": "Fxx7MnQQvpc",
+      "prompt_message_id": 1619,
       "sent_at": "2026-12-02T00:26:29.111295+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1619
+      "video_id": "Fxx7MnQQvpc"
     },
     {
-      "video_id": "aWPQTMfU9es",
+      "prompt_message_id": 1621,
       "sent_at": "2026-12-02T00:26:39.144501+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 1621
+      "video_id": "aWPQTMfU9es"
     }
   ]
 }
