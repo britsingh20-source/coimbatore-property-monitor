@@ -411,6 +411,14 @@
       "uploaded_at": "2026-11-25T02:55:04.046636+00:00",
       "video_id": "iPe-txZGEhk"
     },
+    "AgADMCIAAtEJgFQ": {
+      "r2_key": "social-ready/aWPQTMfU9es.mp4",
+      "size": 13995336,
+      "status": "uploaded_exact_video_id",
+      "update_id": 399222310,
+      "uploaded_at": "2026-12-02T13:37:42.748554+00:00",
+      "video_id": "aWPQTMfU9es"
+    },
     "AgADRyEAAjekgVQ": {
       "paired_at": "2026-08-27T02:20:09.758Z",
       "paired_by": "manual_recovery_reused_published_video_id",
