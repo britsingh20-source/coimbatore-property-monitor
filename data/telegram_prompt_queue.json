@@ -2255,10 +2255,11 @@
       "prompt_message_id": 794,
       "r2_key": "social-ready/q7a4VD-Cp5Q.mp4",
       "sent_at": "2026-11-08T00:00:27.612235+00:00",
-      "status": "assigned_to_r2_upload",
+      "status": "published",
       "telegram_file_unique_id": "AgADtyUAAj26gVc",
       "uploaded_at": "2026-11-08T03:00:14.439609+00:00",
-      "video_id": "q7a4VD-Cp5Q"
+      "video_id": "q7a4VD-Cp5Q",
+      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
     },
     {
       "prompt_message_id": 796,

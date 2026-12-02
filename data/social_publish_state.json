@@ -4177,8 +4177,54 @@
           "status": "published"
         },
         "youtube_short": {
-          "error": "('invalid_client: The provided client secret is invalid.', {'error': 'invalid_client', 'error_description': 'The provided client secret is invalid.'})",
-          "status": "credential_blocked"
+          "result": {
+            "snippet": {
+              "categoryId": "22",
+              "channelId": "UCeqXbvH1X-ADM3D59iK1L-A",
+              "channelTitle": "Smart buy cart",
+              "description": "3 BHK Independent House in Shanthimedu, Coimbatore. Watch the complete property walkthrough.\n\n📍 Location: Shanthimedu, Coimbatore\n🏡 Property: 3 BHK Independent House\n📐 Land: 2.25 cents\n🏗️ Built-up: 1500 sqft\n🧭 Facing: West\n🚗 Parking: 1 car parking space\n\nFor complete details and a site visit, call 9003787621.\nProperty information is based on the source listing. Verify availability, documents, dimensions and price before purchase.\n\n#Shorts #ShanthimeduProperty #CoimbatoreProperty #CoimbatoreRealEstate",
+              "liveBroadcastContent": "none",
+              "localized": {
+                "description": "3 BHK Independent House in Shanthimedu, Coimbatore. Watch the complete property walkthrough.\n\n📍 Location: Shanthimedu, Coimbatore\n🏡 Property: 3 BHK Independent House\n📐 Land: 2.25 cents\n🏗️ Built-up: 1500 sqft\n🧭 Facing: West\n🚗 Parking: 1 car parking space\n\nFor complete details and a site visit, call 9003787621.\nProperty information is based on the source listing. Verify availability, documents, dimensions and price before purchase.\n\n#Shorts #ShanthimeduProperty #CoimbatoreProperty #CoimbatoreRealEstate",
+                "title": "3 BHK Independent House in Shanthimedu, Coimbatore | Site Visit 9003787621"
+              },
+              "publishedAt": "2026-12-02T08:48:55Z",
+              "tags": [
+                "Coimbatore Property",
+                "Coimbatore Real Estate",
+                "Property For Sale",
+                "Shorts"
+              ],
+              "thumbnails": {
+                "default": {
+                  "height": 90,
+                  "url": "https://i.ytimg.com/vi/I_qRajA-0oQ/default.jpg",
+                  "width": 120
+                },
+                "high": {
+                  "height": 360,
+                  "url": "https://i.ytimg.com/vi/I_qRajA-0oQ/hqdefault.jpg",
+                  "width": 480
+                },
+                "medium": {
+                  "height": 180,
+                  "url": "https://i.ytimg.com/vi/I_qRajA-0oQ/mqdefault.jpg",
+                  "width": 320
+                }
+              },
+              "title": "3 BHK Independent House in Shanthimedu, Coimbatore | Site Visit 9003787621"
+            },
+            "status": {
+              "embeddable": true,
+              "license": "youtube",
+              "privacyStatus": "public",
+              "publicStatsViewable": true,
+              "selfDeclaredMadeForKids": false,
+              "uploadStatus": "uploaded"
+            },
+            "video_id": "I_qRajA-0oQ"
+          },
+          "status": "published"
         }
       },
       "status": "ready_to_publish",
