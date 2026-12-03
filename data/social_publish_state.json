@@ -1440,8 +1440,24 @@
       },
       "platforms": {
         "instagram_reel": {
-          "error": "real_estate: Instagram container did not finish processing: {\"id\": \"17910728664599708\", \"status\": \"In Progress: Media is still being processed.\", \"status_code\": \"IN_PROGRESS\"}",
-          "status": "failed"
+          "result": {
+            "channel": "real_estate",
+            "creation_id": "17910728976599708",
+            "media_id": "17993758196871602",
+            "processing": {
+              "id": "17910728976599708",
+              "status": "Finished: Media has been uploaded and it is ready to be published.",
+              "status_code": "FINISHED"
+            },
+            "verification": {
+              "id": "17993758196871602",
+              "media_product_type": "REELS",
+              "media_type": "VIDEO",
+              "permalink": "https://www.instagram.com/reel/DgeLyEHtJWl/",
+              "timestamp": "2026-12-03T03:39:53+0000"
+            }
+          },
+          "status": "published"
         },
         "instagram_story": {
           "result": {
