@@ -460,6 +460,14 @@
       "uploaded_at": "2026-08-26T11:01:22.046088+00:00",
       "video_id": "57gPYoNDFUU"
     },
+    "AgADUiUAAtEJiFQ": {
+      "r2_key": "social-ready/y9qFSd1yK5g.mp4",
+      "size": 14639621,
+      "status": "uploaded_exact_video_id",
+      "update_id": 399222312,
+      "uploaded_at": "2026-12-03T01:26:02.913942+00:00",
+      "video_id": "y9qFSd1yK5g"
+    },
     "AgADUyMAApfogFQ": {
       "paired_at": "2026-08-27T03:02:11.143Z",
       "paired_by": "manual_recovery_spaced_mobile_id",
