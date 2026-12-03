@@ -3387,19 +3387,22 @@
     },
     {
       "prompt_message_id": 1646,
+      "r2_key": "social-ready/NROk78CeSr8.mp4",
       "sent_at": "2026-12-02T22:06:30.962603+00:00",
-      "status": "pending_mobile_upload",
+      "status": "assigned_to_r2_upload",
+      "telegram_file_unique_id": "AgADniUAAtEJiFQ",
+      "uploaded_at": "2026-12-03T03:33:09.631004+00:00",
       "video_id": "NROk78CeSr8"
     },
     {
+      "prompt_deleted_at": "2026-12-03T01:28:15.245888+00:00",
       "prompt_message_id": 1648,
       "r2_key": "social-ready/y9qFSd1yK5g.mp4",
       "sent_at": "2026-12-02T22:06:42.130238+00:00",
       "status": "published",
       "telegram_file_unique_id": "AgADUiUAAtEJiFQ",
       "uploaded_at": "2026-12-03T01:26:02.913942+00:00",
-      "video_id": "y9qFSd1yK5g",
-      "prompt_deleted_at": "2026-12-03T01:28:15.245888+00:00"
+      "video_id": "y9qFSd1yK5g"
     }
   ]
 }

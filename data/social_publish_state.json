@@ -1422,6 +1422,124 @@
         }
       }
     },
+    "social-ready/NROk78CeSr8.mp4": {
+      "content": {
+        "caption": "🏠 ₹12.90 Lakhs per cent Residential Plot in Periyanaickenpalayam, Coimbatore\n\n📍 Location: Periyanaickenpalayam, Coimbatore\n🏡 Property: Residential Plot\n💰 Price: ₹12.90 Lakhs per cent\n📐 Land: 2.75 Cents onwards\n🧭 Facing: North and East facing available\n🛣️ Road: 33 feet\n✅ Approval: DTCP and RERA Approved\n\n📞 Site visit and complete details: 9003787621\nAvailability, measurements, documents and final price must be verified during the site visit.\n\n#PeriyanaickenpalayamProperty #CoimbatoreProperty #CoimbatoreRealEstate",
+        "hashtags": [
+          "#PeriyanaickenpalayamProperty",
+          "#CoimbatoreProperty",
+          "#CoimbatoreRealEstate"
+        ],
+        "title": "₹12.90 Lakhs per cent Residential Plot in Periyanaickenpalayam, Coimbatore | Site Visit 9003787621",
+        "youtube_description": "₹12.90 Lakhs per cent Residential Plot in Periyanaickenpalayam, Coimbatore. Watch the complete property walkthrough.\n\n📍 Location: Periyanaickenpalayam, Coimbatore\n🏡 Property: Residential Plot\n💰 Price: ₹12.90 Lakhs per cent\n📐 Land: 2.75 Cents onwards\n🧭 Facing: North and East facing available\n🛣️ Road: 33 feet\n✅ Approval: DTCP and RERA Approved\n\nFor complete details and a site visit, call 9003787621.\nProperty information is based on the source listing. Verify availability, documents, dimensions and price before purchase.\n\n#Shorts #PeriyanaickenpalayamProperty #CoimbatoreProperty #CoimbatoreRealEstate"
+      },
+      "etag": "d2eae5a3e8a542d3678703510b404235-2",
+      "match_analysis": {
+        "confidence": 1.0,
+        "method": "telegram_exact_video_id"
+      },
+      "platforms": {
+        "instagram_reel": {
+          "error": "real_estate: Instagram container did not finish processing: {\"id\": \"17910728664599708\", \"status\": \"In Progress: Media is still being processed.\", \"status_code\": \"IN_PROGRESS\"}",
+          "status": "failed"
+        },
+        "instagram_story": {
+          "result": {
+            "creation_id": "17910728949599708",
+            "media_id": "18651060154049653",
+            "processing": {
+              "id": "17910728949599708",
+              "status": "Finished: Media has been uploaded and it is ready to be published.",
+              "status_code": "FINISHED"
+            },
+            "verification": {
+              "id": "18651060154049653",
+              "media_product_type": "STORY",
+              "media_type": "VIDEO",
+              "permalink": "https://www.instagram.com/stories/smartbuycart7/4043720431319717904",
+              "timestamp": "2026-12-03T03:38:05+0000"
+            }
+          },
+          "status": "published"
+        },
+        "youtube_short": {
+          "result": {
+            "snippet": {
+              "categoryId": "22",
+              "channelId": "UCeqXbvH1X-ADM3D59iK1L-A",
+              "channelTitle": "Smart buy cart",
+              "description": "₹12.90 Lakhs per cent Residential Plot in Periyanaickenpalayam, Coimbatore. Watch the complete property walkthrough.\n\n📍 Location: Periyanaickenpalayam, Coimbatore\n🏡 Property: Residential Plot\n💰 Price: ₹12.90 Lakhs per cent\n📐 Land: 2.75 Cents onwards\n🧭 Facing: North and East facing available\n🛣️ Road: 33 feet\n✅ Approval: DTCP and RERA Approved\n\nFor complete details and a site visit, call 9003787621.\nProperty information is based on the source listing. Verify availability, documents, dimensions and price before purchase.\n\n#Shorts #PeriyanaickenpalayamProperty #CoimbatoreProperty #CoimbatoreRealEstate",
+              "liveBroadcastContent": "none",
+              "localized": {
+                "description": "₹12.90 Lakhs per cent Residential Plot in Periyanaickenpalayam, Coimbatore. Watch the complete property walkthrough.\n\n📍 Location: Periyanaickenpalayam, Coimbatore\n🏡 Property: Residential Plot\n💰 Price: ₹12.90 Lakhs per cent\n📐 Land: 2.75 Cents onwards\n🧭 Facing: North and East facing available\n🛣️ Road: 33 feet\n✅ Approval: DTCP and RERA Approved\n\nFor complete details and a site visit, call 9003787621.\nProperty information is based on the source listing. Verify availability, documents, dimensions and price before purchase.\n\n#Shorts #PeriyanaickenpalayamProperty #CoimbatoreProperty #CoimbatoreRealEstate",
+                "title": "₹12.90 Lakhs per cent Residential Plot in Periyanaickenpalayam, Coimbatore | Site Visit 9003787621"
+              },
+              "publishedAt": "2026-12-03T03:38:09Z",
+              "tags": [
+                "Coimbatore Property",
+                "Coimbatore Real Estate",
+                "Property For Sale",
+                "Shorts"
+              ],
+              "thumbnails": {
+                "default": {
+                  "height": 90,
+                  "url": "https://i.ytimg.com/vi/HiMXCOhrM9I/default.jpg",
+                  "width": 120
+                },
+                "high": {
+                  "height": 360,
+                  "url": "https://i.ytimg.com/vi/HiMXCOhrM9I/hqdefault.jpg",
+                  "width": 480
+                },
+                "medium": {
+                  "height": 180,
+                  "url": "https://i.ytimg.com/vi/HiMXCOhrM9I/mqdefault.jpg",
+                  "width": 320
+                }
+              },
+              "title": "₹12.90 Lakhs per cent Residential Plot in Periyanaickenpalayam, Coimbatore | Site Visit 9003787621"
+            },
+            "status": {
+              "embeddable": true,
+              "license": "youtube",
+              "privacyStatus": "public",
+              "publicStatsViewable": true,
+              "selfDeclaredMadeForKids": false,
+              "uploadStatus": "uploaded"
+            },
+            "video_id": "HiMXCOhrM9I"
+          },
+          "status": "published"
+        }
+      },
+      "status": "ready_to_publish",
+      "video_id": "NROk78CeSr8",
+      "youtube_media": {
+        "audio_handling": "copied_original_aac",
+        "layout": "portrait_crop",
+        "output": {
+          "audio_bit_rate": 248508,
+          "audio_channel_layout": "stereo",
+          "audio_channels": 2,
+          "audio_codec": "aac",
+          "audio_sample_rate": 48000,
+          "duration": 21.778,
+          "height": 1920,
+          "width": 1080
+        },
+        "source": {
+          "audio_bit_rate": 248483,
+          "audio_channel_layout": "stereo",
+          "audio_channels": 2,
+          "audio_codec": "aac",
+          "audio_sample_rate": 48000,
+          "duration": 21.8,
+          "height": 1280,
+          "width": 720
+        }
+      }
+    },
     "social-ready/OaoigaZDwus.mp4": {
       "content": {
         "caption": "🏠 2BHK BHK Villa in Veerapandi\n\n📍 Location: Veerapandi\n🏡 Property: 2BHK BHK Villa\n📐 Land: 3.25 Cents\n🧭 Facing: East\n🚗 Parking: Car parking portico\n\n📞 Site visit and complete details: 9003787621\nAvailability, measurements, documents and final price must be verified during the site visit.\n\n#VeerapandiProperty #CoimbatoreProperty #CoimbatoreRealEstate",
