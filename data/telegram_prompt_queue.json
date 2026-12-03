@@ -3408,6 +3408,18 @@
       "telegram_file_unique_id": "AgADUiUAAtEJiFQ",
       "uploaded_at": "2026-12-03T01:26:02.913942+00:00",
       "video_id": "y9qFSd1yK5g"
+    },
+    {
+      "video_id": "KG2r72s1010",
+      "sent_at": "2026-12-03T11:31:32.189716+00:00",
+      "status": "pending_mobile_upload",
+      "prompt_message_id": 1665
+    },
+    {
+      "video_id": "jlqHC9sVvF4",
+      "sent_at": "2026-12-03T11:31:42.586108+00:00",
+      "status": "pending_mobile_upload",
+      "prompt_message_id": 1667
     }
   ]
 }
