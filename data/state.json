@@ -3,9 +3,9 @@
     "last_alert_at": "2026-11-25T01:07:51.506507+00:00",
     "models": {
       "gemini-3.5-flash-lite": {
-        "budget_day": "2026-12-03",
+        "budget_day": "2026-12-04",
         "last_error": "Property video analysis HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
-        "requests": 6
+        "requests": 2
       },
       "gemini-3.6-flash": {
         "blocked_reason": "provider_unavailable",
@@ -2618,6 +2618,14 @@
       "next_retry_at": "2026-10-17T01:18:40.321029+00:00",
       "status": "discovered"
     },
+    "C0L7bo6nTkQ": {
+      "attempts": 0,
+      "completed_at": "2026-12-04T11:18:54.050218+00:00",
+      "first_seen_at": "2026-12-04T11:18:26.317757+00:00",
+      "last_error": "",
+      "next_retry_at": "2026-12-04T11:18:26.317757+00:00",
+      "status": "video_queued"
+    },
     "C44JvXNRWvw": {
       "attempts": 0,
       "first_seen_at": "2026-12-02T00:26:15.871401+00:00",
@@ -5097,6 +5105,14 @@
       "next_retry_at": "2026-10-10T13:39:29.990521+00:00",
       "status": "video_queued"
     },
+    "ODRJt3U1lwE": {
+      "attempts": 0,
+      "completed_at": "2026-12-04T11:18:45.635087+00:00",
+      "first_seen_at": "2026-12-04T11:18:26.317757+00:00",
+      "last_error": "",
+      "next_retry_at": "2026-12-04T11:18:26.317757+00:00",
+      "status": "video_queued"
+    },
     "OEoEzgl1Hzc": {
       "attempts": 0,
       "first_seen_at": "2026-09-20T09:59:03.454590+00:00",
@@ -5187,6 +5203,12 @@
       "last_error": "",
       "next_retry_at": "2026-10-01T13:10:37.496740+00:00",
       "status": "video_queued"
+    },
+    "Of32xGjayAA": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-04T11:18:26.317757+00:00",
+      "next_retry_at": "2026-12-04T11:18:26.317757+00:00",
+      "status": "discovered"
     },
     "OhN4bnvLpSE": {
       "attempts": 0,
@@ -6537,6 +6559,12 @@
       "attempts": 0,
       "first_seen_at": "2026-11-29T12:40:50.026088+00:00",
       "next_retry_at": "2026-11-29T12:40:50.026088+00:00",
+      "status": "discovered"
+    },
+    "VFBmXwgAmig": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-04T11:18:26.317757+00:00",
+      "next_retry_at": "2026-12-04T11:18:26.317757+00:00",
       "status": "discovered"
     },
     "VGow3nawwPM": {
