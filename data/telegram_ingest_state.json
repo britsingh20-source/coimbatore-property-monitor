@@ -961,6 +961,14 @@
       "uploaded_at": "2026-11-23T10:50:56.189088+00:00",
       "video_id": "mf9mWEbJOf8"
     },
+    "AgADsSQAAr3LmFQ": {
+      "r2_key": "social-ready/jlqHC9sVvF4.mp4",
+      "size": 14194704,
+      "status": "uploaded_exact_video_id",
+      "update_id": 399222320,
+      "uploaded_at": "2026-12-04T02:12:57.855783+00:00",
+      "video_id": "jlqHC9sVvF4"
+    },
     "AgADtSEAAmRQoVQ": {
       "paired_at": "2026-08-31T03:46:45.130495+00:00",
       "paired_by": "next_telegram_message",
