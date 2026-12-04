@@ -3434,6 +3434,12 @@
       "telegram_file_unique_id": "AgADpCQAAr3LmFQ",
       "uploaded_at": "2026-12-04T02:00:23.062980+00:00",
       "video_id": "eD_X32zDL2w"
+    },
+    {
+      "video_id": "C0L7bo6nTkQ",
+      "sent_at": "2026-12-04T11:18:56.816468+00:00",
+      "status": "pending_mobile_upload",
+      "prompt_message_id": 1688
     }
   ]
 }
