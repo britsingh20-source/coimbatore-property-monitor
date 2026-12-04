@@ -150,7 +150,8 @@
     "P27OcCWlmZM",
     "1y3ijSb_tN4",
     "czhKao5Dg9U",
-    "8ptPF43qs8s"
+    "8ptPF43qs8s",
+    "WTs8xseDnEM"
   ],
   "history": [
     {
@@ -907,6 +908,11 @@
       "video_id": "8ptPF43qs8s",
       "creator": "Ridhi Khosla Jalan",
       "url": "https://www.youtube.com/watch?v=8ptPF43qs8s"
+    },
+    {
+      "video_id": "WTs8xseDnEM",
+      "creator": "DesignCafe",
+      "url": "https://www.youtube.com/watch?v=WTs8xseDnEM"
     }
   ],
   "night_channel_cursor": 1
