@@ -154,7 +154,8 @@
     "WTs8xseDnEM",
     "F3EQJgO0mZA",
     "XujGBqkZtTg",
-    "XN_K9HUr08A"
+    "XN_K9HUr08A",
+    "BHunp2F_e9c"
   ],
   "history": [
     {
@@ -931,6 +932,11 @@
       "video_id": "XN_K9HUr08A",
       "creator": "Interior Coach",
       "url": "https://www.youtube.com/watch?v=XN_K9HUr08A"
+    },
+    {
+      "video_id": "BHunp2F_e9c",
+      "creator": "Interior Coach",
+      "url": "https://www.youtube.com/watch?v=BHunp2F_e9c"
     }
   ],
   "night_channel_cursor": 1
