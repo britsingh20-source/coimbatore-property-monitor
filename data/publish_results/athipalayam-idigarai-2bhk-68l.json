@@ -1,0 +1,24 @@
+{
+  "slug": "athipalayam-idigarai-2bhk-68l",
+  "channel": "smartbuycart7",
+  "dry_run": false,
+  "video": {
+    "width": 720,
+    "height": 1280,
+    "duration": 21.8
+  },
+  "platforms": {
+    "instagram_reel": {
+      "media_id": "18141722077735040",
+      "permalink": "https://www.instagram.com/reel/DgjVrMezRop/",
+      "type": "REELS"
+    },
+    "instagram_story": {
+      "media_id": "18132916687856635",
+      "permalink": "https://www.instagram.com/stories/smartbuycart7/4045172504770416370",
+      "type": "STORY"
+    }
+  },
+  "errors": {},
+  "instagram_account": "smartbuycart7"
+}
