@@ -153,7 +153,8 @@
     "8ptPF43qs8s",
     "WTs8xseDnEM",
     "F3EQJgO0mZA",
-    "XujGBqkZtTg"
+    "XujGBqkZtTg",
+    "XN_K9HUr08A"
   ],
   "history": [
     {
@@ -925,6 +926,11 @@
       "video_id": "XujGBqkZtTg",
       "creator": "Design.Decor.Travel.",
       "url": "https://www.youtube.com/watch?v=XujGBqkZtTg"
+    },
+    {
+      "video_id": "XN_K9HUr08A",
+      "creator": "Interior Coach",
+      "url": "https://www.youtube.com/watch?v=XN_K9HUr08A"
     }
   ],
   "night_channel_cursor": 1
