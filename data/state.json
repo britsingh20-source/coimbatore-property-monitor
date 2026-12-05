@@ -5,7 +5,7 @@
       "gemini-3.5-flash-lite": {
         "budget_day": "2026-12-05",
         "last_error": "Property video analysis HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
-        "requests": 3
+        "requests": 5
       },
       "gemini-3.6-flash": {
         "blocked_reason": "provider_unavailable",
@@ -83,6 +83,12 @@
       "last_error": "",
       "next_retry_at": "2026-11-29T08:43:30.159182+00:00",
       "status": "video_queued"
+    },
+    "-J9ZZs8Guwg": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-05T17:11:31.632808+00:00",
+      "next_retry_at": "2026-12-05T17:11:31.632808+00:00",
+      "status": "discovered"
     },
     "-JomnUd0RGg": {
       "attempts": 0,
@@ -2202,11 +2208,12 @@
     },
     "AK9xUdUM7Ds": {
       "attempts": 1,
+      "completed_at": "2026-12-05T17:11:46.116824+00:00",
       "first_seen_at": "2026-12-05T11:13:33.562134+00:00",
       "last_attempt_at": "2026-12-05T11:13:34.283456+00:00",
-      "last_error": "Property video analysis HTTP 403: The caller does not have permission",
+      "last_error": "",
       "next_retry_at": "2026-12-05T13:13:34.283470+00:00",
-      "status": "retry_pending"
+      "status": "video_queued"
     },
     "AKE_MNPvFLE": {
       "attempts": 1,
@@ -7691,6 +7698,12 @@
       "next_retry_at": "2026-08-24T08:25:18.651316+00:00",
       "status": "video_queued"
     },
+    "_XTxHUZ9Yyo": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-05T17:11:31.632808+00:00",
+      "next_retry_at": "2026-12-05T17:11:31.632808+00:00",
+      "status": "discovered"
+    },
     "_XlBaYbZqaY": {
       "attempts": 0,
       "completed_at": "2026-10-22T22:19:37.947226+00:00",
@@ -9481,6 +9494,12 @@
       "next_retry_at": "2026-08-10T15:49:39.836905+00:00",
       "status": "video_queued"
     },
+    "hwlFPfjCF6A": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-05T17:11:31.632808+00:00",
+      "next_retry_at": "2026-12-05T17:11:31.632808+00:00",
+      "status": "discovered"
+    },
     "hyyIfAy8sMA": {
       "attempts": 0,
       "first_seen_at": "2026-10-26T23:10:07.031610+00:00",
@@ -9751,9 +9770,11 @@
     },
     "jA2ScHhoibU": {
       "attempts": 0,
+      "completed_at": "2026-12-05T17:11:52.936843+00:00",
       "first_seen_at": "2026-12-05T07:41:09.622166+00:00",
+      "last_error": "",
       "next_retry_at": "2026-12-05T07:41:09.622166+00:00",
-      "status": "discovered"
+      "status": "video_queued"
     },
     "jCzI3N7Kc1k": {
       "attempts": 0,
