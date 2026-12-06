@@ -157,7 +157,8 @@
     "XN_K9HUr08A",
     "BHunp2F_e9c",
     "yIZL4jJcFHo",
-    "bCNphri4JeI"
+    "bCNphri4JeI",
+    "LaQ0HgQ3tqE"
   ],
   "history": [
     {
@@ -949,6 +950,11 @@
       "video_id": "bCNphri4JeI",
       "creator": "Ridhi Khosla Jalan",
       "url": "https://www.youtube.com/watch?v=bCNphri4JeI"
+    },
+    {
+      "video_id": "LaQ0HgQ3tqE",
+      "creator": "Interior Coach",
+      "url": "https://www.youtube.com/watch?v=LaQ0HgQ3tqE"
     }
   ],
   "night_channel_cursor": 1
