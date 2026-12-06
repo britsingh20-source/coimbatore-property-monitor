@@ -698,6 +698,14 @@
       "update_id": 789574034,
       "uploaded_at": "2026-08-23T04:52:04.830947+00:00"
     },
+    "AgADeyQAAvsnqVQ": {
+      "r2_key": "social-ready/AK9xUdUM7Ds.mp4",
+      "size": 17300541,
+      "status": "uploaded_exact_video_id",
+      "update_id": 399222324,
+      "uploaded_at": "2026-12-06T02:04:01.972731+00:00",
+      "video_id": "AK9xUdUM7Ds"
+    },
     "AgADfCcAAinL-VQ": {
       "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "manual_audio": {
