@@ -1,0 +1,75 @@
+{
+  "_help": "The 4 autopost channels, in posting rotation order. No secrets here: each *_secret value is the NAME of a GitHub secret. Phone numbers are shown on the video tags and in captions.",
+  "timezone": "Asia/Kolkata",
+  "slots": ["07:00", "10:00", "13:00", "18:00", "20:00", "21:30"],
+  "late_window_minutes": 150,
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": "",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.45,
+    "similarity_boost": 0.85,
+    "style": 0.35,
+    "speed": 1.0
+  },
+  "edit": {
+    "min_slow": 1.5,
+    "max_slow": 3.5,
+    "interpolation": "mci",
+    "fps": 30,
+    "voice_start_s": 0.25,
+    "tail_s": 0.6,
+    "music_volume": 0.10
+  },
+  "disclosure": "AI visual reconstruction • Verify property during site visit.",
+  "channels": [
+    {
+      "slug": "kathavu-en",
+      "name": "Kathavu En",
+      "phone": "7708781135",
+      "phone_display": "77087 81135",
+      "colors": {"dark": "#0b1a3a", "light": "#1f3a7a", "accent": "#f6b400"},
+      "platforms": ["instagram", "facebook", "youtube"],
+      "meta_token_secret": "KATHAVU_META_TOKEN",
+      "meta_page_id_secret": "KATHAVU_PAGE_ID",
+      "ig_user_id_secret": "KATHAVU_IG_USER_ID",
+      "yt_refresh_token_secret": "KATHAVU_YT_REFRESH_TOKEN"
+    },
+    {
+      "slug": "vetri-veedu",
+      "name": "Vetri Veedu",
+      "phone": "7845844721",
+      "phone_display": "78458 44721",
+      "colors": {"dark": "#0b3d26", "light": "#1c7a4c", "accent": "#f6b400"},
+      "platforms": ["instagram", "facebook", "youtube"],
+      "meta_token_secret": "VETRI_META_TOKEN",
+      "meta_page_id_secret": "VETRI_PAGE_ID",
+      "ig_user_id_secret": "VETRI_IG_USER_ID",
+      "yt_refresh_token_secret": "VETRI_YT_REFRESH_TOKEN"
+    },
+    {
+      "slug": "veedu-vaanga",
+      "name": "Veedu Vaanga",
+      "phone": "9629627467",
+      "phone_display": "96296 27467",
+      "colors": {"dark": "#7d0a10", "light": "#d01f2a", "accent": "#f6b400"},
+      "platforms": ["instagram", "facebook", "youtube"],
+      "meta_token_secret": "VAANGA_META_TOKEN",
+      "meta_page_id_secret": "VAANGA_PAGE_ID",
+      "ig_user_id_secret": "VAANGA_IG_USER_ID",
+      "yt_refresh_token_secret": "VAANGA_YT_REFRESH_TOKEN"
+    },
+    {
+      "slug": "smartbuycart7",
+      "name": "SmartBuyCart7",
+      "phone": "9003787621",
+      "phone_display": "90037 87621",
+      "colors": {"dark": "#0a2f6e", "light": "#1565c0", "accent": "#ff9d00"},
+      "platforms": ["instagram", "facebook", "youtube"],
+      "meta_token_secret": "META_PAGE_ACCESS_TOKEN",
+      "meta_page_id_secret": "META_PAGE_ID",
+      "ig_user_id_secret": "META_IG_USER_ID",
+      "yt_refresh_token_secret": "YOUTUBE_REFRESH_TOKEN"
+    }
+  ]
+}

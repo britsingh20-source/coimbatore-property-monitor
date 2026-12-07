@@ -1,0 +1,82 @@
+name: Autopost - post approved reels on schedule
+
+# Slots (IST) live in autopost/config/channels.json: 07:00 10:00 13:00 18:00 20:00 21:30.
+# Runs every 30 min; posts only when a slot is due and unused. Manual run with force=true posts one now.
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Post the next approved reel right now"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopost-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - run: pip install -q "requests>=2.31" "boto3>=1.34" "google-api-python-client>=2.170,<3" "google-auth>=2.40,<3"
+      - name: Post if a slot is due
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          # SmartBuyCart7 (existing secrets)
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          # Kathavu En
+          KATHAVU_META_TOKEN: ${{ secrets.KATHAVU_META_TOKEN }}
+          KATHAVU_PAGE_ID: ${{ secrets.KATHAVU_PAGE_ID }}
+          KATHAVU_IG_USER_ID: ${{ secrets.KATHAVU_IG_USER_ID }}
+          KATHAVU_YT_REFRESH_TOKEN: ${{ secrets.KATHAVU_YT_REFRESH_TOKEN }}
+          # Vetri Veedu
+          VETRI_META_TOKEN: ${{ secrets.VETRI_META_TOKEN }}
+          VETRI_PAGE_ID: ${{ secrets.VETRI_PAGE_ID }}
+          VETRI_IG_USER_ID: ${{ secrets.VETRI_IG_USER_ID }}
+          VETRI_YT_REFRESH_TOKEN: ${{ secrets.VETRI_YT_REFRESH_TOKEN }}
+          # Veedu Vaanga
+          VAANGA_META_TOKEN: ${{ secrets.VAANGA_META_TOKEN }}
+          VAANGA_PAGE_ID: ${{ secrets.VAANGA_PAGE_ID }}
+          VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
+          VAANGA_YT_REFRESH_TOKEN: ${{ secrets.VAANGA_YT_REFRESH_TOKEN }}
+        run: python autopost/post.py ${{ github.event.inputs.force == 'true' && '--force' || '' }}
+      - name: Delete batch branches that are fully done
+        run: |
+          python3 - <<'PY' > done_branches.txt
+          import json, pathlib, collections
+          left = collections.defaultdict(bool)
+          for p in pathlib.Path("autopost/state/jobs").glob("*.json"):
+              s = json.loads(p.read_text())
+              b = s.get("branch")
+              if b:
+                  left[b] |= s.get("status") in {"preview_ready", "approved", "posting", "failed"}
+          print("\n".join(b for b, busy in left.items() if not busy))
+          PY
+          while read -r b; do [ -n "$b" ] && git push origin --delete "$b" 2>/dev/null && echo "deleted $b" || true; done < done_branches.txt
+      - name: Save state
+        run: |
+          git config user.name "autopost-bot"; git config user.email "actions@github.com"
+          git add autopost/state
+          git diff --cached --quiet && exit 0
+          git commit -q -m "autopost: post run [automated]"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done
+          exit 1

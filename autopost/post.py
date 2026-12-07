@@ -1,0 +1,188 @@
+"""Post the next approved reel when a time slot is due.
+
+Runs every 30 minutes from GitHub Actions. If a slot in config "slots" (IST) has passed within
+late_window_minutes and has not been used today, the oldest approved job is posted to its channel
+(Instagram Reel, Facebook Reel, YouTube Short). Results go into state/jobs/<job_id>.json and
+state/slots.json. Use --force to post one job now regardless of the clock.
+"""
+import argparse
+import json
+import sys
+import tempfile
+import time
+from datetime import datetime, timedelta
+from pathlib import Path
+
+import requests
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import IST, JOBS_DIR, STATE_DIR, channel, env, load_config, now_ist, r2_bucket, r2_client, read_json, write_json  # noqa: E402
+
+GRAPH = "https://graph.facebook.com/v26.0"
+SLOTS_PATH = STATE_DIR / "slots.json"
+
+
+def meta(resp: requests.Response) -> dict:
+    try:
+        data = resp.json()
+    except ValueError:
+        data = {"raw": resp.text[:800]}
+    if not resp.ok:
+        raise RuntimeError(f"Meta HTTP {resp.status_code}: {json.dumps(data, ensure_ascii=False)[:1200]}")
+    return data
+
+
+def post_instagram(ch: dict, url: str, caption: str) -> dict:
+    token, ig = env(ch["meta_token_secret"]), env(ch["ig_user_id_secret"])
+    c = meta(requests.post(f"{GRAPH}/{ig}/media", data={"media_type": "REELS", "video_url": url, "caption": caption,
+                                                         "share_to_feed": "true", "access_token": token}, timeout=60))
+    cid = c["id"]
+    for _ in range(40):
+        st = meta(requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": token}, timeout=30))
+        code = str(st.get("status_code", "")).upper()
+        if code == "FINISHED":
+            break
+        if code in {"ERROR", "EXPIRED"}:
+            raise RuntimeError(f"Instagram processing failed: {st}")
+        time.sleep(8)
+    else:
+        raise RuntimeError("Instagram container did not finish in time")
+    pub = meta(requests.post(f"{GRAPH}/{ig}/media_publish", data={"creation_id": cid, "access_token": token}, timeout=60))
+    mid = pub["id"]
+    link = meta(requests.get(f"{GRAPH}/{mid}", params={"fields": "permalink", "access_token": token}, timeout=30))
+    return {"media_id": mid, "url": link.get("permalink")}
+
+
+def post_facebook(ch: dict, video: Path, caption: str) -> dict:
+    token, page = env(ch["meta_token_secret"]), env(ch["meta_page_id_secret"])
+    start = meta(requests.post(f"{GRAPH}/{page}/video_reels", data={"upload_phase": "start", "access_token": token}, timeout=60))
+    with video.open("rb") as fh:
+        meta(requests.post(start["upload_url"], headers={"Authorization": f"OAuth {token}", "offset": "0",
+                                                         "file_size": str(video.stat().st_size)}, data=fh, timeout=600))
+    done = meta(requests.post(f"{GRAPH}/{page}/video_reels", data={"upload_phase": "finish", "video_id": start["video_id"],
+                                                                    "video_state": "PUBLISHED", "description": caption,
+                                                                    "access_token": token}, timeout=60))
+    if done.get("success") is not True:
+        raise RuntimeError(f"Facebook Reel not confirmed: {done}")
+    return {"video_id": start["video_id"], "url": f"https://www.facebook.com/reel/{start['video_id']}"}
+
+
+def post_youtube(ch: dict, video: Path, title: str, description: str) -> dict:
+    from google.oauth2.credentials import Credentials
+    from googleapiclient.discovery import build
+    from googleapiclient.http import MediaFileUpload
+
+    creds = Credentials(token=None, refresh_token=env(ch["yt_refresh_token_secret"]),
+                        token_uri="https://oauth2.googleapis.com/token",
+                        client_id=env("YOUTUBE_CLIENT_ID"), client_secret=env("YOUTUBE_CLIENT_SECRET"))
+    yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+    title = title.strip()
+    if "#shorts" not in title.lower() and len(title) <= 91:
+        title += " #Shorts"
+    req = yt.videos().insert(
+        part="snippet,status",
+        body={"snippet": {"title": title[:100], "description": description[:4900], "categoryId": "22",
+                          "tags": ["Coimbatore Real Estate", "Coimbatore Property", "House For Sale", "Shorts"]},
+              "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}},
+        media_body=MediaFileUpload(str(video), mimetype="video/mp4", resumable=True))
+    resp = None
+    while resp is None:
+        _, resp = req.next_chunk()
+    return {"video_id": resp["id"], "url": f"https://youtube.com/shorts/{resp['id']}"}
+
+
+def due_slot(cfg: dict, slots_state: dict, now: datetime) -> str | None:
+    today = now.strftime("%Y-%m-%d")
+    used = set(slots_state.get(today, {}))
+    window = timedelta(minutes=int(cfg.get("late_window_minutes", 150)))
+    due = None
+    for hhmm in cfg["slots"]:
+        h, m = map(int, hhmm.split(":"))
+        at = now.replace(hour=h, minute=m, second=0, microsecond=0)
+        if at <= now < at + window and hhmm not in used:
+            due = hhmm  # latest passed slot wins; earlier missed ones are dropped
+    return due
+
+
+def next_job() -> tuple[Path, dict] | None:
+    approved = []
+    for p in sorted(JOBS_DIR.glob("*.json")):
+        s = read_json(p, {})
+        if s.get("status") == "approved":
+            approved.append((s.get("approved_at") or "", s.get("job_id"), p, s))
+    if not approved:
+        return None
+    approved.sort()
+    return approved[0][2], approved[0][3]
+
+
+def publish(cfg: dict, job: dict) -> dict:
+    ch = channel(cfg, job["channel"])
+    s3, bucket = r2_client(), r2_bucket()
+    caption = job["caption"].strip()
+    if cfg.get("disclosure") and cfg["disclosure"] not in caption:
+        caption += "\n\n" + cfg["disclosure"]
+    results, errors = {}, {}
+    with tempfile.TemporaryDirectory() as td:
+        video = Path(td) / "final.mp4"
+        s3.download_file(bucket, job["r2_final"], str(video))
+        url = s3.generate_presigned_url("get_object", Params={"Bucket": bucket, "Key": job["r2_final"]}, ExpiresIn=6 * 3600)
+        steps = {
+            "instagram": lambda: post_instagram(ch, url, caption),
+            "facebook": lambda: post_facebook(ch, video, caption),
+            "youtube": lambda: post_youtube(ch, video, job.get("yt_title") or job["caption"][:90],
+                                            (job.get("yt_description") or caption) + "\n\n" + cfg.get("disclosure", "")),
+        }
+        for name in ch.get("platforms", []):
+            try:
+                results[name] = steps[name]()
+                print(f"{job['job_id']} -> {ch['slug']} {name}: {results[name]}")
+            except Exception as exc:
+                errors[name] = str(exc)[:1500]
+                print(f"{job['job_id']} -> {ch['slug']} {name} FAILED: {exc}", file=sys.stderr)
+    if results and not errors:
+        for key in (job.get("r2_clip"), job.get("r2_final")):
+            if key:
+                try:
+                    s3.delete_object(Bucket=bucket, Key=key)
+                except Exception:
+                    pass
+    return {"results": results, "errors": errors}
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--force", action="store_true", help="post the next approved job now")
+    a = ap.parse_args()
+    cfg = load_config()
+    now = now_ist()
+    slots_state = read_json(SLOTS_PATH, {})
+    slot = "manual-" + now.strftime("%H%M") if a.force else due_slot(cfg, slots_state, now)
+    if not slot:
+        print(f"{now:%Y-%m-%d %H:%M} IST: no slot due")
+        return
+    picked = next_job()
+    today = now.strftime("%Y-%m-%d")
+    if not picked:
+        slots_state.setdefault(today, {})[slot] = "empty-queue"
+        print(f"Slot {slot}: no approved video in the queue")
+    else:
+        path, job = picked
+        job["status"] = "posting"
+        write_json(path, job)
+        out = publish(cfg, job)
+        job["posted_at"] = now_ist().isoformat(timespec="seconds")
+        job["slot"] = f"{today} {slot}"
+        job["post_results"] = out["results"]
+        job["post_errors"] = out["errors"]
+        job["status"] = "posted" if out["results"] and not out["errors"] else ("partial" if out["results"] else "post_failed")
+        write_json(path, job)
+        slots_state.setdefault(today, {})[slot] = job["job_id"]
+    # keep two weeks of slot history
+    cutoff = (now - timedelta(days=14)).strftime("%Y-%m-%d")
+    slots_state = {d: v for d, v in slots_state.items() if d >= cutoff}
+    write_json(SLOTS_PATH, slots_state)
+
+
+if __name__ == "__main__":
+    main()
