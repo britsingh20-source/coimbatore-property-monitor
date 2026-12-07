@@ -36,16 +36,16 @@
       "yt_refresh_token_secret": "KATHAVU_YT_REFRESH_TOKEN"
     },
     {
-      "slug": "vetri-veedu",
-      "name": "Vetri Veedu",
+      "slug": "veeducbe7",
+      "name": "VeeduCBE7",
       "phone": "7845844721",
       "phone_display": "78458 44721",
       "colors": {"dark": "#0b3d26", "light": "#1c7a4c", "accent": "#f6b400"},
       "platforms": ["instagram", "facebook", "youtube"],
-      "meta_token_secret": "VETRI_META_TOKEN",
-      "meta_page_id_secret": "VETRI_PAGE_ID",
-      "ig_user_id_secret": "VETRI_IG_USER_ID",
-      "yt_refresh_token_secret": "VETRI_YT_REFRESH_TOKEN"
+      "meta_token_secret": "VEEDUCBE7_META_TOKEN",
+      "meta_page_id_secret": "VEEDUCBE7_PAGE_ID",
+      "ig_user_id_secret": "VEEDUCBE7_IG_USER_ID",
+      "yt_refresh_token_secret": "VEEDUCBE7_YT_REFRESH_TOKEN"
     },
     {
       "slug": "veedu-vaanga",

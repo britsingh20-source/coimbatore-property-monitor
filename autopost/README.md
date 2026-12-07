@@ -1,6 +1,6 @@
 # Autopost: 4 property channels, 6 reels a day
 
-Channels, in rotation order: **Kathavu En → Vetri Veedu → Veedu Vaanga → SmartBuyCart7**.
+Channels, in rotation order: **Kathavu En → VeeduCBE7 → Veedu Vaanga → SmartBuyCart7**.
 Slots (IST): 07:00 · 10:00 · 13:00 · 18:00 · 20:00 · 21:30. Each channel posts 1–2 times a day.
 
 ## Daily flow
@@ -44,7 +44,7 @@ Slots (IST): 07:00 · 10:00 · 13:00 · 18:00 · 20:00 · 21:30. Each channel po
 | `ELEVENLABS_API_KEY` | Voice |
 | `ELEVENLABS_VOICE_ID` | Bright's cloned voice (or put it in `config/channels.json` → `voice.voice_id`) |
 | `KATHAVU_META_TOKEN`, `KATHAVU_PAGE_ID`, `KATHAVU_IG_USER_ID`, `KATHAVU_YT_REFRESH_TOKEN` | Kathavu En |
-| `VETRI_META_TOKEN`, `VETRI_PAGE_ID`, `VETRI_IG_USER_ID`, `VETRI_YT_REFRESH_TOKEN` | Vetri Veedu |
+| `VEEDUCBE7_META_TOKEN`, `VEEDUCBE7_PAGE_ID`, `VEEDUCBE7_IG_USER_ID`, `VEEDUCBE7_YT_REFRESH_TOKEN` | VeeduCBE7 |
 | `VAANGA_META_TOKEN`, `VAANGA_PAGE_ID`, `VAANGA_IG_USER_ID`, `VAANGA_YT_REFRESH_TOKEN` | Veedu Vaanga |
 | existing `META_PAGE_ACCESS_TOKEN`, `META_PAGE_ID`, `META_IG_USER_ID`, `YOUTUBE_REFRESH_TOKEN` | SmartBuyCart7 |
 | existing `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET`, `R2_*` | shared |

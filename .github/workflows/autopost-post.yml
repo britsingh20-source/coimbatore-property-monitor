@@ -48,11 +48,11 @@ jobs:
           KATHAVU_PAGE_ID: ${{ secrets.KATHAVU_PAGE_ID }}
           KATHAVU_IG_USER_ID: ${{ secrets.KATHAVU_IG_USER_ID }}
           KATHAVU_YT_REFRESH_TOKEN: ${{ secrets.KATHAVU_YT_REFRESH_TOKEN }}
-          # Vetri Veedu
-          VETRI_META_TOKEN: ${{ secrets.VETRI_META_TOKEN }}
-          VETRI_PAGE_ID: ${{ secrets.VETRI_PAGE_ID }}
-          VETRI_IG_USER_ID: ${{ secrets.VETRI_IG_USER_ID }}
-          VETRI_YT_REFRESH_TOKEN: ${{ secrets.VETRI_YT_REFRESH_TOKEN }}
+          # VeeduCBE7
+          VEEDUCBE7_META_TOKEN: ${{ secrets.VEEDUCBE7_META_TOKEN }}
+          VEEDUCBE7_PAGE_ID: ${{ secrets.VEEDUCBE7_PAGE_ID }}
+          VEEDUCBE7_IG_USER_ID: ${{ secrets.VEEDUCBE7_IG_USER_ID }}
+          VEEDUCBE7_YT_REFRESH_TOKEN: ${{ secrets.VEEDUCBE7_YT_REFRESH_TOKEN }}
           # Veedu Vaanga
           VAANGA_META_TOKEN: ${{ secrets.VAANGA_META_TOKEN }}
           VAANGA_PAGE_ID: ${{ secrets.VAANGA_PAGE_ID }}
