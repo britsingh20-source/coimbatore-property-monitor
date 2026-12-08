@@ -74,7 +74,8 @@ def post_youtube(ch: dict, video: Path, title: str, description: str) -> dict:
 
     creds = Credentials(token=None, refresh_token=env(ch["yt_refresh_token_secret"]),
                         token_uri="https://oauth2.googleapis.com/token",
-                        client_id=env("YOUTUBE_CLIENT_ID"), client_secret=env("YOUTUBE_CLIENT_SECRET"))
+                        client_id=env(ch.get("yt_client_id_secret", "YOUTUBE_CLIENT_ID")),
+                        client_secret=env(ch.get("yt_client_secret_secret", "YOUTUBE_CLIENT_SECRET")))
     yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
     title = title.strip()
     if "#shorts" not in title.lower() and len(title) <= 91:

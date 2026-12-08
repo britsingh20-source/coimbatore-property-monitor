@@ -48,7 +48,9 @@
       "meta_token_secret": "KATHAVU_META_TOKEN",
       "meta_page_id_secret": "KATHAVU_PAGE_ID",
       "ig_user_id_secret": "KATHAVU_IG_USER_ID",
-      "yt_refresh_token_secret": "KATHAVU_YT_REFRESH_TOKEN"
+      "yt_refresh_token_secret": "KATHAVU_YT_REFRESH_TOKEN",
+      "yt_client_id_secret": "AUTOPOST_YT_CLIENT_ID",
+      "yt_client_secret_secret": "AUTOPOST_YT_CLIENT_SECRET"
     },
     {
       "slug": "veeducbe7",
@@ -61,13 +63,17 @@
         "accent": "#f6b400"
       },
       "platforms": [
-        "instagram"
+        "instagram",
+        "youtube"
       ],
       "meta_token_secret": "VEEDUCBE7_META_TOKEN",
       "meta_page_id_secret": "VEEDUCBE7_PAGE_ID",
       "ig_user_id_secret": "VEEDUCBE7_IG_USER_ID",
       "yt_refresh_token_secret": "VEEDUCBE7_YT_REFRESH_TOKEN",
-      "_note": "Facebook needs pages_manage_posts on the token; YouTube needs VEEDUCBE7_YT_REFRESH_TOKEN. Add them to platforms when ready."
+      "_note": "Facebook needs pages_manage_posts on the token. Add facebook to platforms when ready.",
+      "yt_client_id_secret": "AUTOPOST_YT_CLIENT_ID",
+      "yt_client_secret_secret": "AUTOPOST_YT_CLIENT_SECRET",
+      "youtube_handle": "@veeducbe7"
     },
     {
       "slug": "veedu-vaanga",
@@ -87,7 +93,9 @@
       "meta_token_secret": "VAANGA_META_TOKEN",
       "meta_page_id_secret": "VAANGA_PAGE_ID",
       "ig_user_id_secret": "VAANGA_IG_USER_ID",
-      "yt_refresh_token_secret": "VAANGA_YT_REFRESH_TOKEN"
+      "yt_refresh_token_secret": "VAANGA_YT_REFRESH_TOKEN",
+      "yt_client_id_secret": "AUTOPOST_YT_CLIENT_ID",
+      "yt_client_secret_secret": "AUTOPOST_YT_CLIENT_SECRET"
     },
     {
       "slug": "smartbuycart7",
@@ -107,7 +115,9 @@
       "meta_token_secret": "META_PAGE_ACCESS_TOKEN",
       "meta_page_id_secret": "META_PAGE_ID",
       "ig_user_id_secret": "META_IG_USER_ID",
-      "yt_refresh_token_secret": "YOUTUBE_REFRESH_TOKEN"
+      "yt_refresh_token_secret": "YOUTUBE_REFRESH_TOKEN",
+      "yt_client_id_secret": "YOUTUBE_CLIENT_ID",
+      "yt_client_secret_secret": "YOUTUBE_CLIENT_SECRET"
     }
   ]
 }
