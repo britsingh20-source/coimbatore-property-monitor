@@ -1,0 +1,39 @@
+{
+  "key_present": true,
+  "voice_id_present": false,
+  "plan": "creator",
+  "credits_used": 0,
+  "credits_limit": 131000,
+  "can_clone": true,
+  "cloned_voices": [
+    {
+      "id": "ecp3DWciuUyW7BYM7II1",
+      "name": "Anika - Sweet & Lively Social Media Voice"
+    },
+    {
+      "id": "56bWURjYFHyYyVf490Dp",
+      "name": "Emma"
+    },
+    {
+      "id": "a9BgO85rOc9bzyc7NDnI",
+      "name": "vijay sethupathi"
+    },
+    {
+      "id": "waljFY7iQLzNwFttXx0t",
+      "name": "Vijay"
+    },
+    {
+      "id": "HI4L2oEZMRUDTrhzmPVy",
+      "name": "sethupathi"
+    },
+    {
+      "id": "0Ej00QT1yd1wbOL3ru1e",
+      "name": "Karthick"
+    },
+    {
+      "id": "YoAVPNGwdX1mWKQvTmFh",
+      "name": "Bright Thanglish"
+    }
+  ],
+  "ok": true
+}
