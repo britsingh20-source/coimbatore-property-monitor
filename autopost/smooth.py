@@ -32,14 +32,29 @@ def read_frames(clip: str, w: int, h: int) -> list:
 
 
 def make_rife(threads: int):
+    import os
+    import re
+    import sys
+
+    import rife_ncnn_vulkan_python as pkg
     from rife_ncnn_vulkan_python import Rife
-    last = None
-    for model in ("rife-v4.25", "rife-v4.22", "rife-v4.18", "rife-v4.6", "rife-v4"):
+    mdir = os.path.join(os.path.dirname(pkg.__file__), "models")
+    names = sorted(os.listdir(mdir)) if os.path.isdir(mdir) else []
+    print("models available:", names, file=sys.stderr)
+
+    def ver(name):
+        m = re.match(r"rife-v(\d+)(?:\.(\d+))?", name)
+        return (int(m.group(1)), int(m.group(2) or 0)) if m else (0, 0)
+
+    picks = sorted([n for n in names if n.startswith("rife-v4") and "lite" not in n and "ensemble" not in n],
+                   key=ver, reverse=True) or names
+    errors = []
+    for model in picks:
         try:
             return Rife(gpuid=-1, model=model, num_threads=threads), model
-        except Exception as exc:  # model name not in this build
-            last = exc
-    raise RuntimeError(f"no RIFE model could be loaded: {last}")
+        except Exception as exc:
+            errors.append(f"{model}: {exc}")
+    raise RuntimeError("no RIFE model could be loaded: " + " | ".join(errors[:5]))
 
 
 def main() -> None:
