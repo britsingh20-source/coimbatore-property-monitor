@@ -166,7 +166,8 @@
     "_523Xf5mdh8",
     "bv-RskGzpeg",
     "T_jv6vlZkZE",
-    "ulfBBvfzBiM"
+    "ulfBBvfzBiM",
+    "6A5zqWL56b8"
   ],
   "history": [
     {
@@ -1003,6 +1004,11 @@
       "video_id": "ulfBBvfzBiM",
       "creator": "Interior Coach",
       "url": "https://www.youtube.com/watch?v=ulfBBvfzBiM"
+    },
+    {
+      "video_id": "6A5zqWL56b8",
+      "creator": "Interior Coach",
+      "url": "https://www.youtube.com/watch?v=6A5zqWL56b8"
     }
   ],
   "night_channel_cursor": 1
