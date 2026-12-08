@@ -162,7 +162,8 @@
     "p2f5OmIWcb8",
     "klUJ6wMNf-o",
     "NLAaYZAWVCg",
-    "pImq-XPHn00"
+    "pImq-XPHn00",
+    "_523Xf5mdh8"
   ],
   "history": [
     {
@@ -979,6 +980,11 @@
       "video_id": "pImq-XPHn00",
       "creator": "Interior Coach",
       "url": "https://www.youtube.com/watch?v=pImq-XPHn00"
+    },
+    {
+      "video_id": "_523Xf5mdh8",
+      "creator": "Interior Coach",
+      "url": "https://www.youtube.com/watch?v=_523Xf5mdh8"
     }
   ],
   "night_channel_cursor": 1
