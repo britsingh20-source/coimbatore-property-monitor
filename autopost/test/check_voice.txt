@@ -1,3 +1,0 @@
-voice
-run2
-run3
