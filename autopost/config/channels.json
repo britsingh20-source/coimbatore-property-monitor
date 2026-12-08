@@ -12,7 +12,7 @@
   "late_window_minutes": 150,
   "voice": {
     "provider": "elevenlabs",
-    "voice_id": "",
+    "voice_id": "YoAVPNGwdX1mWKQvTmFh",
     "voice_name": "Bright Thanglish",
     "model_id": "eleven_multilingual_v2",
     "stability": 0.45,
