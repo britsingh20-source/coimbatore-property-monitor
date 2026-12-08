@@ -42,7 +42,6 @@
       },
       "platforms": [
         "instagram",
-        "facebook",
         "youtube"
       ],
       "meta_token_secret": "KATHAVU_META_TOKEN",
@@ -50,7 +49,10 @@
       "ig_user_id_secret": "KATHAVU_IG_USER_ID",
       "yt_refresh_token_secret": "KATHAVU_YT_REFRESH_TOKEN",
       "yt_client_id_secret": "AUTOPOST_YT_CLIENT_ID",
-      "yt_client_secret_secret": "AUTOPOST_YT_CLIENT_SECRET"
+      "yt_client_secret_secret": "AUTOPOST_YT_CLIENT_SECRET",
+      "youtube_handle": "@kathavuen",
+      "instagram_handle": "kathavuen",
+      "_note": "Facebook needs pages_manage_posts on the token. Add facebook to platforms when ready."
     },
     {
       "slug": "veeducbe7",
@@ -73,7 +75,8 @@
       "_note": "Facebook needs pages_manage_posts on the token. Add facebook to platforms when ready.",
       "yt_client_id_secret": "AUTOPOST_YT_CLIENT_ID",
       "yt_client_secret_secret": "AUTOPOST_YT_CLIENT_SECRET",
-      "youtube_handle": "@veeducbe7"
+      "youtube_handle": "@veeducbe7",
+      "instagram_handle": "veeducbe7"
     },
     {
       "slug": "veedu-vaanga",
