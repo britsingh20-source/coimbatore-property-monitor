@@ -25,7 +25,7 @@ def probe(clip: str):
 
 
 def read_frames(clip: str, w: int, h: int) -> list:
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", clip, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", clip, "-f", "rawvideo", "-pix_fmt", "bgr24", "-"],
                          capture_output=True, check=True).stdout
     size = w * h * 3
     return [np.frombuffer(raw[i:i + size], np.uint8).reshape(h, w, 3) for i in range(0, len(raw) - size + 1, size)]
@@ -65,7 +65,7 @@ def main() -> None:
     ap.add_argument("--out", required=True)
     ap.add_argument("--duration", type=float, default=0, help="output seconds (default: clip x slow)")
     ap.add_argument("--threads", type=int, default=4)
-    ap.add_argument("--cut", type=float, default=30.0, help="mean pixel difference that counts as a hard cut")
+    ap.add_argument("--cut", type=float, default=18.0, help="mean pixel difference that counts as a hard cut")
     a = ap.parse_args()
 
     w, h, src_fps = probe(a.clip)
@@ -75,7 +75,7 @@ def main() -> None:
     rife, model = make_rife(a.threads)
     total = a.duration or (n / src_fps) * a.slow
     count = int(round(total * a.fps))
-    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}",
+    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{w}x{h}",
                             "-r", str(a.fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
                             "-pix_fmt", "yuv420p", a.out], stdin=subprocess.PIPE)
     t0, made = time.time(), 0
