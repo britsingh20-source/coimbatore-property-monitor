@@ -6,7 +6,7 @@ name: Autopost - test post to one channel
 on:
   push:
     branches: ["autopost-test/**"]
-    paths: ["autopost/test/caption.txt", "autopost/test/check_youtube.txt", "autopost/test/check_elevenlabs.txt", "autopost/test/check_voice.txt"]
+    paths: ["autopost/test/caption.txt", "autopost/test/check_youtube.txt", "autopost/test/check_elevenlabs.txt", "autopost/test/check_voice.txt", "autopost/test/check_voices.txt"]
 
 permissions:
   contents: write
@@ -52,6 +52,11 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
         run: python autopost/tools/voice_sample.py
+      - name: Compare voice models
+        if: hashFiles('autopost/test/check_voices.txt') != ''
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python autopost/tools/voice_compare.py
       - name: Post test reel
         if: hashFiles('autopost/test/caption.txt') != ''
         env:
@@ -78,5 +83,5 @@ jobs:
         if: always()
         run: |
           git config user.name "autopost-bot"; git config user.email "actions@github.com"
-          for f in autopost/test/result.json autopost/test/youtube_check.json autopost/test/elevenlabs_check.json autopost/test/voice_sample.mp3; do [ -f "$f" ] && git add "$f"; done; true
+          for f in autopost/test/result.json autopost/test/youtube_check.json autopost/test/elevenlabs_check.json autopost/test/voice_sample.mp3 autopost/test/voices; do [ -f "$f" ] && git add "$f"; done; true
           git diff --cached --quiet || { git commit -q -m "autopost: test post result [automated]"; git push -q origin "HEAD:$GITHUB_REF_NAME"; }
