@@ -1,0 +1,5 @@
+{
+  "status": 401,
+  "models": [],
+  "raw": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission models_read to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"f6685d438dd623ced76355db4fca5818\"}}"
+}
