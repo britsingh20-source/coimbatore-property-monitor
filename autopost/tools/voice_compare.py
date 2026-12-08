@@ -25,14 +25,17 @@ def main() -> None:
     h = {"xi-api-key": env("ELEVENLABS_API_KEY"), "Content-Type": "application/json"}
     out = Path("autopost/test/voices")
     out.mkdir(parents=True, exist_ok=True)
-    models = requests.get("https://api.elevenlabs.io/v1/models", headers=h, timeout=30).json()
+    resp = requests.get("https://api.elevenlabs.io/v1/models", headers=h, timeout=30)
+    models = resp.json() if resp.ok else []
     info = []
-    for m in models:
-        langs = [l.get("language_id") for l in m.get("languages", [])]
+    for m in models if isinstance(models, list) else []:
+        langs = [l.get("language_id") if isinstance(l, dict) else l for l in m.get("languages", [])]
         info.append({"id": m["model_id"], "name": m.get("name"), "tamil": "ta" in langs,
                      "tts": m.get("can_do_text_to_speech")})
-    (out / "models.json").write_text(json.dumps(info, indent=2, ensure_ascii=False), encoding="utf-8")
-    picks = [i["id"] for i in info if i["tamil"] and i["tts"]]
+    (out / "models.json").write_text(json.dumps({"status": resp.status_code, "models": info,
+                                                  "raw": None if info else resp.text[:500]}, indent=2, ensure_ascii=False), encoding="utf-8")
+    picks = [i["id"] for i in info if i["tamil"] and i["tts"]] or [
+        "eleven_v4", "eleven_v3", "eleven_multilingual_v2", "eleven_turbo_v2_5", "eleven_flash_v2_5"]
     for mid in picks:
         for tag, text in (("tamil", TAMIL), ("thanglish", THANGLISH)):
             if tag == "thanglish" and mid == "eleven_multilingual_v2":
