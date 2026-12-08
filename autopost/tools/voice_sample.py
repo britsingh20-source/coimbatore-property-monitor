@@ -3,6 +3,7 @@
   python autopost/tools/voice_sample.py
 Writes autopost/test/voice_sample.mp3 (uses ~250 ElevenLabs credits).
 """
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -26,6 +27,10 @@ def main() -> None:
         elevenlabs_voice(TEXT, cfg["voice"], raw)
         eq = cfg["edit"].get("voice_eq", "")
         af = (eq + "," if eq else "") + "loudnorm=I=-14:TP=-1.5"
+        if not shutil.which("ffmpeg"):
+            shutil.copyfile(raw, out)  # no ffmpeg on this runner: save the plain voice
+            print("wrote", out, "(no EQ)")
+            return
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", af, "-b:a", "160k", str(out)], check=True)
     print("wrote", out)
 
