@@ -58,5 +58,5 @@ jobs:
         if: always()
         run: |
           git config user.name "autopost-bot"; git config user.email "actions@github.com"
-          git add autopost/test/result.json autopost/test/youtube_check.json 2>/dev/null || true
+          for f in autopost/test/result.json autopost/test/youtube_check.json; do [ -f "$f" ] && git add "$f"; done; true
           git diff --cached --quiet || { git commit -q -m "autopost: test post result [automated]"; git push -q origin "HEAD:$GITHUB_REF_NAME"; }
