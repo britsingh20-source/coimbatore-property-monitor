@@ -122,20 +122,27 @@ def render(job: dict, clip: Path, out: Path, voice_file: Path | None = None) -> 
         turns = turn_times(job.get("turns", []), job["voice_text"], alignment, voice_start)
 
         inputs = ["-i", str(clip), "-i", str(voice), "-i", str(WHOOSH), "-loop", "1", "-i", str(overlay)]
-        music = sorted(MUSIC_DIR.glob("*.mp3"))
+        music = sorted([*MUSIC_DIR.glob("*.mp3"), *MUSIC_DIR.glob("*.m4a"), *MUSIC_DIR.glob("*.wav")])
         if music:
             pick = music[abs(hash(job["job_id"])) % len(music)]
             inputs += ["-stream_loop", "-1", "-i", str(pick)]
         vgraph = build_filter(slow, total, ed, 3, turns, tmp)
 
-        audio = [f"[1:a]adelay={int(voice_start * 1000)}:all=1,volume=1.0[va]"]
+        veq = ed.get("voice_eq", "")
+        veq = f",{veq}" if veq else ""
+        vsplit = ",asplit=2[va][vsc]" if music else "[va]"
+        audio = [f"[1:a]adelay={int(voice_start * 1000)}:all=1,volume=1.0{veq}{vsplit}"]
         mix = ["[va]"]
         for i, tr in enumerate(turns):
             d = max(0, int((tr["t"] - 0.18) * 1000))
             audio.append(f"[2:a]adelay={d}:all=1,volume=0.55[w{i}]")
             mix.append(f"[w{i}]")
         if music:
-            audio.append(f"[4:a]volume={ed.get('music_volume', 0.10)},atrim=0:{total:.2f}[mu]")
+            fo = max(0.0, total - 1.2)
+            audio.append(f"[4:a]atrim=0:{total:.2f},asetpts=PTS-STARTPTS,volume={ed.get('music_volume', 0.10)},"
+                         f"afade=t=in:d=0.6,afade=t=out:st={fo:.2f}:d=1.2[mraw]")
+            # duck: music dips while the voice speaks, comes back up in the gaps
+            audio.append("[mraw][vsc]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=350[mu]")
             mix.append("[mu]")
         audio.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=first,"
                      f"apad,atrim=0:{total:.2f},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[aout]")
