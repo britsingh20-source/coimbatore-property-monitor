@@ -24,7 +24,9 @@ def main() -> None:
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as td:
         raw = Path(td) / "raw.mp3"
-        elevenlabs_voice(TEXT, cfg["voice"], raw)
+        al = elevenlabs_voice(TEXT, cfg["voice"], raw)
+        Path("autopost/test/voice_timing.json").write_text(
+            '{"model": "%s", "timed_chars": %d}\n' % (cfg["voice"].get("model_id"), len(al.get("characters") or [])))
         eq = cfg["edit"].get("voice_eq", "")
         af = (eq + "," if eq else "") + "loudnorm=I=-14:TP=-1.5"
         if not shutil.which("ffmpeg"):

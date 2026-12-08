@@ -41,23 +41,31 @@ def resolve_voice_id(vcfg: dict) -> str:
 def elevenlabs_voice(text: str, vcfg: dict, out_mp3: Path) -> dict:
     """Generate the voice and return the character alignment (start time of every character)."""
     voice_id = resolve_voice_id(vcfg)
-    r = requests.post(
-        f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps",
-        params={"output_format": "mp3_44100_128"},
-        headers={"xi-api-key": env("ELEVENLABS_API_KEY"), "Content-Type": "application/json"},
-        json={
-            "text": text,
-            "model_id": vcfg.get("model_id", "eleven_multilingual_v2"),
-            "voice_settings": {
-                "stability": vcfg.get("stability", 0.45),
-                "similarity_boost": vcfg.get("similarity_boost", 0.85),
-                "style": vcfg.get("style", 0.35),
-                "use_speaker_boost": True,
-                "speed": vcfg.get("speed", 1.0),
-            },
+    body = {
+        "text": text,
+        "model_id": vcfg.get("model_id", "eleven_v4"),
+        "voice_settings": {
+            "stability": vcfg.get("stability", 0.5),
+            "similarity_boost": vcfg.get("similarity_boost", 0.85),
+            "style": vcfg.get("style", 0.3),
+            "use_speaker_boost": True,
+            "speed": vcfg.get("speed", 1.0),
         },
-        timeout=180,
-    )
+    }
+    if vcfg.get("language_code"):
+        body["language_code"] = vcfg["language_code"]
+
+    def call(b):
+        return requests.post(
+            f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps",
+            params={"output_format": "mp3_44100_128"},
+            headers={"xi-api-key": env("ELEVENLABS_API_KEY"), "Content-Type": "application/json"},
+            json=b, timeout=180)
+
+    r = call(body)
+    if not r.ok and "language_code" in body:  # some models refuse language_code; retry without it
+        body.pop("language_code")
+        r = call(body)
     if not r.ok:
         raise RuntimeError(f"ElevenLabs HTTP {r.status_code}: {r.text[:800]}")
     data = r.json()

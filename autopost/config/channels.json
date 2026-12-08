@@ -14,10 +14,11 @@
     "provider": "elevenlabs",
     "voice_id": "YoAVPNGwdX1mWKQvTmFh",
     "voice_name": "Bright Thanglish",
-    "model_id": "eleven_multilingual_v2",
-    "stability": 0.45,
+    "model_id": "eleven_v4",
+    "language_code": "ta",
+    "stability": 0.5,
     "similarity_boost": 0.85,
-    "style": 0.35,
+    "style": 0.3,
     "speed": 1.0
   },
   "edit": {
