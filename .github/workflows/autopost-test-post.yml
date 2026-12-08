@@ -6,7 +6,7 @@ name: Autopost - test post to one channel
 on:
   push:
     branches: ["autopost-test/**"]
-    paths: ["autopost/test/caption.txt", "autopost/test/check_youtube.txt"]
+    paths: ["autopost/test/caption.txt", "autopost/test/check_youtube.txt", "autopost/test/check_elevenlabs.txt"]
 
 permissions:
   contents: write
@@ -40,6 +40,12 @@ jobs:
           VAANGA_META_TOKEN: ${{ secrets.VAANGA_META_TOKEN }}
           VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
         run: s="${GITHUB_REF_NAME#autopost-test/}"; python autopost/tools/check_youtube.py --channel "${s%-yt}"
+      - name: Check ElevenLabs key (read-only)
+        if: hashFiles('autopost/test/check_elevenlabs.txt') != ''
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+        run: python autopost/tools/check_elevenlabs.py
       - name: Post test reel
         if: hashFiles('autopost/test/caption.txt') != ''
         env:
@@ -66,5 +72,5 @@ jobs:
         if: always()
         run: |
           git config user.name "autopost-bot"; git config user.email "actions@github.com"
-          for f in autopost/test/result.json autopost/test/youtube_check.json; do [ -f "$f" ] && git add "$f"; done; true
+          for f in autopost/test/result.json autopost/test/youtube_check.json autopost/test/elevenlabs_check.json; do [ -f "$f" ] && git add "$f"; done; true
           git diff --cached --quiet || { git commit -q -m "autopost: test post result [automated]"; git push -q origin "HEAD:$GITHUB_REF_NAME"; }
