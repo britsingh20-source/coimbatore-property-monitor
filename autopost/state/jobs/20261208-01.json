@@ -1,0 +1,9 @@
+{
+  "job_id": "20261208-01",
+  "channel": "smartbuycart7",
+  "status": "failed",
+  "rendered_revision": 1,
+  "error": "Command '['ffmpeg', '-y', '-hide_banner', '-loglevel', 'error', '-i', 'autopost/inbox/20261208-01/clip.mp4', '-i', '/tmp/tmpnic5nbll/voice.mp3', '-i', '/home/runner/work/coimbatore-property-monitor/coimbatore-property-monitor/autopost/assets/sfx/whoosh.wav', '-loop', '1', '-i', '/home/runner/work/coimbatore-property-monitor/coimbatore-property-monitor/autopost/assets/overlays/smartbuycart7.png', '-stream_loop', '-1', '-i', '/home/runner/work/coimbatore-property-monitor/coimbatore-property-monitor/autopost/assets/music/01-unakkum-enakkum.mp3', '-filter_complex', \"[0:v]setpts=3.4065*PTS,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,zoompan=z='1+0.10*max(0\\\\,1-abs(it-6.21)/0.35)+0.10*max(0\\\\,1-abs(it-14.37)/0.35)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,tpad=stop_mode=clone:stop_duration=34.16,trim=duration=34.16[v0];[v0][3:v]overlay=0:0:format=auto[v1];[v1]drawtext=fontfile='/home/runner/work/coimbatore-property-monitor/coimbatore-property-monitor/autopost/assets/fonts/Montserrat-Black.ttf':textfile='/tmp/tmpnic5nbll/turn0.txt':fontsize='if(lt(t-6.21\\\\,0.12)\\\\,60+(t-6.21)/0.12*70\\\\,130)':fontcolor=#ffd23f:borderw=9:bordercolor=black@0.85:shadowcolor=black@0.6:shadowx=0:shadowy=6:x=(w-text_w)/2:y=h*0.40-text_h/2:enable='between(t\\\\,6.21\\\\,7.21)'[t0];[t0]drawtext=fontfile='/home/runner/work/coimbatore-property-monitor/coimbatore-property-monitor/autopost/ass",
+  "rendered_at": "2026-12-08T23:04:49+05:30",
+  "branch": "autopost/20261208"
+}
