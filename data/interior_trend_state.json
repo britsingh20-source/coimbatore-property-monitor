@@ -164,7 +164,8 @@
     "NLAaYZAWVCg",
     "pImq-XPHn00",
     "_523Xf5mdh8",
-    "bv-RskGzpeg"
+    "bv-RskGzpeg",
+    "T_jv6vlZkZE"
   ],
   "history": [
     {
@@ -991,6 +992,11 @@
       "video_id": "bv-RskGzpeg",
       "creator": "Interior Coach",
       "url": "https://www.youtube.com/watch?v=bv-RskGzpeg"
+    },
+    {
+      "video_id": "T_jv6vlZkZE",
+      "creator": "Interior Coach",
+      "url": "https://www.youtube.com/watch?v=T_jv6vlZkZE"
     }
   ],
   "night_channel_cursor": 1
