@@ -9,6 +9,7 @@ loudness-normalised MP4 (1080x1920, 30 fps).
 """
 import argparse
 import base64
+import os
 import json
 import subprocess
 import tempfile
@@ -23,9 +24,23 @@ WHOOSH = ROOT / "assets/sfx/whoosh.wav"
 MUSIC_DIR = ROOT / "assets/music"
 
 
+def resolve_voice_id(vcfg: dict) -> str:
+    """voice_id from config or secret; otherwise find the cloned voice by its name in the account."""
+    vid = vcfg.get("voice_id") or os.environ.get("ELEVENLABS_VOICE_ID", "").strip()
+    if vid:
+        return vid
+    name = vcfg.get("voice_name", "").strip().lower()
+    r = requests.get("https://api.elevenlabs.io/v1/voices", headers={"xi-api-key": env("ELEVENLABS_API_KEY")}, timeout=30)
+    r.raise_for_status()
+    for v in r.json().get("voices", []):
+        if v.get("name", "").strip().lower() == name:
+            return v["voice_id"]
+    raise RuntimeError(f"No ElevenLabs voice named {name!r} found")
+
+
 def elevenlabs_voice(text: str, vcfg: dict, out_mp3: Path) -> dict:
     """Generate the voice and return the character alignment (start time of every character)."""
-    voice_id = vcfg.get("voice_id") or env("ELEVENLABS_VOICE_ID")
+    voice_id = resolve_voice_id(vcfg)
     r = requests.post(
         f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps",
         params={"output_format": "mp3_44100_128"},
