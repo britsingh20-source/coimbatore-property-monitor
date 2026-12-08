@@ -102,12 +102,13 @@ def build_filter(slow: float, total: float, cfg_edit: dict, overlay_idx: int, tu
     chain = [
         f"[0:v]setpts={slow:.4f}*PTS,{smooth}",
         "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1",
-        f"zoompan=z='1+{zoom_terms}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps={fps}",
+        *([f"zoompan=z='1+{zoom_terms}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps={fps}"]
+          if cfg_edit.get("zoom_punch", False) else []),
         f"tpad=stop_mode=clone:stop_duration={total:.2f},trim=duration={total:.2f}[v0]",
     ]
     graph = [",".join(chain), f"[v0][{overlay_idx}:v]overlay=0:0:format=auto[v1]"]
     last = "v1"
-    for i, tr in enumerate(turns):
+    for i, tr in enumerate(turns if cfg_edit.get("text_pop", False) else []):
         if not tr["text"]:
             continue
         tf = tmp / f"turn{i}.txt"
@@ -159,7 +160,7 @@ def render(job: dict, clip: Path, out: Path, voice_file: Path | None = None) -> 
         vsplit = ",asplit=2[va][vsc]" if music else "[va]"
         audio = [f"[1:a]adelay={int(voice_start * 1000)}:all=1,volume=1.0{veq}{vsplit}"]
         mix = ["[va]"]
-        for i, tr in enumerate(turns):
+        for i, tr in enumerate(turns if ed.get("whoosh", True) else []):
             d = max(0, int((tr["t"] - 0.18) * 1000))
             audio.append(f"[2:a]adelay={d}:all=1,volume=0.55[w{i}]")
             mix.append(f"[w{i}]")

@@ -29,6 +29,9 @@
     "voice_start_s": 0.25,
     "tail_s": 0.6,
     "music_volume": 0.22,
+    "zoom_punch": false,
+    "text_pop": false,
+    "whoosh": true,
     "voice_eq": "bass=g=7:f=100:w=0.6,equalizer=f=200:t=q:w=1.2:g=3,equalizer=f=4000:t=q:w=1:g=-2"
   },
   "disclosure": "AI visual reconstruction • Verify property during site visit.",
