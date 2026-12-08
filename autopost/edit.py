@@ -124,7 +124,7 @@ def render(job: dict, clip: Path, out: Path, voice_file: Path | None = None) -> 
         inputs = ["-i", str(clip), "-i", str(voice), "-i", str(WHOOSH), "-loop", "1", "-i", str(overlay)]
         music = sorted([*MUSIC_DIR.glob("*.mp3"), *MUSIC_DIR.glob("*.m4a"), *MUSIC_DIR.glob("*.wav")])
         if music:
-            pick = music[abs(hash(job["job_id"])) % len(music)]
+            pick = music[int(job.get("music_index", 0)) % len(music)]
             inputs += ["-stream_loop", "-1", "-i", str(pick)]
         vgraph = build_filter(slow, total, ed, 3, turns, tmp)
 

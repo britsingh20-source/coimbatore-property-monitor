@@ -31,6 +31,8 @@ def main() -> None:
     jobs_dir = Path(a.main_root) / "autopost" / "state" / "jobs"
     s3, bucket = r2_client(), r2_bucket()
     failures = 0
+    music_state = Path(a.main_root) / "autopost" / "state" / "music.json"
+    mstate = read_json(music_state, {"next": 0})
     for job_file in sorted(inbox.glob("*/job.json")):
         folder = job_file.parent
         job = json.loads(job_file.read_text(encoding="utf-8"))
@@ -46,6 +48,13 @@ def main() -> None:
         try:
             if not clip.exists():
                 raise RuntimeError("clip.mp4 missing")
+            # BGMs take turns: each new video gets the next track; a re-render keeps its track
+            if "music_index" in state:
+                job["music_index"] = state["music_index"]
+            elif "music_index" not in job:
+                job["music_index"] = mstate["next"]
+                mstate["next"] += 1
+                write_json(music_state, mstate)
             info = render(job, clip, final)
             raw_key = f"autopost/{job_id}/clip.mp4"
             final_key = f"autopost/{job_id}/final-r{revision}.mp4"
@@ -54,6 +63,7 @@ def main() -> None:
             shutil.copyfile(final, folder / "preview.mp4")
             final.unlink()
             state.update({k: job.get(k) for k in META_FIELDS if k in job})
+            state["music_index"] = job["music_index"]
             state.update({
                 "job_id": job_id,
                 "status": "preview_ready",
