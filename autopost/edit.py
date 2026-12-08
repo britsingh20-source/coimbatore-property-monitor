@@ -113,7 +113,10 @@ def build_filter(slow: float, total: float, cfg_edit: dict, overlay_idx: int, tu
         tf = tmp / f"turn{i}.txt"
         tf.write_text(tr["text"], encoding="utf-8")
         t0 = tr["t"]
-        size = f"if(lt(t-{t0:.2f}\\,0.12)\\,60+(t-{t0:.2f})/0.12*70\\,130)"
+        # fit the text inside ~960 px: Montserrat Black is ~0.78 em wide per capital letter
+        full = max(60, min(130, int(960 / (0.78 * max(1, len(tr["text"]))))))
+        start = int(full * 0.5)
+        size = f"if(lt(t-{t0:.2f}\\,0.12)\\,{start}+(t-{t0:.2f})/0.12*{full - start}\\,{full})"
         graph.append(
             f"[{last}]drawtext=fontfile='{FONT}':textfile='{tf}':fontsize='{size}':fontcolor=#ffd23f:"
             f"borderw=9:bordercolor=black@0.85:shadowcolor=black@0.6:shadowx=0:shadowy=6:"
