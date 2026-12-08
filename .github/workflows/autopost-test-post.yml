@@ -62,7 +62,7 @@ jobs:
         run: |
           curl -fsSL -o /tmp/ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
           mkdir -p /tmp/ff && tar -xf /tmp/ff.tar.xz -C /tmp/ff --strip-components=1 && export PATH=/tmp/ff/bin:$PATH
-          pip install -q numpy rife-ncnn-vulkan-python-tntwise
+          set -o pipefail; pip install -q numpy opencv-python-headless rife-ncnn-vulkan-python-tntwise
           nproc
           python autopost/smooth.py --clip autopost/test/clip.mp4 --slow 3.14 --fps 30 --threads "$(nproc)" --out autopost/test/smooth.mp4 | tee autopost/test/smooth.json
       - name: Post test reel
