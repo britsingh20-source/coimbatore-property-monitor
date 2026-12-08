@@ -1,0 +1,70 @@
+name: Autopost - edit clips (voice, slow motion, number tags)
+
+# Claude pushes a branch autopost/<batch> that adds, per video:
+#   autopost/inbox/<job_id>/clip.mp4   (the 8-10 s Gemini clip)
+#   autopost/inbox/<job_id>/job.json   (channel, voice_text, turns, caption, titles, revision)
+# This workflow renders each new or changed job, uploads clip + final to R2,
+# commits preview.mp4 back to the batch branch and writes autopost/state/jobs/<job_id>.json on main.
+# To redo a video: change its job.json (bump "revision") and push to the same branch.
+
+on:
+  push:
+    branches: ["autopost/**"]
+    paths: ["autopost/inbox/**/job.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopost-edit-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  edit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          path: main
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - name: Install ffmpeg (static build with drawtext)
+        run: |
+          curl -fsSL -o /tmp/ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+          mkdir -p /tmp/ff && tar -xf /tmp/ff.tar.xz -C /tmp/ff --strip-components=1
+          echo "/tmp/ff/bin" >> "$GITHUB_PATH"
+          /tmp/ff/bin/ffmpeg -hide_banner -filters | grep -E " (drawtext|minterpolate|zoompan|sidechaincompress) "
+      - name: Install tools
+        run: |
+          ffmpeg -hide_banner -version | head -1
+          pip install -q "requests>=2.31" "boto3>=1.34" numpy
+          # AI slow motion (RIFE v4.6, PyTorch on CPU) - approved by Bright 2026-12-09
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          mkdir -p /tmp/rife && curl -fsSL -o /tmp/rife/flownet_v4.6.pkl https://github.com/HolyWu/vs-rife/releases/download/model/flownet_v4.6.pkl
+      - name: Render jobs
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: python autopost/process_inbox.py --inbox autopost/inbox --main-root main --branch "$GITHUB_REF_NAME"
+      - name: Commit previews to the batch branch
+        run: |
+          git config user.name "autopost-bot"; git config user.email "actions@github.com"
+          git add autopost/inbox/*/preview.mp4 2>/dev/null || true
+          git diff --cached --quiet || { git commit -m "autopost: previews for $GITHUB_REF_NAME [automated]"; git push origin "HEAD:$GITHUB_REF_NAME"; }
+      - name: Save job state on main
+        working-directory: main
+        run: |
+          git config user.name "autopost-bot"; git config user.email "actions@github.com"
+          git add autopost/state
+          git diff --cached --quiet && exit 0
+          git commit -m "autopost: rendered jobs from $GITHUB_REF_NAME [automated]"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done
+          exit 1

@@ -1,0 +1,87 @@
+name: Autopost - test post to one channel
+
+# Push a branch autopost-test/<channel-slug> that holds autopost/test/test.mp4 and autopost/test/caption.txt.
+# Posts that video to the channel's Instagram and commits autopost/test/result.json back to the branch.
+
+on:
+  push:
+    branches: ["autopost-test/**"]
+    paths: ["autopost/test/caption.txt", "autopost/test/check_youtube.txt", "autopost/test/check_elevenlabs.txt", "autopost/test/check_voice.txt", "autopost/test/check_voices.txt"]
+
+permissions:
+  contents: write
+
+jobs:
+  test-post:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - run: pip install -q "requests>=2.31" "boto3>=1.34" "google-api-python-client>=2.170,<3" "google-auth>=2.40,<3"
+      - name: Check YouTube login (read-only)
+        if: hashFiles('autopost/test/check_youtube.txt') != ''
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          AUTOPOST_YT_CLIENT_ID: ${{ secrets.AUTOPOST_YT_CLIENT_ID }}
+          AUTOPOST_YT_CLIENT_SECRET: ${{ secrets.AUTOPOST_YT_CLIENT_SECRET }}
+          KATHAVU_YT_REFRESH_TOKEN: ${{ secrets.KATHAVU_YT_REFRESH_TOKEN }}
+          VEEDUCBE7_YT_REFRESH_TOKEN: ${{ secrets.VEEDUCBE7_YT_REFRESH_TOKEN }}
+          VAANGA_YT_REFRESH_TOKEN: ${{ secrets.VAANGA_YT_REFRESH_TOKEN }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          KATHAVU_META_TOKEN: ${{ secrets.KATHAVU_META_TOKEN }}
+          KATHAVU_IG_USER_ID: ${{ secrets.KATHAVU_IG_USER_ID }}
+          VEEDUCBE7_META_TOKEN: ${{ secrets.VEEDUCBE7_META_TOKEN }}
+          VEEDUCBE7_IG_USER_ID: ${{ secrets.VEEDUCBE7_IG_USER_ID }}
+          VAANGA_META_TOKEN: ${{ secrets.VAANGA_META_TOKEN }}
+          VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
+        run: s="${GITHUB_REF_NAME#autopost-test/}"; python autopost/tools/check_youtube.py --channel "${s%-yt}"
+      - name: Check ElevenLabs key (read-only)
+        if: hashFiles('autopost/test/check_elevenlabs.txt') != ''
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+        run: python autopost/tools/check_elevenlabs.py
+      - name: Make a test voiceover in the cloned voice
+        if: hashFiles('autopost/test/check_voice.txt') != ''
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+        run: python autopost/tools/voice_sample.py
+      - name: Compare voice models
+        if: hashFiles('autopost/test/check_voices.txt') != ''
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python autopost/tools/voice_compare.py
+      - name: Post test reel
+        if: hashFiles('autopost/test/caption.txt') != ''
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          KATHAVU_META_TOKEN: ${{ secrets.KATHAVU_META_TOKEN }}
+          KATHAVU_PAGE_ID: ${{ secrets.KATHAVU_PAGE_ID }}
+          KATHAVU_IG_USER_ID: ${{ secrets.KATHAVU_IG_USER_ID }}
+          VEEDUCBE7_META_TOKEN: ${{ secrets.VEEDUCBE7_META_TOKEN }}
+          VEEDUCBE7_PAGE_ID: ${{ secrets.VEEDUCBE7_PAGE_ID }}
+          VEEDUCBE7_IG_USER_ID: ${{ secrets.VEEDUCBE7_IG_USER_ID }}
+          VAANGA_META_TOKEN: ${{ secrets.VAANGA_META_TOKEN }}
+          VAANGA_PAGE_ID: ${{ secrets.VAANGA_PAGE_ID }}
+          VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
+        run: |
+          slug="${GITHUB_REF_NAME#autopost-test/}"
+          python autopost/tools/test_post.py --channel "$slug" --video autopost/test/test.mp4 --caption "$(cat autopost/test/caption.txt)"
+      - name: Save result to the branch
+        if: always()
+        run: |
+          git config user.name "autopost-bot"; git config user.email "actions@github.com"
+          for f in autopost/test/result.json autopost/test/youtube_check.json autopost/test/elevenlabs_check.json autopost/test/voice_sample.mp3 autopost/test/voice_timing.json autopost/test/voices; do [ -e "$f" ] && git add "$f"; done; true
+          git diff --cached --quiet || { git commit -q -m "autopost: test post result [automated]"; git push -q origin "HEAD:$GITHUB_REF_NAME"; }
