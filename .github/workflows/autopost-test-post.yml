@@ -31,7 +31,7 @@ jobs:
           KATHAVU_YT_REFRESH_TOKEN: ${{ secrets.KATHAVU_YT_REFRESH_TOKEN }}
           VEEDUCBE7_YT_REFRESH_TOKEN: ${{ secrets.VEEDUCBE7_YT_REFRESH_TOKEN }}
           VAANGA_YT_REFRESH_TOKEN: ${{ secrets.VAANGA_YT_REFRESH_TOKEN }}
-        run: python autopost/tools/check_youtube.py --channel "${GITHUB_REF_NAME#autopost-test/}"
+        run: s="${GITHUB_REF_NAME#autopost-test/}"; python autopost/tools/check_youtube.py --channel "${s%-yt}"
       - name: Post test reel
         if: hashFiles('autopost/test/caption.txt') != ''
         env:
