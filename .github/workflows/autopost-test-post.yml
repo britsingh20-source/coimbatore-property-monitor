@@ -31,6 +31,14 @@ jobs:
           KATHAVU_YT_REFRESH_TOKEN: ${{ secrets.KATHAVU_YT_REFRESH_TOKEN }}
           VEEDUCBE7_YT_REFRESH_TOKEN: ${{ secrets.VEEDUCBE7_YT_REFRESH_TOKEN }}
           VAANGA_YT_REFRESH_TOKEN: ${{ secrets.VAANGA_YT_REFRESH_TOKEN }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          KATHAVU_META_TOKEN: ${{ secrets.KATHAVU_META_TOKEN }}
+          KATHAVU_IG_USER_ID: ${{ secrets.KATHAVU_IG_USER_ID }}
+          VEEDUCBE7_META_TOKEN: ${{ secrets.VEEDUCBE7_META_TOKEN }}
+          VEEDUCBE7_IG_USER_ID: ${{ secrets.VEEDUCBE7_IG_USER_ID }}
+          VAANGA_META_TOKEN: ${{ secrets.VAANGA_META_TOKEN }}
+          VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
         run: s="${GITHUB_REF_NAME#autopost-test/}"; python autopost/tools/check_youtube.py --channel "${s%-yt}"
       - name: Post test reel
         if: hashFiles('autopost/test/caption.txt') != ''

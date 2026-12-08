@@ -35,6 +35,21 @@ def main() -> None:
     except Exception as exc:
         result["ok"] = False
         result["error"] = str(exc)[:1500]
+    # read-only Instagram check: which account do this channel's Meta secrets point to?
+    try:
+        import requests
+
+        ch = channel(load_config(), a.channel)
+        token, ig = env(ch["meta_token_secret"]), env(ch["ig_user_id_secret"])
+        r = requests.get(f"https://graph.facebook.com/v26.0/{ig}", params={"fields": "username,name", "access_token": token}, timeout=30)
+        result["instagram"] = r.json() if r.ok else {"error": r.text[:500]}
+        lim = requests.get(f"https://graph.facebook.com/v26.0/{ig}/content_publishing_limit",
+                           params={"fields": "quota_usage", "access_token": token}, timeout=30)
+        result["instagram_can_publish"] = lim.ok
+        if not lim.ok:
+            result["instagram_publish_error"] = lim.text[:500]
+    except Exception as exc:
+        result["instagram"] = {"error": str(exc)[:500]}
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     Path(a.out).write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(result, ensure_ascii=False))
