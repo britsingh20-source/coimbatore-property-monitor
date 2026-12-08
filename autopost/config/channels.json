@@ -24,7 +24,7 @@
   "edit": {
     "min_slow": 1.5,
     "max_slow": 3.5,
-    "interpolation": "mci",
+    "interpolation": "rife",
     "fps": 30,
     "voice_start_s": 0.25,
     "tail_s": 0.6,

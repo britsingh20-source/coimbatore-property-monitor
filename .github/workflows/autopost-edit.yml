@@ -41,7 +41,10 @@ jobs:
       - name: Install tools
         run: |
           ffmpeg -hide_banner -version | head -1
-          pip install -q "requests>=2.31" "boto3>=1.34"
+          pip install -q "requests>=2.31" "boto3>=1.34" numpy
+          # AI slow motion (RIFE v4.6, PyTorch on CPU) - approved by Bright 2026-12-09
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          mkdir -p /tmp/rife && curl -fsSL -o /tmp/rife/flownet_v4.6.pkl https://github.com/HolyWu/vs-rife/releases/download/model/flownet_v4.6.pkl
       - name: Render jobs
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}

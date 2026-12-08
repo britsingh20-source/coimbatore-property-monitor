@@ -5,7 +5,7 @@ Makes every output frame at the exact in-between moment it belongs to, so motion
 two rooms together; it just holds the nearest real frame.
 
   python autopost/smooth.py --clip clip.mp4 --slow 3.1 --fps 30 --out smooth.mp4
-Runs on CPU (gpuid -1); no GPU needed.
+Runs on CPU with PyTorch; no GPU needed. Weights: autopost/rife/README.md.
 """
 import argparse
 import json
@@ -28,33 +28,51 @@ def read_frames(clip: str, w: int, h: int) -> list:
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", clip, "-f", "rawvideo", "-pix_fmt", "bgr24", "-"],
                          capture_output=True, check=True).stdout
     size = w * h * 3
-    return [np.frombuffer(raw[i:i + size], np.uint8).reshape(h, w, 3) for i in range(0, len(raw) - size + 1, size)]
+    return [np.frombuffer(raw[i:i + size], np.uint8).reshape(h, w, 3).copy() for i in range(0, len(raw) - size + 1, size)]
 
 
-def make_rife(threads: int):
-    import os
-    import re
-    import sys
+class TorchRife:
+    """RIFE v4.6 on CPU with PyTorch (same network VN-style apps use)."""
 
-    import rife_ncnn_vulkan_python as pkg
-    from rife_ncnn_vulkan_python import Rife
-    mdir = os.path.join(os.path.dirname(pkg.__file__), "models")
-    names = sorted(os.listdir(mdir)) if os.path.isdir(mdir) else []
-    print("models available:", names, file=sys.stderr)
+    def __init__(self, weights: str, w: int, h: int, threads: int):
+        import math
+        import sys
+        from pathlib import Path
 
-    def ver(name):
-        m = re.match(r"rife-v(\d+)(?:\.(\d+))?", name)
-        return (int(m.group(1)), int(m.group(2) or 0)) if m else (0, 0)
+        import torch
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from rife.ifnet_v4_6 import IFNet
 
-    picks = sorted([n for n in names if n.startswith("rife-v4") and "lite" not in n and "ensemble" not in n],
-                   key=ver, reverse=True) or names
-    errors = []
-    for model in picks:
-        try:
-            return Rife(gpuid=-1, model=model, num_threads=threads), model
-        except Exception as exc:
-            errors.append(f"{model}: {exc}")
-    raise RuntimeError("no RIFE model could be loaded: " + " | ".join(errors[:5]))
+        torch.set_num_threads(threads)
+        self.torch = torch
+        sd = torch.load(weights, map_location="cpu")
+        sd = {k.replace("module.", ""): v for k, v in sd.items() if "module." in k} or sd
+        self.net = IFNet(1.0, False)
+        self.net.load_state_dict(sd, strict=False)
+        self.net.eval()
+        self.w, self.h = w, h
+        self.pw, self.ph = math.ceil(w / 32) * 32, math.ceil(h / 32) * 32
+        self.div = torch.tensor([(self.pw - 1.0) / 2.0, (self.ph - 1.0) / 2.0])
+        hor = torch.linspace(-1.0, 1.0, self.pw).view(1, 1, 1, self.pw).expand(-1, -1, self.ph, -1)
+        ver = torch.linspace(-1.0, 1.0, self.ph).view(1, 1, self.ph, 1).expand(-1, -1, -1, self.pw)
+        self.grid = torch.cat([hor, ver], 1)
+        self._cache = {}
+
+    def _t(self, idx: int, img):
+        if idx not in self._cache:
+            if len(self._cache) > 4:
+                self._cache.clear()
+            t = self.torch.from_numpy(img).permute(2, 0, 1).unsqueeze(0).float() / 255.0
+            self._cache[idx] = self.torch.nn.functional.pad(t, (0, self.pw - self.w, 0, self.ph - self.h))
+        return self._cache[idx]
+
+    def mid(self, i: int, a, b, frac: float):
+        torch = self.torch
+        with torch.inference_mode():
+            t = torch.full([1, 1, self.ph, self.pw], float(frac))
+            out = self.net(self._t(i, a), self._t(i + 1, b), t, self.div, self.grid)
+        out = out[0, :, : self.h, : self.w].clamp(0, 1).mul(255).round().byte().permute(1, 2, 0).numpy()
+        return out
 
 
 def main() -> None:
@@ -65,6 +83,7 @@ def main() -> None:
     ap.add_argument("--out", required=True)
     ap.add_argument("--duration", type=float, default=0, help="output seconds (default: clip x slow)")
     ap.add_argument("--threads", type=int, default=4)
+    ap.add_argument("--weights", default="/tmp/rife/flownet_v4.6.pkl")
     ap.add_argument("--cut", type=float, default=18.0, help="mean pixel difference that counts as a hard cut")
     a = ap.parse_args()
 
@@ -72,7 +91,7 @@ def main() -> None:
     frames = read_frames(a.clip, w, h)
     n = len(frames)
     diffs = [float(np.abs(frames[i + 1].astype(np.int16) - frames[i]).mean()) for i in range(n - 1)]
-    rife, model = make_rife(a.threads)
+    rife, model = TorchRife(a.weights, w, h, a.threads), "rife-v4.6 (torch)"
     total = a.duration or (n / src_fps) * a.slow
     count = int(round(total * a.fps))
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{w}x{h}",
@@ -90,7 +109,7 @@ def main() -> None:
         elif diffs[i] > a.cut:  # hard cut: hold the nearer real frame, never blend two rooms
             img = frames[i] if frac < 0.5 else frames[i + 1]
         else:
-            img = np.asarray(rife.process_cv2(frames[i], frames[i + 1], timestep=frac), dtype=np.uint8)
+            img = rife.mid(i, frames[i], frames[i + 1], frac)
             made += 1
         enc.stdin.write(np.ascontiguousarray(img).tobytes())
     enc.stdin.close()

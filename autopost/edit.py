@@ -12,6 +12,7 @@ import base64
 import os
 import json
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -94,13 +95,18 @@ def turn_times(turns: list, text: str, alignment: dict, voice_start: float) -> l
 
 def build_filter(slow: float, total: float, cfg_edit: dict, overlay_idx: int, turns: list, tmp: Path) -> str:
     fps = int(cfg_edit.get("fps", 30))
-    if cfg_edit.get("interpolation", "mci") == "mci":
+    mode = cfg_edit.get("interpolation", "mci")
+    if mode == "rife":  # input 0 is already the AI slow-motion video at the final speed and fps
+        head = "[0:v]setpts=PTS-STARTPTS"
+    elif mode == "mci":
         smooth = f"minterpolate=fps={fps}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
     else:
         smooth = f"framerate=fps={fps}"
+    if mode != "rife":
+        head = ""
     zoom_terms = "+".join(f"0.10*max(0\\,1-abs(it-{tr['t']:.2f})/0.35)" for tr in turns) or "0"
     chain = [
-        f"[0:v]setpts={slow:.4f}*PTS,{smooth}",
+        head if mode == "rife" else f"[0:v]setpts={slow:.4f}*PTS,{smooth}",
         "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1",
         *([f"zoompan=z='1+{zoom_terms}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps={fps}"]
           if cfg_edit.get("zoom_punch", False) else []),
@@ -148,7 +154,13 @@ def render(job: dict, clip: Path, out: Path, voice_file: Path | None = None) -> 
         slow = max(float(ed["min_slow"]), min(float(ed["max_slow"]), total / clip_len))
         turns = turn_times(job.get("turns", []), job["voice_text"], alignment, voice_start)
 
-        inputs = ["-i", str(clip), "-i", str(voice), "-i", str(WHOOSH), "-loop", "1", "-i", str(overlay)]
+        src = clip
+        if ed.get("interpolation") == "rife":
+            src = tmp / "smooth.mp4"
+            subprocess.run([sys.executable, str(ROOT / "smooth.py"), "--clip", str(clip), "--slow", f"{slow:.4f}",
+                            "--fps", str(ed.get("fps", 30)), "--duration", f"{min(total, clip_len * slow):.2f}",
+                            "--threads", str(os.cpu_count() or 4), "--out", str(src)], check=True)
+        inputs = ["-i", str(src), "-i", str(voice), "-i", str(WHOOSH), "-loop", "1", "-i", str(overlay)]
         music = sorted([*MUSIC_DIR.glob("*.mp3"), *MUSIC_DIR.glob("*.m4a"), *MUSIC_DIR.glob("*.wav")])
         if music:
             pick = music[int(job.get("music_index", 0)) % len(music)]
