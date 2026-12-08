@@ -32,8 +32,12 @@ jobs:
           path: main
       - uses: actions/setup-python@v6
         with: { python-version: "3.11" }
-      - uses: FedericoCarboni/setup-ffmpeg@v3
-        with: { ffmpeg-version: release }
+      - name: Install ffmpeg (static build with drawtext)
+        run: |
+          curl -sSL -o /tmp/ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n7.1-latest-linux64-gpl-7.1.tar.xz
+          mkdir -p /tmp/ff && tar -xf /tmp/ff.tar.xz -C /tmp/ff --strip-components=1
+          echo "/tmp/ff/bin" >> "$GITHUB_PATH"
+          /tmp/ff/bin/ffmpeg -hide_banner -filters | grep -E " (drawtext|minterpolate|zoompan|sidechaincompress) "
       - name: Install tools
         run: |
           ffmpeg -hide_banner -version | head -1
