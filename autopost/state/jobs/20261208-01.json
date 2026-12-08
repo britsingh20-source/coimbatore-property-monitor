@@ -2,9 +2,9 @@
   "job_id": "20261208-01",
   "channel": "smartbuycart7",
   "status": "preview_ready",
-  "rendered_revision": 4,
+  "rendered_revision": 5,
   "error": null,
-  "rendered_at": "2026-12-08T23:17:19+05:30",
+  "rendered_at": "2026-12-08T23:46:35+05:30",
   "branch": "autopost/20261208",
   "caption": "₹42 Lakhs-ku Coimbatore-la thani veedu! 🏡\n\n📍 Kovilpalayam near, Vaiyampalayam\n🏠 2BHK Independent House\n📐 2 cents • 785 sqft built-up\n🚗 Car parking • DTCP approved\n🧭 West facing site, North facing door\n💰 42 Lakhs (negotiable) • 75% bank loan\n\n📞 Site visit: 9003787621\n\n#coimbatore #coimbatorerealestate #independenthouse #2bhk #houseforsale #vaiyampalayam #kovilpalayam #dtcpapproved #coimbatorehomes #smartbuycart7",
   "yt_title": "₹42 Lakhs 2BHK Independent House | Vaiyampalayam, Coimbatore #Shorts",
@@ -34,19 +34,19 @@
   ],
   "music_index": 1,
   "r2_clip": "autopost/20261208-01/clip.mp4",
-  "r2_final": "autopost/20261208-01/final-r4.mp4",
+  "r2_final": "autopost/20261208-01/final-r5.mp4",
   "render": {
     "channel": "smartbuycart7",
-    "slow_factor": 3.077,
-    "voice_seconds": 30.0,
-    "video_seconds": 30.85,
+    "slow_factor": 3.117,
+    "voice_seconds": 30.4,
+    "video_seconds": 31.25,
     "turns": [
       {
-        "t": 6.01,
+        "t": 6.09,
         "text": "₹42 LAKHS"
       },
       {
-        "t": 11.89,
+        "t": 12.13,
         "text": "DTCP APPROVED"
       }
     ]
