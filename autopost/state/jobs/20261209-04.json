@@ -1,59 +1,75 @@
 {
- "channel": "smartbuycart7",
- "caption": "Full cash illama plot vaangalaam! 🏦 80% bank loan available\n\n📍 Podanur to Chettipalayam Road, Coimbatore\n📐 3.6 cents • Frontage 33 ft x Length 48 ft\n🧭 North facing residential plot\n✅ DTCP approved\n🏦 Bank loan up to 80%\n💰 ₹13.90 Lakhs per cent\n\n📞 Site visit: 9003787621\n\n#coimbatore #coimbatorerealestate #podanur #chettipalayam #plotforsale #dtcpapproved #northfacing #coimbatoreplots #landforsale #smartbuycart7",
- "yt_title": "3.6 Cents DTCP Plot | Podanur–Chettipalayam Road ₹13.90L/cent #Shorts",
- "yt_description": "North facing 3.6 cents DTCP approved residential plot on Podanur to Chettipalayam Road, Coimbatore.\nSite: 33 ft frontage x 48 ft length\nPrice: ₹13.90 Lakhs per cent\nBank loan available up to 80%\n\nSite visit / details: 9003787621\n\n#Shorts #Coimbatore #Podanur #Chettipalayam #DTCPPlot",
- "hook": {
-  "type": "loan-myth",
-  "angle": "bank-loan",
-  "format": "who-said-question"
- },
- "property": {
-  "location": "Podanur to Chettipalayam Road, Coimbatore",
-  "bhk": "",
-  "type": "Residential Plot",
-  "land": "3.6 cents",
-  "price": "13.90 Lakhs per cent",
-  "source": "https://www.youtube.com/watch?v=NNDsguteq8E"
- },
- "batch": "20261209",
- "voice_text": "Plot vaanga kaila full cash irukkanum nu yaaru sonnaa? Eighty percent varaikkum bank loan kidaikkum. Aana wait... ithu Coimbatore, Podanur to Chettipalayam road la, north facing plot. Innoru vishayam... three point six cents, DTCP approved. Frontage thirty three feet, length forty eight feet. Price oru cent ku thirteen point nine lakhs. Site visit ku nine double zero three, seven eight seven, six two one ku call pannunga.",
- "turns": [
-  {
-   "at_text": "Aana wait",
-   "text": "PODANUR"
-  },
-  {
-   "at_text": "Innoru vishayam",
-   "text": "DTCP APPROVED"
-  }
- ],
- "music_index": 5,
- "job_id": "20261209-04",
- "status": "approved",
- "rendered_revision": 1,
- "rendered_at": "2026-12-09T11:13:08+05:30",
- "branch": "autopost/20261209",
- "r2_clip": "autopost/20261209-04/clip.mp4",
- "r2_final": "autopost/20261209-04/final-r1.mp4",
- "render": {
   "channel": "smartbuycart7",
-  "slow_factor": 2.694,
-  "voice_seconds": 26.16,
-  "video_seconds": 27.01,
+  "caption": "Full cash illama plot vaangalaam! 🏦 80% bank loan available\n\n📍 Podanur to Chettipalayam Road, Coimbatore\n📐 3.6 cents • Frontage 33 ft x Length 48 ft\n🧭 North facing residential plot\n✅ DTCP approved\n🏦 Bank loan up to 80%\n💰 ₹13.90 Lakhs per cent\n\n📞 Site visit: 9003787621\n\n#coimbatore #coimbatorerealestate #podanur #chettipalayam #plotforsale #dtcpapproved #northfacing #coimbatoreplots #landforsale #smartbuycart7",
+  "yt_title": "3.6 Cents DTCP Plot | Podanur–Chettipalayam Road ₹13.90L/cent #Shorts",
+  "yt_description": "North facing 3.6 cents DTCP approved residential plot on Podanur to Chettipalayam Road, Coimbatore.\nSite: 33 ft frontage x 48 ft length\nPrice: ₹13.90 Lakhs per cent\nBank loan available up to 80%\n\nSite visit / details: 9003787621\n\n#Shorts #Coimbatore #Podanur #Chettipalayam #DTCPPlot",
+  "hook": {
+    "type": "loan-myth",
+    "angle": "bank-loan",
+    "format": "who-said-question"
+  },
+  "property": {
+    "location": "Podanur to Chettipalayam Road, Coimbatore",
+    "bhk": "",
+    "type": "Residential Plot",
+    "land": "3.6 cents",
+    "price": "13.90 Lakhs per cent",
+    "source": "https://www.youtube.com/watch?v=NNDsguteq8E"
+  },
+  "batch": "20261209",
+  "voice_text": "Plot vaanga kaila full cash irukkanum nu yaaru sonnaa? Eighty percent varaikkum bank loan kidaikkum. Aana wait... ithu Coimbatore, Podanur to Chettipalayam road la, north facing plot. Innoru vishayam... three point six cents, DTCP approved. Frontage thirty three feet, length forty eight feet. Price oru cent ku thirteen point nine lakhs. Site visit ku nine double zero three, seven eight seven, six two one ku call pannunga.",
   "turns": [
-   {
-    "t": 5.73,
-    "text": "PODANUR"
-   },
-   {
-    "t": 11.57,
-    "text": "DTCP APPROVED"
-   }
-  ]
- },
- "error": null,
- "created_at": "2026-12-09T11:13:08+05:30",
- "approved_at": "2026-12-09T05:45:53Z",
- "approved_revision": 1
+    {
+      "at_text": "Aana wait",
+      "text": "PODANUR"
+    },
+    {
+      "at_text": "Innoru vishayam",
+      "text": "DTCP APPROVED"
+    }
+  ],
+  "music_index": 5,
+  "job_id": "20261209-04",
+  "status": "posted",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-09T11:13:08+05:30",
+  "branch": "autopost/20261209",
+  "r2_clip": "autopost/20261209-04/clip.mp4",
+  "r2_final": "autopost/20261209-04/final-r1.mp4",
+  "render": {
+    "channel": "smartbuycart7",
+    "slow_factor": 2.694,
+    "voice_seconds": 26.16,
+    "video_seconds": 27.01,
+    "turns": [
+      {
+        "t": 5.73,
+        "text": "PODANUR"
+      },
+      {
+        "t": 11.57,
+        "text": "DTCP APPROVED"
+      }
+    ]
+  },
+  "error": null,
+  "created_at": "2026-12-09T11:13:08+05:30",
+  "approved_at": "2026-12-09T05:45:53Z",
+  "approved_revision": 1,
+  "posted_at": "2026-12-09T20:14:09+05:30",
+  "slot": "2026-12-09 20:00",
+  "post_results": {
+    "instagram": {
+      "media_id": "18128652797515170",
+      "url": "https://www.instagram.com/reel/Dgu0euXh2fH/"
+    },
+    "instagram_story": {
+      "media_id": "18236655592332285"
+    },
+    "youtube": {
+      "video_id": "MZyp_yRO-ms",
+      "url": "https://youtube.com/shorts/MZyp_yRO-ms"
+    }
+  },
+  "post_errors": {}
 }
