@@ -1,0 +1,28 @@
+name: Voice job (ElevenLabs)
+on:
+  push:
+    branches: ['voice/**']
+    paths: ['voice_jobs/**/script.txt']
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate voice for each changed job
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+        run: |
+          for d in voice_jobs/*/; do
+            job=$(basename "$d")
+            [ -f "$d/script.txt" ] || continue
+            python3 voice_jobs/tts_with_timestamps.py "$job"
+          done
+      - name: Commit audio back to this branch
+        run: |
+          git config user.name "voice-bot"; git config user.email "voice-bot@users.noreply.github.com"
+          git add voice_jobs
+          git commit -m "Voice output [skip ci]" || echo "nothing to commit"
+          git push
