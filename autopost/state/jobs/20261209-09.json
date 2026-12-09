@@ -1,12 +1,12 @@
 {
   "channel": "kathavu-en",
-  "caption": "Bathroom queue tension illa! 🚿 Both bedrooms with attached bathrooms\n\n📍 Vadavalli–Thondamuthur Road, near Kongunadu Nursing College, Coimbatore\n🏡 2BHK independent house\n📐 3.75 cents land • 1350 sqft built-up\n🛋️ Hall 16×16 • Bedrooms 10×16 (both attached)\n🍳 Full interior kitchen • Separate dining & utility\n🚗 Car parking 15×16\n🧭 East facing\n💰 ₹90 Lakhs\n\n📞 Site visit: 7708781135\n\n#coimbatore #coimbatorerealestate #vadavalli #thondamuthur #2bhk #independenthouse #eastfacing #houseforsale #coimbatorehomes #kathavuen",
+  "caption": "Kitchen interior ready, azhagaana 2BHK! ✨ Both bedrooms with attached bathrooms\n\n📍 Vadavalli–Thondamuthur Road, near Kongunadu Nursing College, Coimbatore\n🏡 2BHK independent house\n📐 3.75 cents land • 1350 sqft built-up\n🛋️ Hall 16×16 • Bedrooms 10×16 (both attached)\n🍳 Full interior kitchen • Separate dining & utility\n🚗 Car parking 15×16\n🧭 East facing\n💰 ₹90 Lakhs\n\n📞 Site visit: 7708781135\n\n#coimbatore #coimbatorerealestate #vadavalli #thondamuthur #2bhk #independenthouse #eastfacing #houseforsale #coimbatorehomes #kathavuen",
   "yt_title": "2BHK East Facing House ₹90L | Vadavalli–Thondamuthur Rd #Shorts",
   "yt_description": "East facing 2BHK independent house, 1350 sqft on 3.75 cents, Vadavalli to Thondamuthur Road, near Kongunadu Nursing College, Coimbatore.\nHall 16x16 • 2 bedrooms 10x16, both with attached bathrooms • Full interior kitchen • Separate dining & utility • Car parking 15x16\nPrice: ₹90 Lakhs\n\nSite visit / details: 7708781135\n\n#Shorts #Coimbatore #Vadavalli #Thondamuthur #2BHK",
   "hook": {
-    "type": "bathroom-pain",
-    "angle": "attached-bathrooms",
-    "format": "morning-routine-question"
+    "type": "dream-home",
+    "angle": "interior-ready-kitchen",
+    "format": "desire-question"
   },
   "property": {
     "location": "Vadavalli to Thondamuthur Road, near Kongunadu Nursing College, Coimbatore",
@@ -19,7 +19,7 @@
     "source": "https://www.youtube.com/watch?v=CZ1uHLM6aww"
   },
   "batch": "20261209",
-  "voice_text": "Kaalaila office kilambum podhu, bathroom-kku queue nikkureengala? Inga rendu bedroom-kkum attached bathroom. Ippo kelunga... Vadavalli, Thondamuthur Road la, Kongunadu Nursing College pakkam, east facing veedu. Ulla vaanga... three point seven five cents la thirteen fifty square feet. Hall sixteen by sixteen, rendu bedroom ten by sixteen. Full interior kitchen, separate dining, utility area. Car parking fifteen by sixteen. Price ninety lakhs. Site visit ku seven seven zero eight, seven eight one, one one three five ku call pannunga.",
+  "voice_text": "Kitchen interior ellam mudinja, oru azhagaana sontha veedu venuma? Rendu bedroom-kkum attached bathroom irukku. Ippo kelunga... Vadavalli, Thondamuthur Road la, Kongunadu Nursing College pakkam, east facing veedu. Ulla vaanga... three point seven five cents la thirteen fifty square feet. Hall sixteen by sixteen, rendu bedroom ten by sixteen. Separate dining, utility area. Car parking fifteen by sixteen. Price ninety lakhs. Site visit ku seven seven zero eight, seven eight one, one one three five ku call pannunga.",
   "turns": [
     {
       "at_text": "Ippo kelunga",
@@ -33,23 +33,23 @@
   "music_index": 10,
   "job_id": "20261209-09",
   "status": "preview_ready",
-  "rendered_revision": 1,
-  "rendered_at": "2026-12-09T21:45:33+05:30",
+  "rendered_revision": 2,
+  "rendered_at": "2026-12-09T21:56:31+05:30",
   "branch": "autopost/20261209",
   "r2_clip": "autopost/20261209-09/clip.mp4",
-  "r2_final": "autopost/20261209-09/final-r1.mp4",
+  "r2_final": "autopost/20261209-09/final-r2.mp4",
   "render": {
     "channel": "kathavu-en",
-    "slow_factor": 3.5,
-    "voice_seconds": 34.4,
-    "video_seconds": 35.25,
+    "slow_factor": 3.348,
+    "voice_seconds": 32.72,
+    "video_seconds": 33.57,
     "turns": [
       {
-        "t": 7.09,
+        "t": 6.89,
         "text": "EAST FACING"
       },
       {
-        "t": 13.4,
+        "t": 13.0,
         "text": "2BHK • 1350 SQFT"
       }
     ]
