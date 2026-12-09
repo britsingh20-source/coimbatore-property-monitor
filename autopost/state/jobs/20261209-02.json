@@ -1,58 +1,74 @@
 {
- "channel": "veeducbe7",
- "caption": "Rent-ku bye! Sontha 3BHK villa 🏡 Karamadai, Coimbatore\n\n📍 Karamadai, Mettupalayam Road, Coimbatore\n🏠 3BHK Independent Villa • Semi furnished\n📐 3.5 cents • 2400 sqft built-up\n🧭 North facing site & North facing door\n🚗 Covered car parking • DTCP approved\n💰 80 Lakhs (negotiable) • 75% bank loan\n\n📞 Site visit: 7845844721\n\n#coimbatore #coimbatorerealestate #karamadai #mettupalayamroad #3bhk #villaforsale #independenthouse #dtcpapproved #coimbatorehomes #veeducbe7",
- "yt_title": "₹80L 3BHK Villa, 2400 sqft | Karamadai, Mettupalayam Rd #Shorts",
- "yt_description": "3BHK semi furnished independent villa for sale in Karamadai, Mettupalayam Road, Coimbatore.\nPrice: 80 Lakhs (negotiable) | 75% bank loan available\nLand: 3.5 cents | Built-up: 2400 sqft\nNorth facing site, North facing main door | Covered car parking | DTCP approved\n\nSite visit / details: 7845844721\n\n#Shorts #Coimbatore #Villa #3BHK #Karamadai",
- "hook": {
-  "type": "rent-vs-own",
-  "angle": "ownership",
-  "format": "pain-question"
- },
- "property": {
-  "location": "Karamadai, Mettupalayam Road, Coimbatore",
-  "bhk": "3",
-  "type": "Independent House",
-  "price": "80 Lakhs",
-  "source": "https://www.youtube.com/watch?v=DHE1QPMrL7w"
- },
- "batch": "20261209",
- "voice_text": "Maasa maasam rent kattiye salichu poyiteengala? Sontha villa vaanga ithu thaan correct time. Ippo paarunga... ithu Coimbatore, Mettupalayam Road la, Karamadai pakkathula irukku. Ulla vaanga... three point five cents land la, three BHK semi furnished villa, twenty four hundred square feet. North facing site, north facing door, covered car parking, DTCP approved. Price eighty lakhs, negotiable, seventy five percent bank loan kidaikum. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
- "turns": [
-  {
-   "at_text": "Ippo paarunga",
-   "text": "KARAMADAI"
-  },
-  {
-   "at_text": "Ulla vaanga",
-   "text": "3BHK VILLA"
-  }
- ],
- "music_index": 3,
- "job_id": "20261209-02",
- "status": "approved",
- "rendered_revision": 1,
- "rendered_at": "2026-12-09T08:07:02+05:30",
- "branch": "autopost/20261209",
- "r2_clip": "autopost/20261209-02/clip.mp4",
- "r2_final": "autopost/20261209-02/final-r1.mp4",
- "render": {
   "channel": "veeducbe7",
-  "slow_factor": 3.157,
-  "voice_seconds": 30.8,
-  "video_seconds": 31.65,
+  "caption": "Rent-ku bye! Sontha 3BHK villa 🏡 Karamadai, Coimbatore\n\n📍 Karamadai, Mettupalayam Road, Coimbatore\n🏠 3BHK Independent Villa • Semi furnished\n📐 3.5 cents • 2400 sqft built-up\n🧭 North facing site & North facing door\n🚗 Covered car parking • DTCP approved\n💰 80 Lakhs (negotiable) • 75% bank loan\n\n📞 Site visit: 7845844721\n\n#coimbatore #coimbatorerealestate #karamadai #mettupalayamroad #3bhk #villaforsale #independenthouse #dtcpapproved #coimbatorehomes #veeducbe7",
+  "yt_title": "₹80L 3BHK Villa, 2400 sqft | Karamadai, Mettupalayam Rd #Shorts",
+  "yt_description": "3BHK semi furnished independent villa for sale in Karamadai, Mettupalayam Road, Coimbatore.\nPrice: 80 Lakhs (negotiable) | 75% bank loan available\nLand: 3.5 cents | Built-up: 2400 sqft\nNorth facing site, North facing main door | Covered car parking | DTCP approved\n\nSite visit / details: 7845844721\n\n#Shorts #Coimbatore #Villa #3BHK #Karamadai",
+  "hook": {
+    "type": "rent-vs-own",
+    "angle": "ownership",
+    "format": "pain-question"
+  },
+  "property": {
+    "location": "Karamadai, Mettupalayam Road, Coimbatore",
+    "bhk": "3",
+    "type": "Independent House",
+    "price": "80 Lakhs",
+    "source": "https://www.youtube.com/watch?v=DHE1QPMrL7w"
+  },
+  "batch": "20261209",
+  "voice_text": "Maasa maasam rent kattiye salichu poyiteengala? Sontha villa vaanga ithu thaan correct time. Ippo paarunga... ithu Coimbatore, Mettupalayam Road la, Karamadai pakkathula irukku. Ulla vaanga... three point five cents land la, three BHK semi furnished villa, twenty four hundred square feet. North facing site, north facing door, covered car parking, DTCP approved. Price eighty lakhs, negotiable, seventy five percent bank loan kidaikum. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
   "turns": [
-   {
-    "t": 5.81,
-    "text": "KARAMADAI"
-   },
-   {
-    "t": 10.68,
-    "text": "3BHK VILLA"
-   }
-  ]
- },
- "error": null,
- "created_at": "2026-12-09T08:07:02+05:30",
- "approved_at": "2026-12-09T02:51:40Z",
- "approved_revision": 1
+    {
+      "at_text": "Ippo paarunga",
+      "text": "KARAMADAI"
+    },
+    {
+      "at_text": "Ulla vaanga",
+      "text": "3BHK VILLA"
+    }
+  ],
+  "music_index": 3,
+  "job_id": "20261209-02",
+  "status": "posted",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-09T08:07:02+05:30",
+  "branch": "autopost/20261209",
+  "r2_clip": "autopost/20261209-02/clip.mp4",
+  "r2_final": "autopost/20261209-02/final-r1.mp4",
+  "render": {
+    "channel": "veeducbe7",
+    "slow_factor": 3.157,
+    "voice_seconds": 30.8,
+    "video_seconds": 31.65,
+    "turns": [
+      {
+        "t": 5.81,
+        "text": "KARAMADAI"
+      },
+      {
+        "t": 10.68,
+        "text": "3BHK VILLA"
+      }
+    ]
+  },
+  "error": null,
+  "created_at": "2026-12-09T08:07:02+05:30",
+  "approved_at": "2026-12-09T02:51:40Z",
+  "approved_revision": 1,
+  "posted_at": "2026-12-09T13:14:19+05:30",
+  "slot": "2026-12-09 13:00",
+  "post_results": {
+    "instagram": {
+      "media_id": "18294275128291939",
+      "url": "https://www.instagram.com/reel/DguEbYCPXi4/"
+    },
+    "instagram_story": {
+      "media_id": "18027710834707252"
+    },
+    "youtube": {
+      "video_id": "VLiSVkU7YhA",
+      "url": "https://youtube.com/shorts/VLiSVkU7YhA"
+    }
+  },
+  "post_errors": {}
 }
