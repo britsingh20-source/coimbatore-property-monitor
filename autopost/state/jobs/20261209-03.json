@@ -1,58 +1,74 @@
 {
- "channel": "veedu-vaanga",
- "caption": "Oru portion-a, full building-a? Unga choice! 🏢 Pannimadai, Coimbatore\n\n📍 Pannimadai, near Thudiyalur, Coimbatore\n🏢 Independent building • 3 separate 2BHK portions\n📐 3.1 cents (1350 sqft, 30 x 45) • 5350 sqft built-up\n🧭 West facing plot, North facing main doors\n🚗 Full car parking on ground floor • Lift provision • Security room\n💰 Full building ₹2.10 Crores | Single 2BHK portion ₹70 Lakhs\n\n📞 Site visit: 9629627467\n\n#coimbatore #coimbatorerealestate #pannimadai #thudiyalur #2bhk #buildingforsale #investmentproperty #coimbatorehomes #houseforsale #veeduvaanga",
- "yt_title": "3 x 2BHK Building ₹2.10 Cr / Portion ₹70L | Pannimadai #Shorts",
- "yt_description": "Independent building with 3 separate 2BHK portions for sale in Pannimadai, near Thudiyalur, Coimbatore.\nFull building: ₹2.10 Crores | Individual 2BHK portion: ₹70 Lakhs\nLand: 3.1 cents (1350 sqft, 30 x 45) | Built-up: 5350 sqft\nWest facing plot, North facing main doors\nGround floor: full car parking, lift provision, security room, outside bathroom\n\nSite visit / details: 9629627467\n\n#Shorts #Coimbatore #2BHK #Pannimadai #Thudiyalur",
- "hook": {
-  "type": "choice-question",
-  "angle": "investment",
-  "format": "either-or"
- },
- "property": {
-  "location": "Pannimadai, near Thudiyalur, Coimbatore",
-  "bhk": "2 (x3 portions)",
-  "type": "Independent Building",
-  "price": "2.10 Crores / 70 Lakhs per portion",
-  "source": "https://www.youtube.com/watch?v=SEpOoE7f-o8"
- },
- "batch": "20261209",
- "voice_text": "Oru two BHK portion vaangalaama, illa full building-e vaangalaama? Rendukkum inga option irukku. Aana kelunga... ithu Coimbatore, Thudiyalur pakkathula, Pannimadai area la irukku. Ithu mattum illa... three point one cents land, fifty three fifty square feet building. Ground floor la full car parking, lift provision, security room. Mela moonu floor la, moonu thani two BHK portions. Full building two crore ten lakhs, illa oru portion seventy lakhs. Site visit ku nine six two nine, six two seven, four six seven ku call pannunga.",
- "turns": [
-  {
-   "at_text": "Aana kelunga",
-   "text": "PANNIMADAI"
-  },
-  {
-   "at_text": "Ithu mattum illa",
-   "text": "3 x 2BHK"
-  }
- ],
- "music_index": 4,
- "job_id": "20261209-03",
- "status": "approved",
- "rendered_revision": 1,
- "rendered_at": "2026-12-09T08:40:51+05:30",
- "branch": "autopost/20261209",
- "r2_clip": "autopost/20261209-03/clip.mp4",
- "r2_final": "autopost/20261209-03/final-r1.mp4",
- "render": {
   "channel": "veedu-vaanga",
-  "slow_factor": 3.364,
-  "voice_seconds": 32.88,
-  "video_seconds": 33.73,
+  "caption": "Oru portion-a, full building-a? Unga choice! 🏢 Pannimadai, Coimbatore\n\n📍 Pannimadai, near Thudiyalur, Coimbatore\n🏢 Independent building • 3 separate 2BHK portions\n📐 3.1 cents (1350 sqft, 30 x 45) • 5350 sqft built-up\n🧭 West facing plot, North facing main doors\n🚗 Full car parking on ground floor • Lift provision • Security room\n💰 Full building ₹2.10 Crores | Single 2BHK portion ₹70 Lakhs\n\n📞 Site visit: 9629627467\n\n#coimbatore #coimbatorerealestate #pannimadai #thudiyalur #2bhk #buildingforsale #investmentproperty #coimbatorehomes #houseforsale #veeduvaanga",
+  "yt_title": "3 x 2BHK Building ₹2.10 Cr / Portion ₹70L | Pannimadai #Shorts",
+  "yt_description": "Independent building with 3 separate 2BHK portions for sale in Pannimadai, near Thudiyalur, Coimbatore.\nFull building: ₹2.10 Crores | Individual 2BHK portion: ₹70 Lakhs\nLand: 3.1 cents (1350 sqft, 30 x 45) | Built-up: 5350 sqft\nWest facing plot, North facing main doors\nGround floor: full car parking, lift provision, security room, outside bathroom\n\nSite visit / details: 9629627467\n\n#Shorts #Coimbatore #2BHK #Pannimadai #Thudiyalur",
+  "hook": {
+    "type": "choice-question",
+    "angle": "investment",
+    "format": "either-or"
+  },
+  "property": {
+    "location": "Pannimadai, near Thudiyalur, Coimbatore",
+    "bhk": "2 (x3 portions)",
+    "type": "Independent Building",
+    "price": "2.10 Crores / 70 Lakhs per portion",
+    "source": "https://www.youtube.com/watch?v=SEpOoE7f-o8"
+  },
+  "batch": "20261209",
+  "voice_text": "Oru two BHK portion vaangalaama, illa full building-e vaangalaama? Rendukkum inga option irukku. Aana kelunga... ithu Coimbatore, Thudiyalur pakkathula, Pannimadai area la irukku. Ithu mattum illa... three point one cents land, fifty three fifty square feet building. Ground floor la full car parking, lift provision, security room. Mela moonu floor la, moonu thani two BHK portions. Full building two crore ten lakhs, illa oru portion seventy lakhs. Site visit ku nine six two nine, six two seven, four six seven ku call pannunga.",
   "turns": [
-   {
-    "t": 6.45,
-    "text": "PANNIMADAI"
-   },
-   {
-    "t": 11.33,
-    "text": "3 x 2BHK"
-   }
-  ]
- },
- "error": null,
- "created_at": "2026-12-09T08:40:51+05:30",
- "approved_at": "2026-12-09T03:29:34Z",
- "approved_revision": 1
+    {
+      "at_text": "Aana kelunga",
+      "text": "PANNIMADAI"
+    },
+    {
+      "at_text": "Ithu mattum illa",
+      "text": "3 x 2BHK"
+    }
+  ],
+  "music_index": 4,
+  "job_id": "20261209-03",
+  "status": "posted",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-09T08:40:51+05:30",
+  "branch": "autopost/20261209",
+  "r2_clip": "autopost/20261209-03/clip.mp4",
+  "r2_final": "autopost/20261209-03/final-r1.mp4",
+  "render": {
+    "channel": "veedu-vaanga",
+    "slow_factor": 3.364,
+    "voice_seconds": 32.88,
+    "video_seconds": 33.73,
+    "turns": [
+      {
+        "t": 6.45,
+        "text": "PANNIMADAI"
+      },
+      {
+        "t": 11.33,
+        "text": "3 x 2BHK"
+      }
+    ]
+  },
+  "error": null,
+  "created_at": "2026-12-09T08:40:51+05:30",
+  "approved_at": "2026-12-09T03:29:34Z",
+  "approved_revision": 1,
+  "posted_at": "2026-12-09T18:15:37+05:30",
+  "slot": "2026-12-09 18:00",
+  "post_results": {
+    "instagram": {
+      "media_id": "17980628412175888",
+      "url": "https://www.instagram.com/reel/Dgum3L_B42B/"
+    },
+    "instagram_story": {
+      "media_id": "18119719310150623"
+    },
+    "youtube": {
+      "video_id": "_SGqIgc1frw",
+      "url": "https://youtube.com/shorts/_SGqIgc1frw"
+    }
+  },
+  "post_errors": {}
 }
