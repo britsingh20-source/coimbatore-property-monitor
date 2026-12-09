@@ -1,0 +1,57 @@
+{
+  "channel": "kathavu-en",
+  "caption": "Narrow road tension illa! 🛣️ 40 ft wide tar road in front\n\n📍 Keeranatham, near Saravanampatti, Coimbatore\n🏡 3BHK independent house • Semi-gated community\n📐 2000 sqft land\n🧭 East facing\n🚗 1 covered car parking\n💰 ₹1.05 Crore\n\n📞 Site visit: 7708781135\n\n#coimbatore #coimbatorerealestate #saravanampatti #keeranatham #3bhk #independenthouse #eastfacing #houseforsale #coimbatorehomes #kathavuen",
+  "yt_title": "3BHK East Facing House ₹1.05 Cr | Keeranatham, Saravanampatti #Shorts",
+  "yt_description": "East facing 3BHK independent house on 2000 sqft land in Keeranatham, near Saravanampatti, Coimbatore.\nSemi-gated community • 40 ft wide tar road • 1 covered car parking\nPrice: ₹1.05 Crore\n\nSite visit / details: 7708781135\n\n#Shorts #Coimbatore #Saravanampatti #Keeranatham #3BHK",
+  "hook": {
+    "type": "road-pain",
+    "angle": "access",
+    "format": "scenario-question"
+  },
+  "property": {
+    "location": "Keeranatham, near Saravanampatti, Coimbatore",
+    "bhk": "3",
+    "type": "Independent House",
+    "land": "2000 sqft",
+    "price": "1.05 Crore",
+    "source": "https://www.youtube.com/watch?v=7q4AtT_35gA"
+  },
+  "batch": "20261209",
+  "voice_text": "Car eduthuttu veetukku pogum podhu, kutti sandhu tension-aa? Inga munnaadi forty feet wide tar road. Aana wait... ithu Saravanampatti pakkathula, Keeranatham la, oru semi gated community. Innoru vishayam... two thousand square feet land la, east facing three BHK independent house. Oru covered car parking irukku. Price one crore five lakhs. Site visit ku seven seven zero eight, seven eight one, one one three five ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Aana wait",
+      "text": "KEERANATHAM"
+    },
+    {
+      "at_text": "Innoru vishayam",
+      "text": "3BHK • EAST FACING"
+    }
+  ],
+  "music_index": 6,
+  "job_id": "20261209-05",
+  "status": "preview_ready",
+  "rendered_revision": 2,
+  "rendered_at": "2026-12-09T11:38:45+05:30",
+  "branch": "autopost/20261209",
+  "r2_clip": "autopost/20261209-05/clip.mp4",
+  "r2_final": "autopost/20261209-05/final-r2.mp4",
+  "render": {
+    "channel": "kathavu-en",
+    "slow_factor": 2.813,
+    "voice_seconds": 27.36,
+    "video_seconds": 28.21,
+    "turns": [
+      {
+        "t": 6.41,
+        "text": "KEERANATHAM"
+      },
+      {
+        "t": 12.53,
+        "text": "3BHK • EAST FACING"
+      }
+    ]
+  },
+  "error": null,
+  "created_at": "2026-12-09T11:38:45+05:30"
+}
