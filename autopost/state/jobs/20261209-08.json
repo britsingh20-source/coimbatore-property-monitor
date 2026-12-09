@@ -1,0 +1,57 @@
+{
+  "channel": "smartbuycart7",
+  "caption": "Japandi design 3BHK! 🌿 Calm, clean, modern living\n\n📍 Idigarai, near Thudiyalur, Coimbatore\n🏡 3BHK independent house • Gated community\n📐 5 cents land\n🚗 1 covered car parking\n💰 ₹98 Lakhs\n\n📞 Site visit: 9003787621\n\n#coimbatore #coimbatorerealestate #thudiyalur #idigarai #japandi #3bhk #gatedcommunity #independenthouse #houseforsale #smartbuycart7",
+  "yt_title": "Japandi 3BHK House ₹98L | 5 Cents, Idigarai, Thudiyalur #Shorts",
+  "yt_description": "Japandi design 3BHK independent house on 5 cents in a gated community, Idigarai, near Thudiyalur, Coimbatore.\n1 covered car parking\nPrice: ₹98 Lakhs\n\nSite visit / details: 9003787621\n\n#Shorts #Coimbatore #Thudiyalur #Idigarai #Japandi",
+  "hook": {
+    "type": "design-curiosity",
+    "angle": "interior-style",
+    "format": "have-you-heard-question"
+  },
+  "property": {
+    "location": "Idigarai, near Thudiyalur, Coimbatore",
+    "bhk": "3",
+    "type": "Independent House",
+    "land": "5 cents",
+    "price": "98 Lakhs",
+    "source": "https://www.youtube.com/watch?v=UPsB6FD4Psg"
+  },
+  "batch": "20261209",
+  "voice_text": "Japandi design nu kelvi pattirukkeengala? Japan simplicity, Scandinavian warmth, rendum serndha oru calm, clean look. Ippo paarunga... ithu Thudiyalur pakkathula, Idigarai la, oru gated community kulla, five cents land. Mukkiyamaana vishayam... three BHK independent house, full Japandi style la. Oru covered car parking irukku. Price ninety eight lakhs. Site visit ku nine double zero three, seven eight seven, six two one ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Ippo paarunga",
+      "text": "IDIGARAI • GATED"
+    },
+    {
+      "at_text": "Mukkiyamaana vishayam",
+      "text": "3BHK • 5 CENTS"
+    }
+  ],
+  "music_index": 9,
+  "job_id": "20261209-08",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-09T21:25:39+05:30",
+  "branch": "autopost/20261209",
+  "r2_clip": "autopost/20261209-08/clip.mp4",
+  "r2_final": "autopost/20261209-08/final-r1.mp4",
+  "render": {
+    "channel": "smartbuycart7",
+    "slow_factor": 3.005,
+    "voice_seconds": 29.28,
+    "video_seconds": 30.13,
+    "turns": [
+      {
+        "t": 8.93,
+        "text": "IDIGARAI • GATED"
+      },
+      {
+        "t": 15.72,
+        "text": "3BHK • 5 CENTS"
+      }
+    ]
+  },
+  "error": null,
+  "created_at": "2026-12-09T21:25:39+05:30"
+}
