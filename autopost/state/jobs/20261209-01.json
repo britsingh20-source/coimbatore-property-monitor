@@ -1,56 +1,58 @@
 {
+ "channel": "kathavu-en",
+ "caption": "Gated community-la plot! 🏡 Veerakeralam, Coimbatore\n\n📍 Veerakeralam, Coimbatore\n📐 1.82 cents • 19 x 42\n🧭 East facing plot\n🛣️ 30 ft tar road\n🏘️ Gated community with amenities\n💰 Total price: 40 Lakhs\n\n📞 Site visit: 7708781135\n\n#coimbatore #coimbatorerealestate #veerakeralam #plotforsale #coimbatoreplots #gatedcommunity #eastfacing #residentialplot #landforsale #kathavuen",
+ "yt_title": "₹40L East Facing Plot, Gated Community | Veerakeralam #Shorts",
+ "yt_description": "East facing residential plot for sale in Veerakeralam, Coimbatore.\nLand: 1.82 cents (19 x 42) | 30 ft tar road\nInside a gated community project with amenities\nTotal price: 40 Lakhs\n\nSite visit / details: 7708781135\n\n#Shorts #Coimbatore #PlotForSale #GatedCommunity #Veerakeralam",
+ "hook": {
+  "type": "safety-question",
+  "angle": "gated-community",
+  "format": "question"
+ },
+ "property": {
+  "location": "Veerakeralam, Coimbatore",
+  "bhk": "",
+  "type": "Residential Plot",
+  "price": "40 Lakhs",
+  "source": "https://www.youtube.com/watch?v=3RDFXPMS42k"
+ },
+ "batch": "20261209",
+ "voice_text": "Plot vaangum podhu, family safety pathi yosichirukeengala? Open land vida, gated community thaan best. Ippo paarunga... ithu Coimbatore, Veerakeralam la, gated community project kulla. Mukkiyamaana vishayam... East facing plot, one point eight two cents, nineteen by forty two size. Munnadi thirty feet tar road, project kulla amenities um irukku. Total price forty lakhs mattum. Site visit ku seven seven zero eight, seven eight one, one three five ku call pannunga.",
+ "turns": [
+  {
+   "at_text": "Ippo paarunga",
+   "text": "GATED COMMUNITY"
+  },
+  {
+   "at_text": "Mukkiyamaana vishayam",
+   "text": "₹40 LAKHS"
+  }
+ ],
+ "music_index": 2,
+ "job_id": "20261209-01",
+ "status": "approved",
+ "rendered_revision": 2,
+ "rendered_at": "2026-12-09T03:03:02+05:30",
+ "branch": "autopost/20261209",
+ "r2_clip": "autopost/20261209-01/clip.mp4",
+ "r2_final": "autopost/20261209-01/final-r2.mp4",
+ "render": {
   "channel": "kathavu-en",
-  "caption": "Gated community-la plot! 🏡 Veerakeralam, Coimbatore\n\n📍 Veerakeralam, Coimbatore\n📐 1.82 cents • 19 x 42\n🧭 East facing plot\n🛣️ 30 ft tar road\n🏘️ Gated community with amenities\n💰 Total price: 40 Lakhs\n\n📞 Site visit: 7708781135\n\n#coimbatore #coimbatorerealestate #veerakeralam #plotforsale #coimbatoreplots #gatedcommunity #eastfacing #residentialplot #landforsale #kathavuen",
-  "yt_title": "₹40L East Facing Plot, Gated Community | Veerakeralam #Shorts",
-  "yt_description": "East facing residential plot for sale in Veerakeralam, Coimbatore.\nLand: 1.82 cents (19 x 42) | 30 ft tar road\nInside a gated community project with amenities\nTotal price: 40 Lakhs\n\nSite visit / details: 7708781135\n\n#Shorts #Coimbatore #PlotForSale #GatedCommunity #Veerakeralam",
-  "hook": {
-    "type": "safety-question",
-    "angle": "gated-community",
-    "format": "question"
-  },
-  "property": {
-    "location": "Veerakeralam, Coimbatore",
-    "bhk": "",
-    "type": "Residential Plot",
-    "price": "40 Lakhs",
-    "source": "https://www.youtube.com/watch?v=3RDFXPMS42k"
-  },
-  "batch": "20261209",
-  "voice_text": "Plot vaangum podhu, family safety pathi yosichirukeengala? Open land vida, gated community thaan best. Ippo paarunga... ithu Coimbatore, Veerakeralam la, gated community project kulla. Mukkiyamaana vishayam... East facing plot, one point eight two cents, nineteen by forty two size. Munnadi thirty feet tar road, project kulla amenities um irukku. Total price forty lakhs mattum. Site visit ku seven seven zero eight, seven eight one, one three five ku call pannunga.",
+  "slow_factor": 2.925,
+  "voice_seconds": 28.48,
+  "video_seconds": 29.33,
   "turns": [
-    {
-      "at_text": "Ippo paarunga",
-      "text": "GATED COMMUNITY"
-    },
-    {
-      "at_text": "Mukkiyamaana vishayam",
-      "text": "₹40 LAKHS"
-    }
-  ],
-  "music_index": 2,
-  "job_id": "20261209-01",
-  "status": "preview_ready",
-  "rendered_revision": 2,
-  "rendered_at": "2026-12-09T03:03:02+05:30",
-  "branch": "autopost/20261209",
-  "r2_clip": "autopost/20261209-01/clip.mp4",
-  "r2_final": "autopost/20261209-01/final-r2.mp4",
-  "render": {
-    "channel": "kathavu-en",
-    "slow_factor": 2.925,
-    "voice_seconds": 28.48,
-    "video_seconds": 29.33,
-    "turns": [
-      {
-        "t": 6.85,
-        "text": "GATED COMMUNITY"
-      },
-      {
-        "t": 11.89,
-        "text": "₹40 LAKHS"
-      }
-    ]
-  },
-  "error": null,
-  "created_at": "2026-12-09T02:48:54+05:30"
+   {
+    "t": 6.85,
+    "text": "GATED COMMUNITY"
+   },
+   {
+    "t": 11.89,
+    "text": "₹40 LAKHS"
+   }
+  ]
+ },
+ "error": null,
+ "created_at": "2026-12-09T02:48:54+05:30",
+ "approved_at": "2026-12-09T01:37:27Z",
+ "approved_revision": 2
 }
