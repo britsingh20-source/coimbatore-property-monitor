@@ -11,6 +11,9 @@ body = {
     "language_code": cfg["language_code"],
     "voice_settings": {k: cfg[k] for k in ("stability", "similarity_boost", "style", "speed")},
 }
+over = f"voice_jobs/{job}/settings.json"
+if os.path.exists(over):
+    body["voice_settings"].update(json.load(open(over)))
 req = urllib.request.Request(
     f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_192",
     data=json.dumps(body).encode(),
