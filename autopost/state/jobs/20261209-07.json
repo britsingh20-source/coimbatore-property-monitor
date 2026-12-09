@@ -1,0 +1,59 @@
+{
+  "channel": "veedu-vaanga",
+  "caption": "Joint family-ku periya veedu! 🏡 2400 sqft villa\n\n📍 Karamadai, Mettupalayam Road, Coimbatore\n🏠 3BHK semi-furnished villa\n📐 3.5 cents land • 2400 sqft built-up\n🧭 North facing (main door north)\n✅ DTCP approved\n🚗 1 covered car parking\n🏦 75% bank loan available\n💰 ₹80 Lakhs (negotiable)\n\n📞 Site visit: 9629627467\n\n#coimbatore #coimbatorerealestate #karamadai #mettupalayamroad #3bhk #villaforsale #dtcpapproved #northfacing #coimbatorehomes #veeduvaanga",
+  "yt_title": "3BHK Villa 2400 sqft ₹80L | Karamadai, Mettupalayam Rd #Shorts",
+  "yt_description": "North facing 3BHK semi-furnished villa, 2400 sqft built-up on 3.5 cents, Karamadai, Mettupalayam Road, Coimbatore.\nDTCP approved • 1 covered car parking • 75% bank loan available\nPrice: ₹80 Lakhs (negotiable)\n\nSite visit / details: 9629627467\n\n#Shorts #Coimbatore #Karamadai #Mettupalayam #3BHK",
+  "hook": {
+    "type": "family-size",
+    "angle": "big-space",
+    "format": "who-needs-question"
+  },
+  "property": {
+    "location": "Karamadai, Mettupalayam Road, Coimbatore",
+    "bhk": "3",
+    "type": "Independent House",
+    "land": "3.5 Cents",
+    "built_up": "2400 sqft",
+    "facing": "North",
+    "price": "80 Lakhs",
+    "source": "https://www.youtube.com/watch?v=DHE1QPMrL7w"
+  },
+  "batch": "20261209",
+  "voice_text": "Joint family-ku periya veedu thedureengala? Two thousand four hundred square feet, ellarukkum thaaraalamaa idam irukku. Ippo kelunga... ithu Mettupalayam Road la, Karamadai la, three point five cents land la north facing villa. Innoru vishayam... three BHK, semi furnished, DTCP approved. Oru covered car parking irukku. Seventy five percent bank loan kidaikkum. Price eighty lakhs, negotiable. Site visit ku nine six two nine, six two seven, four six seven ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Ippo kelunga",
+      "text": "KARAMADAI"
+    },
+    {
+      "at_text": "Innoru vishayam",
+      "text": "3BHK • DTCP APPROVED"
+    }
+  ],
+  "music_index": 8,
+  "job_id": "20261209-07",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-09T21:12:18+05:30",
+  "branch": "autopost/20261209",
+  "r2_clip": "autopost/20261209-07/clip.mp4",
+  "r2_final": "autopost/20261209-07/final-r1.mp4",
+  "render": {
+    "channel": "veedu-vaanga",
+    "slow_factor": 2.957,
+    "voice_seconds": 28.8,
+    "video_seconds": 29.65,
+    "turns": [
+      {
+        "t": 6.85,
+        "text": "KARAMADAI"
+      },
+      {
+        "t": 13.33,
+        "text": "3BHK • DTCP APPROVED"
+      }
+    ]
+  },
+  "error": null,
+  "created_at": "2026-12-09T21:12:18+05:30"
+}
