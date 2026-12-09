@@ -1,11 +1,12 @@
 name: Autopost - post approved reels on schedule
 
 # Slots (IST) live in autopost/config/channels.json: 07:00 10:00 13:00 18:00 20:00 21:30.
-# Runs every 30 min; posts only when a slot is due and unused. Manual run with force=true posts one now.
+# Runs every 30 min (GitHub may delay a run; a slot stays open for 150 min). Posts only when a slot is due and unused. Manual run with force=true posts one now.
 
 on:
   schedule:
     - cron: "7,37 * * * *"
+    - cron: "52 1,4,7,12,14,16 * * *"
   workflow_dispatch:
     inputs:
       force:
