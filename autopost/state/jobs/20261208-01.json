@@ -64,9 +64,13 @@
     "youtube": {
       "video_id": "MPeQtUv1SiM",
       "url": "https://youtube.com/shorts/MPeQtUv1SiM"
+    },
+    "instagram_story": {
+      "media_id": "18121841269806147"
     }
   },
   "post_errors": {
     "facebook": "Meta HTTP 403: {\"error\": {\"message\": \"(#200) Subject does not have permission to post videos on this target\", \"type\": \"OAuthException\", \"code\": 200, \"fbtrace_id\": \"AJscnEJ86ve3Df8MecZ5lm6\"}}"
-  }
+  },
+  "story_tries": 1
 }
