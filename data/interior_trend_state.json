@@ -167,7 +167,8 @@
     "bv-RskGzpeg",
     "T_jv6vlZkZE",
     "ulfBBvfzBiM",
-    "6A5zqWL56b8"
+    "6A5zqWL56b8",
+    "dIQeKv0dYk8"
   ],
   "history": [
     {
@@ -1009,6 +1010,11 @@
       "video_id": "6A5zqWL56b8",
       "creator": "Interior Coach",
       "url": "https://www.youtube.com/watch?v=6A5zqWL56b8"
+    },
+    {
+      "video_id": "dIQeKv0dYk8",
+      "creator": "VND Global Realtors",
+      "url": "https://www.youtube.com/shorts/dIQeKv0dYk8"
     }
   ],
   "night_channel_cursor": 1
