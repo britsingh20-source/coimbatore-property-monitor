@@ -1,0 +1,18 @@
+name: Voice usage check (ElevenLabs)
+on:
+  push:
+    branches: ['voice/**']
+    paths: ['voice_jobs/usage.trigger']
+permissions:
+  contents: write
+jobs:
+  usage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 voice_jobs/usage.py
+      - run: |
+          git config user.name "voice-bot"; git config user.email "voice-bot@users.noreply.github.com"
+          git add voice_jobs/usage.json; git commit -m "Usage report [skip ci]" || true; git push
