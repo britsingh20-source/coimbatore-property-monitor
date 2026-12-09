@@ -24,6 +24,7 @@ def main() -> None:
             result["plan"] = d.get("tier")
             result["credits_used"] = d.get("character_count")
             result["credits_limit"] = d.get("character_limit")
+            result["reset_unix"] = d.get("next_character_count_reset_unix")
             result["can_clone"] = d.get("can_use_instant_voice_cloning")
         else:
             result["subscription_error"] = f"HTTP {s.status_code}: {s.text[:300]}"
