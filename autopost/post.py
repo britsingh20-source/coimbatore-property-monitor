@@ -32,10 +32,11 @@ def meta(resp: requests.Response) -> dict:
     return data
 
 
-def post_instagram(ch: dict, url: str, caption: str) -> dict:
+def post_instagram(ch: dict, url: str, caption: str, story: bool = False) -> dict:
     token, ig = env(ch["meta_token_secret"]), env(ch["ig_user_id_secret"])
-    c = meta(requests.post(f"{GRAPH}/{ig}/media", data={"media_type": "REELS", "video_url": url, "caption": caption,
-                                                         "share_to_feed": "true", "access_token": token}, timeout=60))
+    data = ({"media_type": "STORIES", "video_url": url, "access_token": token} if story else
+            {"media_type": "REELS", "video_url": url, "caption": caption, "share_to_feed": "true", "access_token": token})
+    c = meta(requests.post(f"{GRAPH}/{ig}/media", data=data, timeout=60))
     cid = c["id"]
     for _ in range(40):
         st = meta(requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": token}, timeout=30))
@@ -49,6 +50,8 @@ def post_instagram(ch: dict, url: str, caption: str) -> dict:
         raise RuntimeError("Instagram container did not finish in time")
     pub = meta(requests.post(f"{GRAPH}/{ig}/media_publish", data={"creation_id": cid, "access_token": token}, timeout=60))
     mid = pub["id"]
+    if story:
+        return {"media_id": mid}
     link = meta(requests.get(f"{GRAPH}/{mid}", params={"fields": "permalink", "access_token": token}, timeout=30))
     return {"media_id": mid, "url": link.get("permalink")}
 
@@ -117,7 +120,7 @@ def next_job() -> tuple[Path, dict] | None:
     return approved[0][2], approved[0][3]
 
 
-def publish(cfg: dict, job: dict) -> dict:
+def publish(cfg: dict, job: dict, only: list | None = None) -> dict:
     ch = channel(cfg, job["channel"])
     s3, bucket = r2_client(), r2_bucket()
     caption = job["caption"].strip()
@@ -130,18 +133,19 @@ def publish(cfg: dict, job: dict) -> dict:
         url = s3.generate_presigned_url("get_object", Params={"Bucket": bucket, "Key": job["r2_final"]}, ExpiresIn=6 * 3600)
         steps = {
             "instagram": lambda: post_instagram(ch, url, caption),
+            "instagram_story": lambda: post_instagram(ch, url, caption, story=True),
             "facebook": lambda: post_facebook(ch, video, caption),
             "youtube": lambda: post_youtube(ch, video, job.get("yt_title") or job["caption"][:90],
                                             (job.get("yt_description") or caption) + "\n\n" + cfg.get("disclosure", "")),
         }
-        for name in ch.get("platforms", []):
+        for name in (only if only is not None else ch.get("platforms", [])):
             try:
                 results[name] = steps[name]()
                 print(f"{job['job_id']} -> {ch['slug']} {name}: {results[name]}")
             except Exception as exc:
                 errors[name] = str(exc)[:1500]
                 print(f"{job['job_id']} -> {ch['slug']} {name} FAILED: {exc}", file=sys.stderr)
-    if results and not errors:
+    if results and not errors and only is None:
         for key in (job.get("r2_clip"), job.get("r2_final")):
             if key:
                 try:
@@ -151,12 +155,42 @@ def publish(cfg: dict, job: dict) -> dict:
     return {"results": results, "errors": errors}
 
 
+def catch_up_stories(cfg: dict) -> None:
+    """Post the Instagram Story for reels already posted (last 24 h) whose story is missing."""
+    import datetime as dt
+    for p in sorted(JOBS_DIR.glob("*.json")):
+        s = read_json(p, {})
+        res = s.get("post_results") or {}
+        ch = next((c for c in cfg["channels"] if c["slug"] == s.get("channel")), None)
+        if (not ch or "instagram_story" not in ch.get("platforms", []) or "instagram" not in res
+                or "instagram_story" in res or not s.get("r2_final") or s.get("story_tries", 0) >= 3):
+            continue
+        try:
+            if dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(s["posted_at"]) > dt.timedelta(hours=24):
+                continue
+        except Exception:
+            continue
+        s["story_tries"] = s.get("story_tries", 0) + 1
+        out = publish(cfg, s, only=["instagram_story"])
+        res.update(out["results"])
+        s["post_results"] = res
+        errs = s.get("post_errors") or {}
+        errs.pop("instagram_story", None)
+        errs.update(out["errors"])
+        s["post_errors"] = errs
+        write_json(p, s)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true", help="post the next approved job now")
     a = ap.parse_args()
     cfg = load_config()
     now = now_ist()
+    try:
+        catch_up_stories(cfg)
+    except Exception as exc:
+        print("story catch-up failed:", exc, file=sys.stderr)
     slots_state = read_json(SLOTS_PATH, {})
     slot = "manual-" + now.strftime("%H%M") if a.force else due_slot(cfg, slots_state, now)
     if not slot:

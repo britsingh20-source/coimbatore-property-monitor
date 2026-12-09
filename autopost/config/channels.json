@@ -48,6 +48,7 @@
       },
       "platforms": [
         "instagram",
+        "instagram_story",
         "youtube"
       ],
       "meta_token_secret": "KATHAVU_META_TOKEN",
@@ -72,6 +73,7 @@
       },
       "platforms": [
         "instagram",
+        "instagram_story",
         "youtube"
       ],
       "meta_token_secret": "VEEDUCBE7_META_TOKEN",
@@ -96,6 +98,7 @@
       },
       "platforms": [
         "instagram",
+        "instagram_story",
         "youtube"
       ],
       "meta_token_secret": "VAANGA_META_TOKEN",
@@ -120,7 +123,7 @@
       },
       "platforms": [
         "instagram",
-        "facebook",
+        "instagram_story",
         "youtube"
       ],
       "meta_token_secret": "META_PAGE_ACCESS_TOKEN",
