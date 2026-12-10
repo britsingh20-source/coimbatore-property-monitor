@@ -6,7 +6,7 @@ name: Autopost - test post to one channel
 on:
   push:
     branches: ["autopost-test/**"]
-    paths: ["autopost/test/caption.txt", "autopost/test/check_youtube.txt", "autopost/test/check_elevenlabs.txt", "autopost/test/check_voice.txt", "autopost/test/check_voices.txt", "autopost/test/check_ig.txt"]
+    paths: ["autopost/test/caption.txt", "autopost/test/check_youtube.txt", "autopost/test/check_elevenlabs.txt", "autopost/test/check_voice.txt", "autopost/test/check_voices.txt", "autopost/test/check_ig.txt", "autopost/test/check_audio.txt"]
 
 permissions:
   contents: write
@@ -71,6 +71,16 @@ jobs:
           UVP_META_TOKEN: ${{ secrets.UVP_META_TOKEN }}
           VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
         run: python autopost/tools/ig_analyse.py
+      - name: Instagram trending-audio dry run (no publish)
+        if: hashFiles('autopost/test/check_audio.txt') != ''
+        env:
+          KATHAVU_META_TOKEN: ${{ secrets.KATHAVU_META_TOKEN }}
+          KATHAVU_IG_USER_ID: ${{ secrets.KATHAVU_IG_USER_ID }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: pip install -q boto3 && python autopost/tools/test_audio.py kathavu-en autopost/test/audio_test.mp4
       - name: Post test reel
         if: hashFiles('autopost/test/caption.txt') != ''
         env:
@@ -98,5 +108,5 @@ jobs:
         if: always()
         run: |
           git config user.name "autopost-bot"; git config user.email "actions@github.com"
-          for f in autopost/test/result.json autopost/test/youtube_check.json autopost/test/elevenlabs_check.json autopost/test/voice_sample.mp3 autopost/test/voice_timing.json autopost/test/voices autopost/test/ig; do [ -e "$f" ] && git add "$f"; done; true
+          for f in autopost/test/result.json autopost/test/youtube_check.json autopost/test/elevenlabs_check.json autopost/test/voice_sample.mp3 autopost/test/voice_timing.json autopost/test/voices autopost/test/ig autopost/test/audio_check.json; do [ -e "$f" ] && git add "$f"; done; true
           git diff --cached --quiet || { git commit -q -m "autopost: test post result [automated]"; git push -q origin "HEAD:$GITHUB_REF_NAME"; }

@@ -191,8 +191,22 @@ def render(job: dict, clip: Path, out: Path, voice_file: Path | None = None) -> 
                "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(ed.get("fps", 30)),
                "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)]
         subprocess.run(cmd, check=True)
+        nobgm = None
+        if music and ed.get("ig_nobgm_version", True):
+            # Instagram reel copy without the BGM: Instagram adds a trending song at post time instead
+            nobgm = out.with_name(out.stem + "-nobgm.mp4")
+            a2 = [audio[0].replace(vsplit, "[va]")] + [x for x in audio[1:] if "[mraw]" not in x and "[mu]" not in x]
+            m2 = [m for m in mix if m != "[mu]"]
+            a2 = [x for x in a2 if "amix" not in x]
+            a2.append(f"{''.join(m2)}amix=inputs={len(m2)}:normalize=0:duration=first,"
+                      f"apad,atrim=0:{total:.2f},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[aout]")
+            cmd2 = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(out), "-i", str(voice),
+                    "-i", str(WHOOSH), "-filter_complex", ";".join(a2), "-map", "0:v", "-map", "[aout]",
+                    "-t", f"{total:.2f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
+                    str(nobgm)]
+            subprocess.run(cmd2, check=True)
     return {"channel": ch["slug"], "slow_factor": round(slow, 3), "voice_seconds": round(voice_len, 2),
-            "video_seconds": round(total, 2), "turns": turns}
+            "video_seconds": round(total, 2), "turns": turns, "nobgm_file": nobgm.name if nobgm else None}
 
 
 def main() -> None:

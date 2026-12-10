@@ -32,10 +32,38 @@ def meta(resp: requests.Response) -> dict:
     return data
 
 
-def post_instagram(ch: dict, url: str, caption: str, story: bool = False) -> dict:
+AUDIO_LOG = JOBS_DIR.parent / "audio_log.json"
+
+
+def pick_trending_audio(ch: dict, acfg: dict) -> dict | None:
+    """A trending/popular licensed song from Instagram's Audio API, avoiding recent repeats."""
+    token, ig = env(ch["meta_token_secret"]), (ch.get("ig_user_id") or env(ch["ig_user_id_secret"]))
+    used = read_json(AUDIO_LOG, [])
+    recent = {u.get("audio_id") for u in used[-int(acfg.get("no_repeat", 12)):]}
+    max_s = float(acfg.get("max_seconds", 400))
+    for q in acfg.get("queries", ["tamil"]):
+        params = {"audio_type": "music", "user_id": ig, "access_token": token}
+        if q:
+            params["search_query"] = q
+        try:
+            d = meta(requests.get(f"{GRAPH}/ig_audio", params=params, timeout=30))
+        except Exception as exc:
+            print("audio search failed:", exc, file=sys.stderr)
+            continue
+        for a in d.get("audio", [])[: int(acfg.get("top_n", 10))]:
+            if a.get("audio_id") and a["audio_id"] not in recent and a.get("duration_in_ms", 0) / 1000 <= max_s:
+                return {"audio_id": a["audio_id"], "title": a.get("title"), "artist": a.get("display_artist"), "query": q}
+    return None
+
+
+def post_instagram(ch: dict, url: str, caption: str, story: bool = False, audio: dict | None = None,
+                   audio_volume: int = 12) -> dict:
     token, ig = env(ch["meta_token_secret"]), (ch.get("ig_user_id") or env(ch["ig_user_id_secret"]))
     data = ({"media_type": "STORIES", "video_url": url, "access_token": token} if story else
             {"media_type": "REELS", "video_url": url, "caption": caption, "share_to_feed": "true", "access_token": token})
+    if audio and not story:
+        data["audio_configuration"] = json.dumps({"audio_id": audio["audio_id"], "audio_volume": int(audio_volume),
+                                                  "video_volume": 100, "should_loop_audio": True})
     c = meta(requests.post(f"{GRAPH}/{ig}/media", data=data, timeout=60))
     cid = c["id"]
     for _ in range(40):
@@ -136,8 +164,27 @@ def publish(cfg: dict, job: dict, only: list | None = None) -> dict:
         video = Path(td) / "final.mp4"
         s3.download_file(bucket, job["r2_final"], str(video))
         url = s3.generate_presigned_url("get_object", Params={"Bucket": bucket, "Key": job["r2_final"]}, ExpiresIn=6 * 3600)
+        acfg = cfg.get("trending_audio", {})
+
+        def ig_reel():
+            if acfg.get("enabled") and job.get("r2_final_nobgm"):
+                audio = pick_trending_audio(ch, acfg)
+                if audio:
+                    nb_url = s3.generate_presigned_url("get_object", Params={"Bucket": bucket, "Key": job["r2_final_nobgm"]},
+                                                       ExpiresIn=6 * 3600)
+                    try:
+                        r = post_instagram(ch, nb_url, caption, audio=audio, audio_volume=acfg.get("volume", 12))
+                        r["audio"] = audio
+                        log = read_json(AUDIO_LOG, [])
+                        log.append({**audio, "job_id": job["job_id"], "channel": ch["slug"]})
+                        write_json(AUDIO_LOG, log[-200:])
+                        return r
+                    except Exception as exc:  # fall back to the version with our own BGM
+                        print("reel with trending audio failed, posting with own BGM:", exc, file=sys.stderr)
+            return post_instagram(ch, url, caption)
+
         steps = {
-            "instagram": lambda: post_instagram(ch, url, caption),
+            "instagram": ig_reel,
             "instagram_story": lambda: post_instagram(ch, url, caption, story=True),
             "facebook": lambda: post_facebook(ch, video, caption),
             "youtube": lambda: post_youtube(ch, video, job.get("yt_title") or job["caption"][:90],
@@ -151,7 +198,7 @@ def publish(cfg: dict, job: dict, only: list | None = None) -> dict:
                 errors[name] = str(exc)[:1500]
                 print(f"{job['job_id']} -> {ch['slug']} {name} FAILED: {exc}", file=sys.stderr)
     if results and not errors and only is None:
-        for key in (job.get("r2_clip"), job.get("r2_final")):
+        for key in (job.get("r2_clip"), job.get("r2_final"), job.get("r2_final_nobgm")):
             if key:
                 try:
                     s3.delete_object(Bucket=bucket, Key=key)

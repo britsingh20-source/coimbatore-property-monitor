@@ -153,5 +153,18 @@
       "ig_user_id_secret": "UVP_IG_USER_ID",
       "instagram_handle": "ungalveetupillai7"
     }
-  ]
+  ],
+  "trending_audio": {
+    "enabled": true,
+    "volume": 12,
+    "queries": [
+      "tamil",
+      "tamil instrumental",
+      "tamil hits"
+    ],
+    "top_n": 10,
+    "no_repeat": 12,
+    "max_seconds": 400,
+    "_note": "Instagram Audio API: licensed trending/popular song attached to the reel at post time, at low volume under the voice. Reel uses the no-BGM render; Story/YouTube keep our BGM."
+  }
 }

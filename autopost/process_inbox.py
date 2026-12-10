@@ -65,6 +65,12 @@ def main() -> None:
             final_key = f"autopost/{job_id}/final-r{revision}.mp4"
             s3.upload_file(str(clip), bucket, raw_key, ExtraArgs={"ContentType": "video/mp4"})
             s3.upload_file(str(final), bucket, final_key, ExtraArgs={"ContentType": "video/mp4"})
+            ig_key = None
+            if info.get("nobgm_file"):
+                nb = final.with_name(info["nobgm_file"])
+                ig_key = f"autopost/{job_id}/final-r{revision}-nobgm.mp4"
+                s3.upload_file(str(nb), bucket, ig_key, ExtraArgs={"ContentType": "video/mp4"})
+                nb.unlink()
             shutil.copyfile(final, folder / "preview.mp4")
             final.unlink()
             state.update({k: job.get(k) for k in META_FIELDS if k in job})
@@ -77,6 +83,7 @@ def main() -> None:
                 "branch": a.branch,
                 "r2_clip": raw_key,
                 "r2_final": final_key,
+                "r2_final_nobgm": ig_key,
                 "render": info,
                 "error": None,
             })
