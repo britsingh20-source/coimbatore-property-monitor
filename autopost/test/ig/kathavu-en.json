@@ -1,0 +1,100 @@
+{
+ "slug": "kathavu-en",
+ "fetched_at": "2026-12-10T07:27:11.439056+00:00",
+ "profile": {
+  "_error": {
+   "status": 400,
+   "code": 190,
+   "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+  }
+ },
+ "media_error": {
+  "_error": {
+   "status": 400,
+   "code": 190,
+   "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+  }
+ },
+ "media": [],
+ "stories": {
+  "_error": {
+   "status": 400,
+   "code": 190,
+   "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+  }
+ },
+ "account": {
+  "windows": [
+   {
+    "since": "2026-11-10",
+    "until": "2026-12-10",
+    "data": {
+     "_error": {
+      "status": 400,
+      "code": 190,
+      "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+     }
+    }
+   },
+   {
+    "since": "2026-10-11",
+    "until": "2026-11-10",
+    "data": {
+     "_error": {
+      "status": 400,
+      "code": 190,
+      "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+     }
+    }
+   },
+   {
+    "since": "2026-09-11",
+    "until": "2026-10-11",
+    "data": {
+     "_error": {
+      "status": 400,
+      "code": 190,
+      "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+     }
+    }
+   }
+  ],
+  "reach_daily": {
+   "_error": {
+    "status": 400,
+    "code": 190,
+    "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+   }
+  },
+  "follower_daily": {
+   "_error": {
+    "status": 400,
+    "code": 190,
+    "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+   }
+  },
+  "follower_demographics": {
+   "city": {
+    "_error": {
+     "status": 400,
+     "code": 190,
+     "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    }
+   },
+   "age": {
+    "_error": {
+     "status": 400,
+     "code": 190,
+     "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    }
+   },
+   "gender": {
+    "_error": {
+     "status": 400,
+     "code": 190,
+     "message": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+    }
+   }
+  }
+ }
+}
