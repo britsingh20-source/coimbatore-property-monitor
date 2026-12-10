@@ -1,59 +1,61 @@
 {
+ "channel": "veeducbe7",
+ "caption": "IT Park pakkathula premium villa! ✨\n\n📍 Keeranatham, near Saravanampatti IT Park, Coimbatore\n🏡 3BHK villa • 3 cents land • 2100 sqft\n🧭 East facing • ✅ DTCP approved\n🛋️ Hall 16×17 • Kitchen & dining 10×16\n🛏️ Bedrooms 11×16, 16×17 (king size), 10×16 — all with attached toilets\n🌇 Private balcony\n🚗 Car parking 11'6\"×18'\n💰 ₹1.40 Crore\n\n📞 Site visit: 7845844721\n\n#coimbatore #coimbatorerealestate #saravanampatti #keeranatham #villaforsale #3bhk #dtcpapproved #eastfacing #coimbatorehomes #veeducbe7",
+ "yt_title": "3BHK Villa ₹1.40 Cr near Saravanampatti IT Park #Shorts",
+ "yt_description": "East facing 3BHK DTCP approved villa, 2100 sqft on 3 cents, Keeranatham, near Saravanampatti IT Park, Coimbatore.\nHall 16x17 • Kitchen & dining 10x16 • 3 bedrooms with attached toilets (incl. 16x17 king size) • Private balcony • Car parking 11'6\"x18'\nPrice: ₹1.40 Crore\n\nSite visit / details: 7845844721\n\n#Shorts #Coimbatore #Saravanampatti #Keeranatham #Villa",
+ "hook": {
+  "type": "work-near-home",
+  "angle": "it-park-location",
+  "format": "you-question"
+ },
+ "property": {
+  "location": "Keeranatham, near Saravanampatti IT Park, Coimbatore",
+  "bhk": "3",
+  "type": "Villa",
+  "land": "3 Cents",
+  "built_up": "2100 sqft",
+  "facing": "East",
+  "price": "1.40 Crore",
+  "source": "https://www.youtube.com/watch?v=wPRjKaoq730"
+ },
+ "batch": "20261210",
+ "voice_text": "Saravanampatti IT Park pakkathula work pannureengala? Office-kku pakkathulaye oru azhagaana villa irukku. Ippo paarunga... Keeranatham la, three cents land la, east facing, DTCP approved villa. Ulla vaanga... twenty one hundred square feet. Hall sixteen by seventeen, kitchen dining ten by sixteen. Moonu bedroom, moonukkum attached toilet. Mela king size bedroom sixteen by seventeen, private balcony oda. Price one crore forty lakhs. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
+ "turns": [
+  {
+   "at_text": "Ippo paarunga",
+   "text": "EAST FACING • DTCP"
+  },
+  {
+   "at_text": "Ulla vaanga",
+   "text": "3BHK • 2100 SQFT"
+  }
+ ],
+ "music_index": 11,
+ "job_id": "20261210-01",
+ "status": "approved",
+ "rendered_revision": 1,
+ "rendered_at": "2026-12-10T07:20:14+05:30",
+ "branch": "autopost/20261210",
+ "r2_clip": "autopost/20261210-01/clip.mp4",
+ "r2_final": "autopost/20261210-01/final-r1.mp4",
+ "render": {
   "channel": "veeducbe7",
-  "caption": "IT Park pakkathula premium villa! ✨\n\n📍 Keeranatham, near Saravanampatti IT Park, Coimbatore\n🏡 3BHK villa • 3 cents land • 2100 sqft\n🧭 East facing • ✅ DTCP approved\n🛋️ Hall 16×17 • Kitchen & dining 10×16\n🛏️ Bedrooms 11×16, 16×17 (king size), 10×16 — all with attached toilets\n🌇 Private balcony\n🚗 Car parking 11'6\"×18'\n💰 ₹1.40 Crore\n\n📞 Site visit: 7845844721\n\n#coimbatore #coimbatorerealestate #saravanampatti #keeranatham #villaforsale #3bhk #dtcpapproved #eastfacing #coimbatorehomes #veeducbe7",
-  "yt_title": "3BHK Villa ₹1.40 Cr near Saravanampatti IT Park #Shorts",
-  "yt_description": "East facing 3BHK DTCP approved villa, 2100 sqft on 3 cents, Keeranatham, near Saravanampatti IT Park, Coimbatore.\nHall 16x17 • Kitchen & dining 10x16 • 3 bedrooms with attached toilets (incl. 16x17 king size) • Private balcony • Car parking 11'6\"x18'\nPrice: ₹1.40 Crore\n\nSite visit / details: 7845844721\n\n#Shorts #Coimbatore #Saravanampatti #Keeranatham #Villa",
-  "hook": {
-    "type": "work-near-home",
-    "angle": "it-park-location",
-    "format": "you-question"
-  },
-  "property": {
-    "location": "Keeranatham, near Saravanampatti IT Park, Coimbatore",
-    "bhk": "3",
-    "type": "Villa",
-    "land": "3 Cents",
-    "built_up": "2100 sqft",
-    "facing": "East",
-    "price": "1.40 Crore",
-    "source": "https://www.youtube.com/watch?v=wPRjKaoq730"
-  },
-  "batch": "20261210",
-  "voice_text": "Saravanampatti IT Park pakkathula work pannureengala? Office-kku pakkathulaye oru azhagaana villa irukku. Ippo paarunga... Keeranatham la, three cents land la, east facing, DTCP approved villa. Ulla vaanga... twenty one hundred square feet. Hall sixteen by seventeen, kitchen dining ten by sixteen. Moonu bedroom, moonukkum attached toilet. Mela king size bedroom sixteen by seventeen, private balcony oda. Price one crore forty lakhs. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
+  "slow_factor": 3.324,
+  "voice_seconds": 32.48,
+  "video_seconds": 33.33,
   "turns": [
-    {
-      "at_text": "Ippo paarunga",
-      "text": "EAST FACING • DTCP"
-    },
-    {
-      "at_text": "Ulla vaanga",
-      "text": "3BHK • 2100 SQFT"
-    }
-  ],
-  "music_index": 11,
-  "job_id": "20261210-01",
-  "status": "preview_ready",
-  "rendered_revision": 1,
-  "rendered_at": "2026-12-10T07:20:14+05:30",
-  "branch": "autopost/20261210",
-  "r2_clip": "autopost/20261210-01/clip.mp4",
-  "r2_final": "autopost/20261210-01/final-r1.mp4",
-  "render": {
-    "channel": "veeducbe7",
-    "slow_factor": 3.324,
-    "voice_seconds": 32.48,
-    "video_seconds": 33.33,
-    "turns": [
-      {
-        "t": 6.21,
-        "text": "EAST FACING • DTCP"
-      },
-      {
-        "t": 12.36,
-        "text": "3BHK • 2100 SQFT"
-      }
-    ]
-  },
-  "error": null,
-  "created_at": "2026-12-10T07:20:14+05:30"
+   {
+    "t": 6.21,
+    "text": "EAST FACING • DTCP"
+   },
+   {
+    "t": 12.36,
+    "text": "3BHK • 2100 SQFT"
+   }
+  ]
+ },
+ "error": null,
+ "created_at": "2026-12-10T07:20:14+05:30",
+ "approved_at": "2026-12-10T02:01:00Z",
+ "approved_revision": 1
 }
