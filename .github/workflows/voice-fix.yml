@@ -1,12 +1,12 @@
-name: Voice fix (speech-to-speech, one run)
+name: Voice fix (one run)
 on:
   push:
     branches: ["voice-fix/**"]
-    paths: ["voicefix/bright_only.wav"]
+    paths: ["voicefix/full_voice.wav"]
 permissions:
   contents: read
 jobs:
-  sts:
+  isolate:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -14,10 +14,9 @@ jobs:
       - uses: actions/setup-python@v6
         with: { python-version: "3.11" }
       - run: pip install -q requests
-      - name: Convert Bright's voice to his clone
+      - name: Remove echo, keep real voices
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
-        run: python voicefix/run.py
+        run: python voicefix/iso.py
       - uses: actions/upload-artifact@v4
-        with: { name: bright_clone, path: voicefix/bright_clone.mp3 }
+        with: { name: isolated, path: voicefix/isolated.mp3 }
