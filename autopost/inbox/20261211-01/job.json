@@ -1,0 +1,35 @@
+{
+ "job_id": "20261211-01",
+ "revision": 1,
+ "batch": "20261211",
+ "channel": "veeducbe7",
+ "voice_text": "Twenty one hundred square feet, three BHK thani veedu, aana price one crore kooda illa! Aana wait... Mettupalayam Road, Veerapandi Pirivu la irukku. Three point one cents land. Innoru vishayam... periya hall, kitchen, moonu bedroom, car parking. South facing site, east facing main door. DTCP approval, borewell, seventy five percent bank loan kidaikkum. Price ninety five lakhs, negotiable. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
+ "turns": [
+  {
+   "at_text": "Aana wait",
+   "text": "VEERAPANDI PIRIVU"
+  },
+  {
+   "at_text": "Innoru vishayam",
+   "text": "3BHK • ₹95 LAKHS"
+  }
+ ],
+ "caption": "🏠 ₹95 Lakhs 3BHK Independent House in Veerapandi Pirivu, Coimbatore — would you visit this property?\n\n2100 sqft, 3BHK thani veedu, one crore kooda illa! 🏡\n\n📍 Veerapandi Pirivu, Mettupalayam Road, Coimbatore\n🏠 3BHK independent house\n📐 3.1 cents land • 2100 sqft built-up\n🧭 South facing site • East facing main door\n🚗 1 covered car parking\n✅ DTCP approved • Borewell\n🏦 75% bank loan available\n💰 ₹95 Lakhs (Negotiable)\n\n📞 Site visit: 7845844721\n\n#CoimbatoreProperty #VeerapandiProperty #CoimbatoreRealEstate",
+ "yt_title": "3BHK House 2100 sqft ₹95L | Veerapandi Pirivu Coimbatore #Shorts",
+ "yt_description": "3BHK independent house, 3.1 cents land, 2100 sqft built-up, Veerapandi Pirivu, Mettupalayam Road, Coimbatore.\nSouth facing site, east facing main door • 1 covered car parking • DTCP approved • Borewell • 75% bank loan\nPrice: ₹95 Lakhs (Negotiable)\n\nSite visit / details: 7845844721\n\n#Shorts #Coimbatore #MettupalayamRoad #3BHK #IndependentHouse",
+ "hook": {
+  "type": "number-shock",
+  "angle": "big-house-under-crore",
+  "format": "statement-exclaim"
+ },
+ "property": {
+  "location": "Veerapandi Pirivu, Mettupalayam Road, Coimbatore",
+  "bhk": "3",
+  "type": "Independent House",
+  "land": "3.1 cents",
+  "built_up": "2100 sqft",
+  "facing": "South site, East main door",
+  "price": "95 Lakhs (Negotiable)",
+  "source": "https://www.youtube.com/watch?v=qPjCvLdzrw4"
+ }
+}
