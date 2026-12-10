@@ -1,58 +1,60 @@
 {
+ "channel": "smartbuycart7",
+ "caption": "🏠 ₹1.90 Crore 3BHK Independent House in Keeranatham, Saravanampatti, Coimbatore — would you visit this property?\n\nPeriya land, nalla space, sontha thani veedu! ✨\n\n📍 Keeranatham, near Saravanampatti, Coimbatore\n🏠 3BHK independent house\n📐 3700 sqft land\n🧭 East facing\n🚗 Covered car parking\n💰 ₹1.90 Crore\n\n📞 Site visit: 9003787621\n\n#CoimbatoreProperty #KeeranathamProperty #CoimbatoreRealEstate",
+ "yt_title": "3BHK House on 3700 sqft Land ₹1.90 Cr Keeranatham #Shorts",
+ "yt_description": "East facing 3BHK independent house on 3700 sqft land, Keeranatham, near Saravanampatti, Coimbatore.\nCovered car parking\nPrice: ₹1.90 Crore\n\nSite visit / details: 9003787621\n\n#Shorts #Coimbatore #Saravanampatti #Keeranatham #IndependentHouse",
+ "hook": {
+  "type": "space-question",
+  "angle": "big-land",
+  "format": "all-in-one-question"
+ },
+ "property": {
+  "location": "Keeranatham, Saravanampatti, Coimbatore",
+  "bhk": "3",
+  "type": "Independent House",
+  "land": "3700 sqft",
+  "facing": "East",
+  "price": "1.90 Crore",
+  "source": "https://www.youtube.com/watch?v=6eMlmiNw8go"
+ },
+ "batch": "20261210",
+ "voice_text": "Periya land, nalla space, sontha thani veedu, ellame oru idathula kidaikkuma? Kandippa kidaikkum! Aana wait... idhu Keeranatham la, Saravanampatti pakkathula irukku. Innoru vishayam... three thousand seven hundred square feet land. Three BHK thani veedu, east facing, covered car parking vasathi oda. Price one crore ninety lakhs. Neril vandhu paarunga. Site visit ku nine double zero three, seven eight seven, six two one ku call pannunga.",
+ "turns": [
+  {
+   "at_text": "Aana wait",
+   "text": "KEERANATHAM"
+  },
+  {
+   "at_text": "Innoru vishayam",
+   "text": "3700 SQFT • 3BHK"
+  }
+ ],
+ "music_index": 13,
+ "job_id": "20261210-03",
+ "status": "approved",
+ "rendered_revision": 1,
+ "rendered_at": "2026-12-10T13:15:54+05:30",
+ "branch": "autopost/20261210",
+ "r2_clip": "autopost/20261210-03/clip.mp4",
+ "r2_final": "autopost/20261210-03/final-r1.mp4",
+ "render": {
   "channel": "smartbuycart7",
-  "caption": "🏠 ₹1.90 Crore 3BHK Independent House in Keeranatham, Saravanampatti, Coimbatore — would you visit this property?\n\nPeriya land, nalla space, sontha thani veedu! ✨\n\n📍 Keeranatham, near Saravanampatti, Coimbatore\n🏠 3BHK independent house\n📐 3700 sqft land\n🧭 East facing\n🚗 Covered car parking\n💰 ₹1.90 Crore\n\n📞 Site visit: 9003787621\n\n#CoimbatoreProperty #KeeranathamProperty #CoimbatoreRealEstate",
-  "yt_title": "3BHK House on 3700 sqft Land ₹1.90 Cr Keeranatham #Shorts",
-  "yt_description": "East facing 3BHK independent house on 3700 sqft land, Keeranatham, near Saravanampatti, Coimbatore.\nCovered car parking\nPrice: ₹1.90 Crore\n\nSite visit / details: 9003787621\n\n#Shorts #Coimbatore #Saravanampatti #Keeranatham #IndependentHouse",
-  "hook": {
-    "type": "space-question",
-    "angle": "big-land",
-    "format": "all-in-one-question"
-  },
-  "property": {
-    "location": "Keeranatham, Saravanampatti, Coimbatore",
-    "bhk": "3",
-    "type": "Independent House",
-    "land": "3700 sqft",
-    "facing": "East",
-    "price": "1.90 Crore",
-    "source": "https://www.youtube.com/watch?v=6eMlmiNw8go"
-  },
-  "batch": "20261210",
-  "voice_text": "Periya land, nalla space, sontha thani veedu, ellame oru idathula kidaikkuma? Kandippa kidaikkum! Aana wait... idhu Keeranatham la, Saravanampatti pakkathula irukku. Innoru vishayam... three thousand seven hundred square feet land. Three BHK thani veedu, east facing, covered car parking vasathi oda. Price one crore ninety lakhs. Neril vandhu paarunga. Site visit ku nine double zero three, seven eight seven, six two one ku call pannunga.",
+  "slow_factor": 2.917,
+  "voice_seconds": 28.4,
+  "video_seconds": 29.25,
   "turns": [
-    {
-      "at_text": "Aana wait",
-      "text": "KEERANATHAM"
-    },
-    {
-      "at_text": "Innoru vishayam",
-      "text": "3700 SQFT • 3BHK"
-    }
-  ],
-  "music_index": 13,
-  "job_id": "20261210-03",
-  "status": "preview_ready",
-  "rendered_revision": 1,
-  "rendered_at": "2026-12-10T13:15:54+05:30",
-  "branch": "autopost/20261210",
-  "r2_clip": "autopost/20261210-03/clip.mp4",
-  "r2_final": "autopost/20261210-03/final-r1.mp4",
-  "render": {
-    "channel": "smartbuycart7",
-    "slow_factor": 2.917,
-    "voice_seconds": 28.4,
-    "video_seconds": 29.25,
-    "turns": [
-      {
-        "t": 6.93,
-        "text": "KEERANATHAM"
-      },
-      {
-        "t": 11.65,
-        "text": "3700 SQFT • 3BHK"
-      }
-    ]
-  },
-  "error": null,
-  "created_at": "2026-12-10T13:15:54+05:30"
+   {
+    "t": 6.93,
+    "text": "KEERANATHAM"
+   },
+   {
+    "t": 11.65,
+    "text": "3700 SQFT • 3BHK"
+   }
+  ]
+ },
+ "error": null,
+ "created_at": "2026-12-10T13:15:54+05:30",
+ "approved_at": "2026-12-10T09:39:35Z",
+ "approved_revision": 1
 }
