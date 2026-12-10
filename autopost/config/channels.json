@@ -147,7 +147,11 @@
         "youtube"
       ],
       "rotation": false,
+<<<<<<< HEAD
       "_note": "Direct-owner properties (no brokerage). Ready-made videos (job ready_video:true). Not in the Gemini rotation. YouTube token checked OK on 11 Dec 2026. Jobs can carry post_at (IST time) to post at an exact time outside the slots.",
+=======
+      "_note": "Direct-owner properties (no brokerage). Ready-made videos (job ready_video:true). Not in the Gemini rotation. Add youtube to platforms once check_youtube passes for UVP_YT_REFRESH_TOKEN.",
+>>>>>>> 959fa9b (autopost: wire Ungal Veetu Pillai YouTube (UVP_YT_REFRESH_TOKEN))
       "youtube_channel_id": "UCjT9_mhs0GNM5q9PmJ2HsDQ",
       "youtube_handle": "@ungalveetupillai",
       "yt_refresh_token_secret": "UVP_YT_REFRESH_TOKEN",
