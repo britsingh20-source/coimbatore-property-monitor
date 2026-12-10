@@ -2,7 +2,7 @@ name: Voice fix (one run)
 on:
   push:
     branches: ["voice-fix/**"]
-    paths: ["voicefix/full_voice.wav"]
+    paths: ["voicefix/lines.json"]
 permissions:
   contents: read
 jobs:
@@ -14,9 +14,11 @@ jobs:
       - uses: actions/setup-python@v6
         with: { python-version: "3.11" }
       - run: pip install -q requests
-      - name: Remove echo, keep real voices
+      - name: Generate Bright voice lines (once)
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: python voicefix/iso.py
-      - uses: actions/upload-artifact@v4
-        with: { name: isolated, path: voicefix/isolated.mp3 }
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+        run: python voicefix/tts.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: tts, path: voicefix/tts/ }
