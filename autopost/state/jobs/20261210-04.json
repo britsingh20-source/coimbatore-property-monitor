@@ -1,0 +1,56 @@
+{
+  "channel": "kathavu-en",
+  "caption": "🏠 ₹1.65 Cr Rental Income Independent House in Kalapatti, Coimbatore — would you visit this property?\n\nUngal veedu ungalukke maasam ₹50,000 rent kudutha? 💰\n\n📍 Kalapatti, Coimbatore\n🏠 New independent building • 3 separate portions (1BHK + 2BHK + 1BHK)\n📐 2.75 cents land • 3150 sqft built-up\n💵 Expected rent: minimum ₹50,000 / month\n✅ DTCP approved\n🏦 Bank loan available\n💰 Price: ₹1.65 Crore\n\n📞 Site visit: 7708781135\n\n#CoimbatoreProperty #KalapattiProperty #CoimbatoreRealEstate",
+  "yt_title": "₹50K Monthly Rent House | 3 Portions ₹1.65 Cr Kalapatti #Shorts",
+  "yt_description": "New independent building with 3 separate rental portions in Kalapatti, Coimbatore.\nPortions: 1BHK + 2BHK + 1BHK\nLand: 2.75 cents | Built-up: 3150 sqft\nExpected rent: minimum ₹50,000 per month\nDTCP approved | Bank loan available\nPrice: ₹1.65 Crore\n\nSite visit / details: 7708781135\n\n#Shorts #Coimbatore #Kalapatti #RentalIncome",
+  "hook": {
+    "type": "income-dream",
+    "angle": "rental-income",
+    "format": "what-if-question"
+  },
+  "property": {
+    "location": "Kalapatti, Coimbatore",
+    "bhk": "1+2+1 (3 portions)",
+    "type": "Independent House",
+    "price": "1.65 Crores",
+    "source": "https://www.youtube.com/watch?v=5WMahUslGSY"
+  },
+  "batch": "20261210",
+  "voice_text": "Ungal veedu, ungalukke maasam fifty thousand rent sambaarichu kudutha eppadi irukkum? Aana wait... ithu Coimbatore, Kalapatti la pudhu building, moonu thani portions. Innoru vishayam... one BHK, two BHK, one BHK portions. Two point seven five cents, thirty one fifty square feet built-up. DTCP approved, bank loan available. Minimum fifty thousand rent expected. Price one crore sixty five lakhs. Site visit ku seven seven zero eight, seven eight one, one three five ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Aana wait",
+      "text": "KALAPATTI"
+    },
+    {
+      "at_text": "Innoru vishayam",
+      "text": "₹50K RENT/MONTH"
+    }
+  ],
+  "music_index": 14,
+  "job_id": "20261210-04",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-10T15:51:39+05:30",
+  "branch": "autopost/20261210",
+  "r2_clip": "autopost/20261210-04/clip.mp4",
+  "r2_final": "autopost/20261210-04/final-r1.mp4",
+  "render": {
+    "channel": "kathavu-en",
+    "slow_factor": 3.236,
+    "voice_seconds": 31.6,
+    "video_seconds": 32.45,
+    "turns": [
+      {
+        "t": 5.33,
+        "text": "KALAPATTI"
+      },
+      {
+        "t": 11.21,
+        "text": "₹50K RENT/MONTH"
+      }
+    ]
+  },
+  "error": null,
+  "created_at": "2026-12-10T15:51:39+05:30"
+}
