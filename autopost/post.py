@@ -145,7 +145,7 @@ def next_job(today: str = "") -> tuple[Path, dict] | None:
             posted_today.add(s.get("channel"))
     for p in sorted(JOBS_DIR.glob("*.json")):
         s = read_json(p, {})
-        if s.get("status") == "approved" and s.get("channel") not in posted_today:
+        if s.get("status") == "approved" and s.get("channel") not in posted_today and not s.get("post_at"):
             approved.append((s.get("approved_at") or "", s.get("job_id"), p, s))
     if not approved:
         return None
@@ -236,6 +236,28 @@ def catch_up_stories(cfg: dict) -> None:
         write_json(p, s)
 
 
+def post_timed(now: datetime) -> None:
+    """Approved jobs with a fixed "post_at" time (IST, e.g. 2026-12-11T07:00:00+05:30) post once that time has
+    passed, outside the slot rotation. A job more than 6 hours late is left alone so it never posts at a strange hour."""
+    cfg = load_config()
+    for p in sorted(JOBS_DIR.glob("*.json")):
+        job = read_json(p, {})
+        if job.get("status") != "approved" or not job.get("post_at"):
+            continue
+        at = datetime.fromisoformat(job["post_at"])
+        if now < at or now - at > timedelta(hours=6):
+            continue
+        job["status"] = "posting"
+        write_json(p, job)
+        out = publish(cfg, job)
+        job["posted_at"] = now_ist().isoformat(timespec="seconds")
+        job["slot"] = "timed " + job["post_at"]
+        job["post_results"] = out["results"]
+        job["post_errors"] = out["errors"]
+        job["status"] = "posted" if out["results"] and not out["errors"] else ("partial" if out["results"] else "post_failed")
+        write_json(p, job)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true", help="post the next approved job now")
@@ -246,6 +268,10 @@ def main() -> None:
         catch_up_stories(cfg)
     except Exception as exc:
         print("story catch-up failed:", exc, file=sys.stderr)
+    try:
+        post_timed(now)
+    except Exception as exc:
+        print("timed post failed:", exc, file=sys.stderr)
     slots_state = read_json(SLOTS_PATH, {})
     slot = "manual-" + now.strftime("%H%M") if a.force else due_slot(cfg, slots_state, now)
     if not slot:
