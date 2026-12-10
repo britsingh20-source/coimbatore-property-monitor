@@ -145,7 +145,8 @@ def next_job(today: str = "") -> tuple[Path, dict] | None:
             posted_today.add(s.get("channel"))
     for p in sorted(JOBS_DIR.glob("*.json")):
         s = read_json(p, {})
-        if s.get("status") == "approved" and s.get("channel") not in posted_today and not s.get("post_at"):
+        if (s.get("status") == "approved" and s.get("channel") not in posted_today and not s.get("post_at")
+                and s.get("channel") not in OWN_SLOT_CHANNELS):
             approved.append((s.get("approved_at") or "", s.get("job_id"), p, s))
     if not approved:
         return None
@@ -236,6 +237,49 @@ def catch_up_stories(cfg: dict) -> None:
         write_json(p, s)
 
 
+OWN_SLOT_CHANNELS: set = set()
+
+
+def post_own_slots(cfg: dict, slots_state: dict, now: datetime) -> None:
+    """Channels with their own "slots" list (e.g. Ungal Veetu Pillai) post their oldest approved job in each of
+    their own peak slots: several reels a day, independent of the 4-channel rotation."""
+    today = now.strftime("%Y-%m-%d")
+    window = timedelta(minutes=int(cfg.get("late_window_minutes", 150)))
+    for ch in cfg["channels"]:
+        if not ch.get("slots"):
+            continue
+        used = slots_state.setdefault(today, {})
+        due = None
+        for hhmm in ch["slots"]:
+            h, m = map(int, hhmm.split(":"))
+            at = now.replace(hour=h, minute=m, second=0, microsecond=0)
+            if at <= now < at + window and f"{ch['slug']} {hhmm}" not in used:
+                due = hhmm
+        if not due:
+            continue
+        key = f"{ch['slug']} {due}"
+        jobs = []
+        for p in sorted(JOBS_DIR.glob("*.json")):
+            s = read_json(p, {})
+            if s.get("status") == "approved" and s.get("channel") == ch["slug"] and not s.get("post_at"):
+                jobs.append((s.get("approved_at") or "", s.get("job_id"), p, s))
+        if not jobs:
+            used[key] = "empty-queue"
+            continue
+        jobs.sort()
+        _, _, path, job = jobs[0]
+        job["status"] = "posting"
+        write_json(path, job)
+        out = publish(cfg, job)
+        job["posted_at"] = now_ist().isoformat(timespec="seconds")
+        job["slot"] = f"{today} {due}"
+        job["post_results"] = out["results"]
+        job["post_errors"] = out["errors"]
+        job["status"] = "posted" if out["results"] and not out["errors"] else ("partial" if out["results"] else "post_failed")
+        write_json(path, job)
+        used[key] = job["job_id"]
+
+
 def post_timed(now: datetime) -> None:
     """Approved jobs with a fixed "post_at" time (IST, e.g. 2026-12-11T07:00:00+05:30) post once that time has
     passed, outside the slot rotation. A job more than 6 hours late is left alone so it never posts at a strange hour."""
@@ -273,9 +317,15 @@ def main() -> None:
     except Exception as exc:
         print("timed post failed:", exc, file=sys.stderr)
     slots_state = read_json(SLOTS_PATH, {})
+    OWN_SLOT_CHANNELS.update(c["slug"] for c in cfg["channels"] if c.get("slots"))
+    try:
+        post_own_slots(cfg, slots_state, now)
+    except Exception as exc:
+        print("own-slot post failed:", exc, file=sys.stderr)
     slot = "manual-" + now.strftime("%H%M") if a.force else due_slot(cfg, slots_state, now)
     if not slot:
         print(f"{now:%Y-%m-%d %H:%M} IST: no slot due")
+        write_json(SLOTS_PATH, slots_state)
         return
     today = now.strftime("%Y-%m-%d")
     picked = next_job("" if a.force else today)
