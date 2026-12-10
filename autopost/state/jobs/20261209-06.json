@@ -1,60 +1,76 @@
 {
- "channel": "veeducbe7",
- "caption": "Apartment vaanga munnaadi, intha thani veedu paarunga! 🏡\n\n📍 Keeranatham, Saravanampatti, Coimbatore\n🏠 2BHK independent house\n📐 900 sqft built-up\n🧭 North facing\n🚗 1 covered car parking\n💰 ₹52 Lakhs\n\n📞 Site visit: 7845844721\n\n#coimbatore #coimbatorerealestate #saravanampatti #keeranatham #2bhk #independenthouse #northfacing #houseforsale #coimbatorehomes #veeducbe7",
- "yt_title": "2BHK North Facing House ₹52L | Keeranatham, Saravanampatti #Shorts",
- "yt_description": "North facing 2BHK independent house, 900 sqft built-up, in Keeranatham, Saravanampatti, Coimbatore.\n1 covered car parking\nPrice: ₹52 Lakhs\n\nSite visit / details: 7845844721\n\n#Shorts #Coimbatore #Saravanampatti #Keeranatham #2BHK",
- "hook": {
-  "type": "apartment-vs-house",
-  "angle": "own-independent-house",
-  "format": "before-you-buy"
- },
- "property": {
-  "location": "Keeranatham, Saravanampatti, Coimbatore",
-  "bhk": "2",
-  "type": "Independent House",
-  "built_up": "900 sqft",
-  "facing": "North",
-  "price": "52 Lakhs",
-  "source": "https://www.youtube.com/watch?v=OSyTrQFPnus"
- },
- "batch": "20261209",
- "voice_text": "Apartment vaangalaam nu yosikkireengala? Munnaadi intha thani veedu-ah oru thadava paarunga. Ippo paarunga... Saravanampatti pakkathula, Keeranatham la, north facing independent house. Mukkiyamaana vishayam... nine hundred square feet built-up la two BHK veedu. Hall, kitchen, rendu bedroom, plus oru covered car parking. Unga sontha gate, unga sontha veedu. Price just fifty two lakhs. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
- "turns": [
-  {
-   "at_text": "Ippo paarunga",
-   "text": "NORTH FACING"
-  },
-  {
-   "at_text": "Mukkiyamaana vishayam",
-   "text": "2BHK • ₹52 LAKHS"
-  }
- ],
- "music_index": 7,
- "job_id": "20261209-06",
- "status": "approved",
- "rendered_revision": 1,
- "rendered_at": "2026-12-09T20:42:16+05:30",
- "branch": "autopost/20261209",
- "r2_clip": "autopost/20261209-06/clip.mp4",
- "r2_final": "autopost/20261209-06/final-r1.mp4",
- "render": {
   "channel": "veeducbe7",
-  "slow_factor": 2.845,
-  "voice_seconds": 27.68,
-  "video_seconds": 28.53,
+  "caption": "Apartment vaanga munnaadi, intha thani veedu paarunga! 🏡\n\n📍 Keeranatham, Saravanampatti, Coimbatore\n🏠 2BHK independent house\n📐 900 sqft built-up\n🧭 North facing\n🚗 1 covered car parking\n💰 ₹52 Lakhs\n\n📞 Site visit: 7845844721\n\n#coimbatore #coimbatorerealestate #saravanampatti #keeranatham #2bhk #independenthouse #northfacing #houseforsale #coimbatorehomes #veeducbe7",
+  "yt_title": "2BHK North Facing House ₹52L | Keeranatham, Saravanampatti #Shorts",
+  "yt_description": "North facing 2BHK independent house, 900 sqft built-up, in Keeranatham, Saravanampatti, Coimbatore.\n1 covered car parking\nPrice: ₹52 Lakhs\n\nSite visit / details: 7845844721\n\n#Shorts #Coimbatore #Saravanampatti #Keeranatham #2BHK",
+  "hook": {
+    "type": "apartment-vs-house",
+    "angle": "own-independent-house",
+    "format": "before-you-buy"
+  },
+  "property": {
+    "location": "Keeranatham, Saravanampatti, Coimbatore",
+    "bhk": "2",
+    "type": "Independent House",
+    "built_up": "900 sqft",
+    "facing": "North",
+    "price": "52 Lakhs",
+    "source": "https://www.youtube.com/watch?v=OSyTrQFPnus"
+  },
+  "batch": "20261209",
+  "voice_text": "Apartment vaangalaam nu yosikkireengala? Munnaadi intha thani veedu-ah oru thadava paarunga. Ippo paarunga... Saravanampatti pakkathula, Keeranatham la, north facing independent house. Mukkiyamaana vishayam... nine hundred square feet built-up la two BHK veedu. Hall, kitchen, rendu bedroom, plus oru covered car parking. Unga sontha gate, unga sontha veedu. Price just fifty two lakhs. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
   "turns": [
-   {
-    "t": 4.97,
-    "text": "NORTH FACING"
-   },
-   {
-    "t": 10.61,
-    "text": "2BHK • ₹52 LAKHS"
-   }
-  ]
- },
- "error": null,
- "created_at": "2026-12-09T20:42:16+05:30",
- "approved_at": "2026-12-09T15:21:56Z",
- "approved_revision": 1
+    {
+      "at_text": "Ippo paarunga",
+      "text": "NORTH FACING"
+    },
+    {
+      "at_text": "Mukkiyamaana vishayam",
+      "text": "2BHK • ₹52 LAKHS"
+    }
+  ],
+  "music_index": 7,
+  "job_id": "20261209-06",
+  "status": "posted",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-09T20:42:16+05:30",
+  "branch": "autopost/20261209",
+  "r2_clip": "autopost/20261209-06/clip.mp4",
+  "r2_final": "autopost/20261209-06/final-r1.mp4",
+  "render": {
+    "channel": "veeducbe7",
+    "slow_factor": 2.845,
+    "voice_seconds": 27.68,
+    "video_seconds": 28.53,
+    "turns": [
+      {
+        "t": 4.97,
+        "text": "NORTH FACING"
+      },
+      {
+        "t": 10.61,
+        "text": "2BHK • ₹52 LAKHS"
+      }
+    ]
+  },
+  "error": null,
+  "created_at": "2026-12-09T20:42:16+05:30",
+  "approved_at": "2026-12-09T15:21:56Z",
+  "approved_revision": 1,
+  "posted_at": "2026-12-10T07:13:41+05:30",
+  "slot": "2026-12-10 07:00",
+  "post_results": {
+    "instagram": {
+      "media_id": "18151039525588794",
+      "url": "https://www.instagram.com/reel/Dgv_-DmJJTY/"
+    },
+    "instagram_story": {
+      "media_id": "18000290907028314"
+    },
+    "youtube": {
+      "video_id": "1rg0e8Mr26c",
+      "url": "https://youtube.com/shorts/1rg0e8Mr26c"
+    }
+  },
+  "post_errors": {}
 }
