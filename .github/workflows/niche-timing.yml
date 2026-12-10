@@ -1,0 +1,24 @@
+name: Niche timing (read-only competitor posting times)
+on:
+  push:
+    branches: ["niche-timing"]
+    paths: ["autopost/test/niche_timing.trigger"]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          UVP_META_TOKEN: ${{ secrets.UVP_META_TOKEN }}
+          EXTRA_IG: ${{ vars.EXTRA_IG }}
+        run: python autopost/tools/niche_timing.py
+      - run: |
+          git config user.name "autopost-bot"; git config user.email "actions@github.com"
+          git add autopost/test/niche_timing.json && git commit -qm "niche timing data [automated]" && git push -q origin HEAD:niche-timing
