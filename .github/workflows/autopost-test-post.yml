@@ -75,6 +75,7 @@ jobs:
         if: hashFiles('autopost/test/check_audio.txt') != ''
         env:
           KATHAVU_META_TOKEN: ${{ secrets.KATHAVU_META_TOKEN }}
+          UVP_META_TOKEN: ${{ secrets.UVP_META_TOKEN }}
           KATHAVU_IG_USER_ID: ${{ secrets.KATHAVU_IG_USER_ID }}
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
