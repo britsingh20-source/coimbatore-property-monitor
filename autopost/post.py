@@ -33,7 +33,7 @@ def meta(resp: requests.Response) -> dict:
 
 
 def post_instagram(ch: dict, url: str, caption: str, story: bool = False) -> dict:
-    token, ig = env(ch["meta_token_secret"]), env(ch["ig_user_id_secret"])
+    token, ig = env(ch["meta_token_secret"]), (ch.get("ig_user_id") or env(ch["ig_user_id_secret"]))
     data = ({"media_type": "STORIES", "video_url": url, "access_token": token} if story else
             {"media_type": "REELS", "video_url": url, "caption": caption, "share_to_feed": "true", "access_token": token})
     c = meta(requests.post(f"{GRAPH}/{ig}/media", data=data, timeout=60))

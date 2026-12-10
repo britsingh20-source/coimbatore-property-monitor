@@ -40,7 +40,7 @@ def main() -> None:
         import requests
 
         ch = channel(load_config(), a.channel)
-        token, ig = env(ch["meta_token_secret"]), env(ch["ig_user_id_secret"])
+        token, ig = env(ch["meta_token_secret"]), (ch.get("ig_user_id") or env(ch["ig_user_id_secret"]))
         r = requests.get(f"https://graph.facebook.com/v26.0/{ig}", params={"fields": "username,name", "access_token": token}, timeout=30)
         result["instagram"] = r.json() if r.ok else {"error": r.text[:500]}
         lim = requests.get(f"https://graph.facebook.com/v26.0/{ig}/content_publishing_limit",

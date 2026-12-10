@@ -15,7 +15,7 @@ import traceback
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import now_ist, r2_bucket, r2_client, read_json, write_json  # noqa: E402
+from common import now_ist, probe_duration, r2_bucket, r2_client, read_json, write_json  # noqa: E402
 from edit import render  # noqa: E402
 
 META_FIELDS = ("channel", "caption", "yt_title", "yt_description", "hook", "property", "batch", "voice_text", "turns")
@@ -48,14 +48,19 @@ def main() -> None:
         try:
             if not clip.exists():
                 raise RuntimeError("clip.mp4 missing")
+            if job.get("ready_video"):  # already-edited video (e.g. Ungal Veetu Pillai tours): post as-is
+                shutil.copyfile(clip, final)
+                job.setdefault("music_index", None)
+                info = {"ready_video": True, "seconds": round(probe_duration(clip), 2)}
             # BGMs take turns: each new video gets the next track; a re-render keeps its track
-            if "music_index" in state:
+            elif "music_index" in state:
                 job["music_index"] = state["music_index"]
             elif "music_index" not in job:
                 job["music_index"] = mstate["next"]
                 mstate["next"] += 1
                 write_json(music_state, mstate)
-            info = render(job, clip, final)
+            if not job.get("ready_video"):
+                info = render(job, clip, final)
             raw_key = f"autopost/{job_id}/clip.mp4"
             final_key = f"autopost/{job_id}/final-r{revision}.mp4"
             s3.upload_file(str(clip), bucket, raw_key, ExtraArgs={"ContentType": "video/mp4"})

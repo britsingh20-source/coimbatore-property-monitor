@@ -130,6 +130,28 @@
       "yt_refresh_token_secret": "YOUTUBE_REFRESH_TOKEN",
       "yt_client_id_secret": "YOUTUBE_CLIENT_ID",
       "yt_client_secret_secret": "YOUTUBE_CLIENT_SECRET"
+    },
+    {
+      "slug": "ungal-veetu-pillai",
+      "name": "Ungal Veetu Pillai",
+      "phone": "8111024877",
+      "phone_display": "81110 24877",
+      "colors": {
+        "dark": "#0b1a3a",
+        "light": "#1f3a7a",
+        "accent": "#f6b400"
+      },
+      "platforms": [
+        "instagram",
+        "instagram_story"
+      ],
+      "rotation": false,
+      "_note": "Direct-owner properties (no brokerage). Ready-made videos (job ready_video:true). Not in the Gemini rotation. YouTube not set up yet.",
+      "meta_token_secret": "UVP_META_TOKEN",
+      "meta_page_id_secret": "UVP_PAGE_ID",
+      "ig_user_id": "17841467328277899",
+      "ig_user_id_secret": "UVP_IG_USER_ID",
+      "instagram_handle": "ungalveetupillai7"
     }
   ]
 }

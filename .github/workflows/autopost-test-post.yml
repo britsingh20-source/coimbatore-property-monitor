@@ -38,6 +38,7 @@ jobs:
           VEEDUCBE7_META_TOKEN: ${{ secrets.VEEDUCBE7_META_TOKEN }}
           VEEDUCBE7_IG_USER_ID: ${{ secrets.VEEDUCBE7_IG_USER_ID }}
           VAANGA_META_TOKEN: ${{ secrets.VAANGA_META_TOKEN }}
+          UVP_META_TOKEN: ${{ secrets.UVP_META_TOKEN }}
           VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
         run: s="${GITHUB_REF_NAME#autopost-test/}"; python autopost/tools/check_youtube.py --channel "${s%-yt}"
       - name: Check ElevenLabs key (read-only)
@@ -67,6 +68,7 @@ jobs:
           VEEDUCBE7_META_TOKEN: ${{ secrets.VEEDUCBE7_META_TOKEN }}
           VEEDUCBE7_IG_USER_ID: ${{ secrets.VEEDUCBE7_IG_USER_ID }}
           VAANGA_META_TOKEN: ${{ secrets.VAANGA_META_TOKEN }}
+          UVP_META_TOKEN: ${{ secrets.UVP_META_TOKEN }}
           VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
         run: python autopost/tools/ig_analyse.py
       - name: Post test reel
@@ -86,6 +88,7 @@ jobs:
           VEEDUCBE7_PAGE_ID: ${{ secrets.VEEDUCBE7_PAGE_ID }}
           VEEDUCBE7_IG_USER_ID: ${{ secrets.VEEDUCBE7_IG_USER_ID }}
           VAANGA_META_TOKEN: ${{ secrets.VAANGA_META_TOKEN }}
+          UVP_META_TOKEN: ${{ secrets.UVP_META_TOKEN }}
           VAANGA_PAGE_ID: ${{ secrets.VAANGA_PAGE_ID }}
           VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
         run: |

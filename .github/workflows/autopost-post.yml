@@ -59,6 +59,7 @@ jobs:
           VEEDUCBE7_YT_REFRESH_TOKEN: ${{ secrets.VEEDUCBE7_YT_REFRESH_TOKEN }}
           # Veedu Vaanga
           VAANGA_META_TOKEN: ${{ secrets.VAANGA_META_TOKEN }}
+          UVP_META_TOKEN: ${{ secrets.UVP_META_TOKEN }}
           VAANGA_PAGE_ID: ${{ secrets.VAANGA_PAGE_ID }}
           VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
           VAANGA_YT_REFRESH_TOKEN: ${{ secrets.VAANGA_YT_REFRESH_TOKEN }}

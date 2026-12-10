@@ -13,7 +13,7 @@ from common import JOBS_DIR, load_config, read_json  # noqa: E402
 
 def main() -> None:
     n = int(sys.argv[1]) if len(sys.argv) > 1 else 6
-    order = [c["slug"] for c in load_config()["channels"]]
+    order = [c["slug"] for c in load_config()["channels"] if c.get("rotation", True)]
     jobs = [read_json(p, {}) for p in JOBS_DIR.glob("*.json")]
     jobs = [j for j in jobs if j.get("channel") in order and j.get("status") != "rejected"]
     jobs.sort(key=lambda j: (j.get("created_at") or "", j.get("job_id") or ""))

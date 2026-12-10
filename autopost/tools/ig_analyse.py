@@ -89,7 +89,7 @@ def main() -> None:
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     for ch in load_config()["channels"]:
-        token, ig = os.environ.get(ch["meta_token_secret"], ""), os.environ.get(ch["ig_user_id_secret"], "")
+        token, ig = os.environ.get(ch["meta_token_secret"], ""), (ch.get("ig_user_id") or os.environ.get(ch["ig_user_id_secret"], ""))
         if not token or not ig:
             print(ch["slug"], "missing secrets")
             continue
