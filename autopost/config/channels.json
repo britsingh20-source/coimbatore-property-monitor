@@ -146,7 +146,12 @@
         "instagram_story"
       ],
       "rotation": false,
-      "_note": "Direct-owner properties (no brokerage). Ready-made videos (job ready_video:true). Not in the Gemini rotation. YouTube not set up yet.",
+      "_note": "Direct-owner properties (no brokerage). Ready-made videos (job ready_video:true). Not in the Gemini rotation. Add youtube to platforms once check_youtube passes for UVP_YT_REFRESH_TOKEN.",
+      "youtube_channel_id": "UCjT9_mhs0GNM5q9PmJ2HsDQ",
+      "youtube_handle": "@ungalveetupillai",
+      "yt_refresh_token_secret": "UVP_YT_REFRESH_TOKEN",
+      "yt_client_id_secret": "UVP_YT_CLIENT_ID",
+      "yt_client_secret_secret": "UVP_YT_CLIENT_SECRET",
       "meta_token_secret": "UVP_META_TOKEN",
       "meta_page_id_secret": "UVP_PAGE_ID",
       "ig_user_id": "17841467328277899",

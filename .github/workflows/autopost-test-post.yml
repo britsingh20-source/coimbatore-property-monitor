@@ -31,6 +31,10 @@ jobs:
           KATHAVU_YT_REFRESH_TOKEN: ${{ secrets.KATHAVU_YT_REFRESH_TOKEN }}
           VEEDUCBE7_YT_REFRESH_TOKEN: ${{ secrets.VEEDUCBE7_YT_REFRESH_TOKEN }}
           VAANGA_YT_REFRESH_TOKEN: ${{ secrets.VAANGA_YT_REFRESH_TOKEN }}
+          # Ungal Veetu Pillai
+          UVP_YT_REFRESH_TOKEN: ${{ secrets.UVP_YT_REFRESH_TOKEN }}
+          UVP_YT_CLIENT_ID: ${{ secrets.UVP_YT_CLIENT_ID }}
+          UVP_YT_CLIENT_SECRET: ${{ secrets.UVP_YT_CLIENT_SECRET }}
           META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
           META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
           KATHAVU_META_TOKEN: ${{ secrets.KATHAVU_META_TOKEN }}
