@@ -1,0 +1,59 @@
+{
+  "channel": "veedu-vaanga",
+  "caption": "East facing thani veedu, kaalai sooriya velicham neraa veetukulla! 🌅🏡\n\n📍 Papampatti, Coimbatore\n🏠 2BHK independent house\n📏 4 cents land • 1400 sqft built-up\n🧭 East facing house\n🚗 Car parking 11 x 14\n✅ DTCP approved\n🏦 75–80% bank loan available\n💰 ₹65 Lakhs (Negotiable)\n\n📞 Site visit: 9629627467\n\n#coimbatore #coimbatorerealestate #papampatti #2bhk #independenthouse #eastfacing #dtcpapproved #houseforsale #coimbatorehomes #veeduvaanga",
+  "yt_title": "East Facing 2BHK House, 4 Cents ₹65L | Papampatti Coimbatore #Shorts",
+  "yt_description": "East facing 2BHK independent house on 4 cents land, 1400 sqft built-up, Papampatti, Coimbatore.\nCar parking 11 x 14 • DTCP approved • 75–80% bank loan\nPrice: ₹65 Lakhs (Negotiable)\n\nSite visit / details: 9629627467\n\n#Shorts #Coimbatore #Papampatti #2BHK #EastFacing",
+  "hook": {
+    "type": "facing-question",
+    "angle": "east-facing-sunlight",
+    "format": "desire-question"
+  },
+  "property": {
+    "location": "Papampatti, Coimbatore",
+    "bhk": "2",
+    "type": "Independent House",
+    "land": "4 cents",
+    "built_up": "1400 sqft",
+    "facing": "East",
+    "price": "65 Lakhs (Negotiable)",
+    "source": "https://www.youtube.com/watch?v=TuOoqEb9WgI"
+  },
+  "batch": "20261210",
+  "voice_text": "East facing thani veedu thedureengala? Kaalaila sooriya velicham neraa unga veetukulla varum. Aana wait... ithu Coimbatore, Papampatti la irukku. Four cents land la, azhagaana thani veedu. Innoru vishayam... fourteen hundred square feet la two BHK veedu. Car parking eleven by fourteen. DTCP approval, seventy five to eighty percent bank loan kidaikkum. Price sixty five lakhs, negotiable. Site visit ku nine six two nine, six two seven, four six seven ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Aana wait",
+      "text": "4 CENTS • PAPAMPATTI"
+    },
+    {
+      "at_text": "Innoru vishayam",
+      "text": "2BHK • ₹65 LAKHS"
+    }
+  ],
+  "music_index": 12,
+  "job_id": "20261210-02",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-10T07:29:21+05:30",
+  "branch": "autopost/20261210",
+  "r2_clip": "autopost/20261210-02/clip.mp4",
+  "r2_final": "autopost/20261210-02/final-r1.mp4",
+  "render": {
+    "channel": "veedu-vaanga",
+    "slow_factor": 3.093,
+    "voice_seconds": 30.16,
+    "video_seconds": 31.01,
+    "turns": [
+      {
+        "t": 5.85,
+        "text": "4 CENTS • PAPAMPATTI"
+      },
+      {
+        "t": 12.41,
+        "text": "2BHK • ₹65 LAKHS"
+      }
+    ]
+  },
+  "error": null,
+  "created_at": "2026-12-10T07:29:21+05:30"
+}
