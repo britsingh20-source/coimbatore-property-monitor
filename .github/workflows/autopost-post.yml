@@ -63,6 +63,10 @@ jobs:
           VAANGA_PAGE_ID: ${{ secrets.VAANGA_PAGE_ID }}
           VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
           VAANGA_YT_REFRESH_TOKEN: ${{ secrets.VAANGA_YT_REFRESH_TOKEN }}
+          # Ungal Veetu Pillai
+          UVP_YT_REFRESH_TOKEN: ${{ secrets.UVP_YT_REFRESH_TOKEN }}
+          UVP_YT_CLIENT_ID: ${{ secrets.UVP_YT_CLIENT_ID }}
+          UVP_YT_CLIENT_SECRET: ${{ secrets.UVP_YT_CLIENT_SECRET }}
         run: python autopost/post.py ${{ github.event.inputs.force == 'true' && '--force' || '' }}
       - name: Delete batch branches that are fully done
         run: |
