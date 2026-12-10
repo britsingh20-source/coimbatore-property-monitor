@@ -208,14 +208,14 @@ def publish(cfg: dict, job: dict, only: list | None = None) -> dict:
 
 
 def catch_up_stories(cfg: dict) -> None:
-    """Post the Instagram Story for reels already posted (last 24 h) whose story is missing."""
+    """Retry the Instagram reel/story for jobs posted in the last 24 h where they are missing (e.g. expired token)."""
     import datetime as dt
     for p in sorted(JOBS_DIR.glob("*.json")):
         s = read_json(p, {})
         res = s.get("post_results") or {}
         ch = next((c for c in cfg["channels"] if c["slug"] == s.get("channel")), None)
-        if (not ch or "instagram_story" not in ch.get("platforms", []) or "instagram" not in res
-                or "instagram_story" in res or not s.get("r2_final") or s.get("story_tries", 0) >= 3):
+        missing = [x for x in ("instagram", "instagram_story") if x in (ch or {}).get("platforms", []) and x not in res]
+        if not ch or not missing or not res or not s.get("r2_final") or s.get("story_tries", 0) >= 3:
             continue
         try:
             if dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(s["posted_at"]) > dt.timedelta(hours=24):
@@ -223,13 +223,16 @@ def catch_up_stories(cfg: dict) -> None:
         except Exception:
             continue
         s["story_tries"] = s.get("story_tries", 0) + 1
-        out = publish(cfg, s, only=["instagram_story"])
+        out = publish(cfg, s, only=missing)
         res.update(out["results"])
         s["post_results"] = res
         errs = s.get("post_errors") or {}
-        errs.pop("instagram_story", None)
+        for x in missing:
+            errs.pop(x, None)
         errs.update(out["errors"])
         s["post_errors"] = errs
+        if not errs:
+            s["status"] = "posted"
         write_json(p, s)
 
 

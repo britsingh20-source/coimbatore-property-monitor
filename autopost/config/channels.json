@@ -49,7 +49,7 @@
         "instagram_story",
         "youtube"
       ],
-      "meta_token_secret": "KATHAVU_META_TOKEN",
+      "meta_token_secret": "UVP_META_TOKEN",
       "meta_page_id_secret": "KATHAVU_PAGE_ID",
       "ig_user_id_secret": "KATHAVU_IG_USER_ID",
       "yt_refresh_token_secret": "KATHAVU_YT_REFRESH_TOKEN",
@@ -74,7 +74,7 @@
         "instagram_story",
         "youtube"
       ],
-      "meta_token_secret": "VEEDUCBE7_META_TOKEN",
+      "meta_token_secret": "UVP_META_TOKEN",
       "meta_page_id_secret": "VEEDUCBE7_PAGE_ID",
       "ig_user_id_secret": "VEEDUCBE7_IG_USER_ID",
       "yt_refresh_token_secret": "VEEDUCBE7_YT_REFRESH_TOKEN",
@@ -99,7 +99,7 @@
         "instagram_story",
         "youtube"
       ],
-      "meta_token_secret": "VAANGA_META_TOKEN",
+      "meta_token_secret": "UVP_META_TOKEN",
       "meta_page_id_secret": "VAANGA_PAGE_ID",
       "ig_user_id_secret": "VAANGA_IG_USER_ID",
       "yt_refresh_token_secret": "VAANGA_YT_REFRESH_TOKEN",
