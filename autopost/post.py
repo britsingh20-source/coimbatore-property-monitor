@@ -108,11 +108,16 @@ def due_slot(cfg: dict, slots_state: dict, now: datetime) -> str | None:
     return due
 
 
-def next_job() -> tuple[Path, dict] | None:
-    approved = []
+def next_job(today: str = "") -> tuple[Path, dict] | None:
+    """Oldest approved job, skipping channels that already posted today (one reel per channel per day)."""
+    approved, posted_today = [], set()
     for p in sorted(JOBS_DIR.glob("*.json")):
         s = read_json(p, {})
-        if s.get("status") == "approved":
+        if today and (s.get("posted_at") or "").startswith(today):
+            posted_today.add(s.get("channel"))
+    for p in sorted(JOBS_DIR.glob("*.json")):
+        s = read_json(p, {})
+        if s.get("status") == "approved" and s.get("channel") not in posted_today:
             approved.append((s.get("approved_at") or "", s.get("job_id"), p, s))
     if not approved:
         return None
@@ -196,11 +201,11 @@ def main() -> None:
     if not slot:
         print(f"{now:%Y-%m-%d %H:%M} IST: no slot due")
         return
-    picked = next_job()
     today = now.strftime("%Y-%m-%d")
+    picked = next_job("" if a.force else today)
     if not picked:
         slots_state.setdefault(today, {})[slot] = "empty-queue"
-        print(f"Slot {slot}: no approved video in the queue")
+        print(f"Slot {slot}: no approved video for a channel that hasn't posted today")
     else:
         path, job = picked
         job["status"] = "posting"

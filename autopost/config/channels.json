@@ -2,12 +2,10 @@
   "_help": "The 4 autopost channels, in posting rotation order. No secrets here: each *_secret value is the NAME of a GitHub secret. Phone numbers are shown on the video tags and in captions.",
   "timezone": "Asia/Kolkata",
   "slots": [
-    "07:00",
-    "10:00",
-    "13:00",
-    "18:00",
-    "20:00",
-    "21:30"
+    "07:30",
+    "12:30",
+    "19:00",
+    "21:00"
   ],
   "late_window_minutes": 150,
   "voice": {
