@@ -102,3 +102,44 @@ test("retired Property Focus Control text does not open a selector", async () =>
   assert.equal(h.notifications.length, 0);
   assert.equal(h.dispatched.length, 0);
 });
+
+test("autopost on: clip replying to a prompt goes to telegram-autopost-upload", async () => {
+  const h = harness();
+  const env = { ...h, AUTOPOST_TELEGRAM: "on" };
+  const res = await worker.fetch(new Request("https://worker.test/", { method: "POST", body: JSON.stringify({
+    update_id: 901, message: { chat: { id: 123 }, video: { file_id: "f" }, reply_to_message: { message_id: 1915 } } }) }),
+    { TELEGRAM_CHAT_ID: "123", TELEGRAM_BOT_TOKEN: "t", GITHUB_REPOSITORY: "o/r", GITHUB_DISPATCH_TOKEN: "t",
+      AUTOPOST_TELEGRAM: "on", PAIRING_STATE: { get: async k => h.state.get(k) ?? null, put: async (k, v) => { h.state.set(k, v); }, delete: async k => { h.state.delete(k); } } });
+  assert.equal(res.status, 200);
+  assert.equal(h.dispatched.length, 1);
+  assert.equal(h.dispatched[0].event_type, "telegram-autopost-upload");
+  assert.equal(h.dispatched[0].client_payload.video_id, "");
+});
+
+test("autopost off: a reply without VIDEO_ID is not dispatched", async () => {
+  const h = harness();
+  await h.send(902, { video: { file_id: "f" }, reply_to_message: { message_id: 1915 } });
+  assert.equal(h.dispatched.length, 0);
+});
+
+test("Approve button dispatches autopost-telegram-action once", async () => {
+  const h = harness();
+  const env = { TELEGRAM_CHAT_ID: "123", TELEGRAM_BOT_TOKEN: "t", GITHUB_REPOSITORY: "o/r", GITHUB_DISPATCH_TOKEN: "t",
+    PAIRING_STATE: { get: async k => h.state.get(k) ?? null, put: async (k, v) => { h.state.set(k, v); }, delete: async k => { h.state.delete(k); } } };
+  const press = () => worker.fetch(new Request("https://worker.test/", { method: "POST", body: JSON.stringify({
+    update_id: 903, callback_query: { id: "c1", data: "ap:20261211-07:1", message: { chat: { id: 123 } } } }) }), env);
+  await press(); await press();
+  assert.equal(h.dispatched.length, 1);
+  assert.deepEqual(h.dispatched[0].client_payload, { kind: "ap", job_id: "20261211-07", revision: "1" });
+});
+
+test("buttons from another chat or with bad data do nothing", async () => {
+  const h = harness();
+  const env = { TELEGRAM_CHAT_ID: "123", TELEGRAM_BOT_TOKEN: "t", GITHUB_REPOSITORY: "o/r", GITHUB_DISPATCH_TOKEN: "t",
+    PAIRING_STATE: { get: async () => null, put: async () => {}, delete: async () => {} } };
+  for (const [chat, data] of [[999, "ap:20261211-07:1"], [123, "ap:../../x"], [123, "rm:20261211-07"]]) {
+    await worker.fetch(new Request("https://worker.test/", { method: "POST", body: JSON.stringify({
+      update_id: 904, callback_query: { id: "c", data, message: { chat: { id: chat } } } }) }), env);
+  }
+  assert.equal(h.dispatched.length, 0);
+});

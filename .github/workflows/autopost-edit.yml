@@ -59,6 +59,12 @@ jobs:
           git config user.name "autopost-bot"; git config user.email "actions@github.com"
           git add autopost/inbox/*/preview.mp4 2>/dev/null || true
           git diff --cached --quiet || { git commit -m "autopost: previews for $GITHUB_REF_NAME [automated]"; git push origin "HEAD:$GITHUB_REF_NAME"; }
+      - name: Send Telegram-made previews to Telegram (Approve / New voice / Skip)
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python autopost/telegram_flow.py notify --inbox autopost/inbox --main-root main
       - name: Save job state on main
         working-directory: main
         run: |

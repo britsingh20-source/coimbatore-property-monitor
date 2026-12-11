@@ -6,6 +6,8 @@ export interface Env {
   TELEGRAM_BOT_TOKEN: string;
   TELEGRAM_CHAT_ID: string;
   PAIRING_STATE: KVNamespace;
+  // "on" = property clips go to the chat-free autopost (script, preview, Approve button). Anything else = old route.
+  AUTOPOST_TELEGRAM?: string;
 }
 
 type R2Event = {
@@ -26,13 +28,45 @@ type TelegramMessage = {
   caption?: string;
   video?: unknown;
   document?: { mime_type?: string; file_name?: string };
+  reply_to_message?: { message_id?: number };
 };
+
+type CallbackQuery = { id?: string; data?: string; message?: TelegramMessage };
 
 type TelegramUpdate = {
   update_id?: number;
   message?: TelegramMessage;
   edited_message?: TelegramMessage;
+  callback_query?: CallbackQuery;
 };
+
+function autopostOn(env: Env): boolean {
+  return String(env.AUTOPOST_TELEGRAM || "").toLowerCase() === "on";
+}
+
+// Approve / New voice / Skip buttons under a Telegram autopost preview.
+async function dispatchButton(update: TelegramUpdate, env: Env): Promise<Response> {
+  const callback = update.callback_query!;
+  const chatId = String(callback.message?.chat?.id || "");
+  if (chatId !== String(env.TELEGRAM_CHAT_ID)) return new Response("ok");
+  const match = String(callback.data || "").match(/^(ap|rw|sk):([0-9]{8}-[0-9]{2,3})(?::([0-9]{1,3}))?$/);
+  if (!match) {
+    await telegram(env, "answerCallbackQuery", { callback_query_id: callback.id, text: "Unknown button" });
+    return new Response("ok");
+  }
+  const updateKey = `telegram-update:${update.update_id}`;
+  if (await env.PAIRING_STATE.get(updateKey)) return new Response("ok");
+  await env.PAIRING_STATE.put(updateKey, "1", { expirationTtl: 86400 });
+  const [, kind, jobId, revision] = match;
+  const response = await githubDispatch(env, "autopost-telegram-action", { kind, job_id: jobId, revision: revision || "" });
+  const label = kind === "ap" ? "Approving" : kind === "rw" ? "Writing a new voice for" : "Skipping";
+  await telegram(env, "answerCallbackQuery", {
+    callback_query_id: callback.id,
+    text: response.ok ? `${label} ${jobId}…` : `Couldn't reach GitHub (${response.status}). Nothing changed.`,
+    show_alert: !response.ok,
+  });
+  return new Response("ok");
+}
 
 function extractVideoId(text: string): string {
   const labelled = text.match(/(?:video[\s_-]*id|id)[\s:=_-]+([A-Za-z0-9_-]{11})/i);
@@ -81,6 +115,7 @@ async function githubDispatch(env: Env, eventType: string, clientPayload: object
 }
 
 async function dispatchTelegram(update: TelegramUpdate, env: Env): Promise<Response> {
+  if (update.callback_query) return dispatchButton(update, env);
   const message = update.message || update.edited_message;
   const chatId = String(message?.chat?.id || "");
   if (!message || chatId !== String(env.TELEGRAM_CHAT_ID)) return new Response("ok");
@@ -104,6 +139,27 @@ async function dispatchTelegram(update: TelegramUpdate, env: Env): Promise<Respo
 
   // Parse both labelled pairings and bare VIDEO_ID values saved by older deployments.
   const pairing = explicit || extractUploadPairing(await env.PAIRING_STATE.get(`pending-id:${chatId}`) || "");
+
+  // Chat-free autopost: a property clip sent as a reply to its prompt (or after VIDEO_ID) becomes a reel job.
+  // GitHub finds the property from the reply, writes the voice, renders and sends a preview with an Approve button.
+  if (autopostOn(env) && pairing?.label !== "INTERIOR_ID" && (pairing || message.reply_to_message)) {
+    const response = await githubDispatch(env, "telegram-autopost-upload", { update, video_id: pairing?.id || "" });
+    console.log(`Telegram dispatch telegram-autopost-upload: GitHub HTTP ${response.status}`);
+    if (!response.ok) {
+      await telegram(env, "sendMessage", {
+        chat_id: chatId,
+        text: `⚠️ Clip received, but GitHub didn't accept it (${response.status}). Nothing was made or posted.`,
+      });
+      return new Response("ok");
+    }
+    await env.PAIRING_STATE.delete(`pending-id:${chatId}`);
+    await telegram(env, "sendMessage", {
+      chat_id: chatId,
+      text: "📥 Clip received. Writing the voice now; the preview comes here for your Approve. Nothing posts before that.",
+    });
+    return new Response("ok");
+  }
+
   if (!pairing) {
     await telegram(env, "sendMessage", {
       chat_id: chatId,

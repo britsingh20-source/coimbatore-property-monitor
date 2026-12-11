@@ -8,7 +8,8 @@
   ],
   "vars": {
     "GITHUB_REPOSITORY": "britsingh20-source/coimbatore-property-monitor",
-    "GITHUB_EVENT_TYPE": "r2-social-object-created"
+    "GITHUB_EVENT_TYPE": "r2-social-object-created",
+    "AUTOPOST_TELEGRAM": "off"
   },
   "queues": {
     "consumers": [
