@@ -1,66 +1,30 @@
 [
  {
-  "name": "hook",
-  "text": "Direct builder-ah ungalukku naanga kaamikirom. Idhula endha olivumaraivum kidaiyaadhu, endha broker commission-um kidaiyaadhu."
+  "name": "parking2",
+  "text": "Wow, car parking paarunga! XUV-ae easy-ah nikka vachidalaam."
  },
  {
-  "name": "intro",
-  "text": "Innaikku Shanthimedu-la amainjirukka rendae mukkaal cent veedu paathuttu irukkeenga."
+  "name": "bore2",
+  "text": "Thanni pathi kavalaiye vendaam. Acre-kku daily paaichura alavukku bore water irukku, connection-um ready-ah kuduthuttaanga."
  },
  {
-  "name": "parking_xuv",
-  "text": "Inga neenga XUV car-ah azhaga park pannalaam."
+  "name": "foyer2",
+  "text": "Vaanga, ulla polaam. Paarunga, evlo azhagaana foyer! Konjam ulla vandha, padhinaaru-ku padhinaaru hall. Family full-ah free-ah ukkaarnthu pesalaam, avlo space!"
  },
  {
-  "name": "parking_bore",
-  "text": "Acre-kku daily neer paaichura alavukku bore water supply irukku. Connection munnaadiyae kuduthu vachirukkaanga."
+  "name": "kitchen2",
+  "text": "Ippo kitchen paarunga, evlo neat-ah irukku! Patthukku patthu kitchen, full storage-oda pakkava kuduthirukkaanga."
  },
  {
-  "name": "foyer_hall",
-  "text": "Ulla vaanga. Azhagaana oru foyer area super-ah kuduthirukkaanga. Pakkathula vandhu paatheengannaa padhinaaru-ku padhinaaru hall. Avlo space paarunga."
+  "name": "bedrooms2",
+  "text": "Ground floor-laye rendu bedroom irukku. Idhu master bedroom, padhinaaru-ku patthu, attached bathroom-oda. Innoru guest bedroom, padhinonnu-ku ettu, adhukkum attached bathroom irukku."
  },
  {
-  "name": "kitchen",
-  "text": "Kitchen paatheengannaa evlo neat-ah irukku paarunga. Patthukku patthu kitchen, full storage-oda kuduthirukkaanga."
+  "name": "owner2",
+  "text": "Rendu room-laiyum wardrobe super-ah kuduthirukkaanga. Naanga yen direct owner-ah kaatrom-na, sila broker-ae owner maadhiri pesi veedu kaatuvaanga. Adhanaala dhaan unmaiyaana owner-ae ungalukku nerla kaatrom, broker commission-ae illa."
  },
  {
-  "name": "gf_master",
-  "text": "Idhu master bedroom, padhinaaru-ku patthu. Super-ah irukku."
- },
- {
-  "name": "gf_guest",
-  "text": "Indha bedroom padhinonnu-ku ettu, attached bathroom-oda kuduthirukkaanga."
- },
- {
-  "name": "gf_wardrobe",
-  "text": "Azhagaana wardrobe. Rendu bedroom-um cover panni super-ah kuduthirukkaanga."
- },
- {
-  "name": "up_workspace",
-  "text": "Mela indha idam vandhu paatheengannaa, azhagaa oru system pottu ukkaandhu work pannalaam."
- },
- {
-  "name": "up_bedroom",
-  "text": "Padhinaaru-ku patthu space-la oru azhagaana bedroom."
- },
- {
-  "name": "rr_cable",
-  "text": "RR cable pottirukkaanga, nalla brand-ah pottirukkaanga."
- },
- {
-  "name": "terrace",
-  "text": "Switch ellaam GM pottirukkaanga. Full-ah sengal-la kattirukkaanga, Chettinad cement full-ah pottirukkaanga. Concrete ellaamae manual concrete, RMC kidaiyaadhu, adhanaala quality innum tharamaa irukkum. Adhu poga, neenga pakkathula area-la visaaricheenganna evlo quality-ah building kattirukkaanga-nu solluvaanga."
- },
- {
-  "name": "no_brokerage",
-  "text": "Neenga endha broker-um, endha olivumaraivum kidaiyaadhunga. Annan dhaan idhula builder. Neenga direct-ah ukkaandhu pesa poreenga."
- },
- {
-  "name": "pre_builder",
-  "text": "Annae, neenga sollunga."
- },
- {
-  "name": "end",
-  "text": "Thanks."
+  "name": "upstairs2",
+  "text": "Mela paarunga, system pottu work pannalaam. Inga innoru bedroom, padhinaaru-ku patthu!"
  }
 ]
