@@ -1,0 +1,34 @@
+{
+ "job_id": "20261211-05",
+ "revision": 1,
+ "batch": "20261211",
+ "channel": "veeducbe7",
+ "voice_text": "Oru veedu vaangina, rendu veedu kidaikkuma? Kovilpalayam la kidaikkum, rent um varum! Sari, location sollren... Kovilpalayam, Sathy main road la irundhu just three hundred meters. Inside tour paakalaam... Ground floor two BHK, first floor one BHK, ellaa bedroom kum attached bathroom. Maasam twenty thousand rent varum. Five and half cent land, car parking irukku. Price ninety lakhs. Seven eight four five, eight four four, seven two one ku call pannunga.",
+ "turns": [
+  {
+   "at_text": "Sari, location sollren",
+   "text": "300M FROM SATHY ROAD"
+  },
+  {
+   "at_text": "Inside tour paakalaam",
+   "text": "2BHK + 1BHK • ₹20K RENT"
+  }
+ ],
+ "caption": "🏠 ₹90 Lakhs 3BHK Independent House in Kovilpalayam, Coimbatore — would you visit this property?\n\nOru veedu vaangina, rendu portion + maasam rent! 🏡💰\n\n📍 Kovilpalayam, 300 m from Sathy Main Road, Coimbatore\n🏠 Independent house, 2 portions (2BHK + 1BHK)\n📐 5.50 cent land\n🧭 West facing, North entrance\n🚗 Car parking\n🛏️ All 3 bedrooms with attached bathrooms\n💵 Rental income ₹20,000/month\n🧱 8 years old, built with river sand\n💰 ₹90 Lakhs\n\n📞 Site visit: 7845844721\n\n#CoimbatoreProperty #KovilpalayamProperty #CoimbatoreRealEstate",
+ "yt_title": "2BHK + 1BHK House ₹90 Lakhs | Kovilpalayam Coimbatore #Shorts",
+ "yt_description": "Two-portion independent house (2BHK + 1BHK) in Kovilpalayam, Coimbatore — 300 m from Sathy Main Road.\n5.50 cent land • West facing, North entrance • Car parking\nGround floor: 2 bedrooms with attached bathrooms\nFirst floor: 1 bedroom with attached bathroom\nRental income ₹20,000 per month • 8 years old, built with river sand\nPrice: ₹90 Lakhs\n\nSite visit / details: 7845844721\n\n#Shorts #Coimbatore #Kovilpalayam #IndependentHouse #RentalIncome",
+ "hook": {
+  "type": "riddle-question",
+  "angle": "two-portion-house",
+  "format": "one-gets-two-question"
+ },
+ "property": {
+  "location": "Kovilpalayam, Coimbatore",
+  "bhk": "3 (2BHK + 1BHK)",
+  "type": "Independent House",
+  "land": "5.50 cent",
+  "facing": "West facing, North entrance",
+  "price": "90 Lakhs",
+  "source": "https://www.youtube.com/watch?v=5-Fel0Qbbtw"
+ }
+}
