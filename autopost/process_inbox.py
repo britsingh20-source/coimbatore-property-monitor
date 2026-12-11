@@ -52,6 +52,8 @@ def main() -> None:
                 shutil.copyfile(clip, final)
                 job.setdefault("music_index", None)
                 info = {"ready_video": True, "seconds": round(probe_duration(clip), 2)}
+                if (folder / "nobgm.mp4").exists():  # voice-only copy: the Instagram Reel gets a trending song on it
+                    info["nobgm_file"] = "nobgm.mp4"
             # BGMs take turns: each new video gets the next track; a re-render keeps its track
             elif "music_index" in state:
                 job["music_index"] = state["music_index"]
