@@ -1,0 +1,58 @@
+{
+  "channel": "smartbuycart7",
+  "caption": "🏠 ₹14.5 Lakhs/Cent DTCP + RERA Plots in Thudiyalur, Coimbatore — would you visit this property?\n\nRendu approval-um irukkura safe plot! ✅\n\n📍 Krishna Castle, Thudiyalur, near Mettupalayam Road\n🏠 Residential plots, 3.5 acre layout\n🛣️ Blacktop tar roads • Street lights • Water connection\n✅ DTCP & RERA approved\n💰 ₹14.50 Lakhs per cent\n\n📞 Site visit: 9003787621\n\n#CoimbatoreProperty #ThudiyalurProperty #CoimbatoreRealEstate",
+  "yt_title": "DTCP + RERA Plots ₹14.5L/Cent | Thudiyalur Coimbatore #Shorts",
+  "yt_description": "Krishna Castle residential plots, Thudiyalur, near Mettupalayam Road, Coimbatore.\n3.5 acre layout • Blacktop tar roads • Street lights • Water connection\nDTCP & RERA approved\nPrice: ₹14.50 Lakhs per cent\n\nSite visit / details: 9003787621\n\n#Shorts #Coimbatore #Thudiyalur #PlotForSale #RERA",
+  "hook": {
+    "type": "approval-trust",
+    "angle": "dtcp-rera-double-approval",
+    "format": "want-it-question"
+  },
+  "property": {
+    "location": "Thudiyalur, near Mettupalayam Road, Coimbatore",
+    "bhk": "",
+    "type": "Residential Plot",
+    "price": "14.50 Lakhs per cent",
+    "source": "https://www.youtube.com/watch?v=nUiYLT4dj98"
+  },
+  "batch": "20261211",
+  "voice_text": "DTCP, RERA rendu approval-um irukkura oru plot venumaa? Ithu ungalukku thaan! Konjam kavaninga... Krishna Castle, Thudiyalur, Mettupalayam Road pakkathula, nalla residential area la irukku. Special enna na... three and half acres layout. Blacktop tar road, street light, water connection ellam ready. Price oru cent ku fourteen and half lakhs. Site visit book panna nine double zero three, seven eight seven, six two one ku dial pannunga.",
+  "turns": [
+    {
+      "at_text": "Konjam kavaninga",
+      "text": "THUDIYALUR • MTP ROAD"
+    },
+    {
+      "at_text": "Special enna na",
+      "text": "DTCP + RERA • ₹14.5L/CENT"
+    }
+  ],
+  "music_index": 17,
+  "job_id": "20261211-03",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-11T07:17:55+05:30",
+  "branch": "autopost/20261211",
+  "r2_clip": "autopost/20261211-03/clip.mp4",
+  "r2_final": "autopost/20261211-03/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261211-03/final-r1-nobgm.mp4",
+  "render": {
+    "channel": "smartbuycart7",
+    "slow_factor": 2.798,
+    "voice_seconds": 27.2,
+    "video_seconds": 28.05,
+    "turns": [
+      {
+        "t": 5.81,
+        "text": "THUDIYALUR • MTP ROAD"
+      },
+      {
+        "t": 12.45,
+        "text": "DTCP + RERA • ₹14.5L/CENT"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "error": null,
+  "created_at": "2026-12-11T07:17:55+05:30"
+}
