@@ -1,0 +1,34 @@
+{
+ "job_id": "20261211-07",
+ "revision": 1,
+ "batch": "20261211",
+ "channel": "smartbuycart7",
+ "voice_text": "Paatha udane pidikkura oru design house, Saravanampatti pakkathula ready! Paakalaamaa? Romba mukkiyam... Keeranatham la, Saravanampatti kitta, east facing thani veedu. Ippo ulla paarunga... two thousand square feet, three BHK design house, oru covered car parking. Saravanampatti side la sontha veedu vaanga ithu oru nalla chance. Price one point two crore. Full details ku nine double zero three, seven eight seven, six two one ku call pannunga.",
+ "turns": [
+  {
+   "at_text": "Romba mukkiyam",
+   "text": "KEERANATHAM • SARAVANAMPATTI"
+  },
+  {
+   "at_text": "Ippo ulla paarunga",
+   "text": "3BHK • 2000 SQFT • ₹1.20 CR"
+  }
+ ],
+ "caption": "🏠 ₹1.20 Crore 3BHK Independent House in Keeranatham, Coimbatore — would you visit this property?\n\nPaatha udane pidikkura design house, Saravanampatti pakkathula! 🏡✨\n\n📍 Keeranatham, near Saravanampatti, Coimbatore\n🏠 3BHK design independent house\n📐 2000 sq.ft built-up\n🧭 East facing\n🚗 1 covered car parking\n💰 ₹1.20 Crore\n\n📞 Site visit: 9003787621\n\n#CoimbatoreProperty #SaravanampattiProperty #CoimbatoreRealEstate",
+ "yt_title": "3BHK Design House 2000 sqft ₹1.20 Cr | Saravanampatti Coimbatore #Shorts",
+ "yt_description": "East facing 3BHK design independent house in Keeranatham, near Saravanampatti, Coimbatore.\n2000 sq.ft built-up • 1 covered car parking\nPrice: ₹1.20 Crore\n\nSite visit / details: 9003787621\n\n#Shorts #Coimbatore #Saravanampatti #Keeranatham #3BHK",
+ "hook": {
+  "type": "love-at-first-sight",
+  "angle": "design-house",
+  "format": "statement-then-invite"
+ },
+ "property": {
+  "location": "Keeranatham, Saravanampatti, Coimbatore",
+  "bhk": "3",
+  "type": "Independent House",
+  "built_up": "2000 sqft",
+  "facing": "East",
+  "price": "1.20 Crore",
+  "source": "https://www.youtube.com/watch?v=Q129T8cVlEI"
+ }
+}
