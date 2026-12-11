@@ -174,7 +174,8 @@
     "P9zvaCD7DKI",
     "d6VaXBZvHEk",
     "J0j3xLjX0f0",
-    "ZF8tVy9YAJk"
+    "ZF8tVy9YAJk",
+    "SIR7kkbtLoI"
   ],
   "history": [
     {
@@ -1051,6 +1052,11 @@
       "video_id": "ZF8tVy9YAJk",
       "creator": "DesignCafe",
       "url": "https://www.youtube.com/watch?v=ZF8tVy9YAJk"
+    },
+    {
+      "video_id": "SIR7kkbtLoI",
+      "creator": "Interior Coach",
+      "url": "https://www.youtube.com/watch?v=SIR7kkbtLoI"
     }
   ],
   "night_channel_cursor": 1
