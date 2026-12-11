@@ -34,6 +34,13 @@ TURN1_POOL = ["Aana wait", "Ithu mattum illa", "Ippo paarunga", "Aana kelunga", 
               "Enga irukku theriyuma", "Konjam kavaninga", "Itha kelunga", "Nalla news enna na", "Romba mukkiyam"]
 TURN2_POOL = ["Innoru vishayam", "Mukkiyamaana vishayam", "Ulla vaanga", "Veetukulla poalaam", "Ippo ulla paarunga",
               "Inside tour paakalaam", "Ulla enna irukku na", "Adutha highlight", "Special enna na"]
+BRAND = re.compile(r"(?<!#)\b(?!Coimbatore\b)[A-Z][A-Za-z]+\s+(Properties|Property|Realty|Real Estate|Realtors|Builders|Developers|Promoters|Estates|Homes|Housing)\b")
+
+
+def norm(phrase: str) -> str:
+    return re.sub(r"[^a-z ]", "", (phrase or "").lower()).strip()
+
+
 DIRECT_WORDS = re.compile(r"direct (owner|builder)|no broker|without broker|owner direct|builder direct", re.I)
 
 
@@ -116,7 +123,7 @@ VOICE_TEXT rules:
   Turn 2 pivot: pick one of {json.dumps(free2, ensure_ascii=False)} or a new one.
   Never use these recently used pivots: {json.dumps(avoid['pivots'], ensure_ascii=False)}.
 - {"The facts say it is a direct owner/builder sale, so end strongly on 'no broker, direct builder' before the call to action." if direct else "Do NOT say no broker, direct builder or direct owner: the facts don't say so."}
-- No person's name. Only verified facts.
+- No person's name and no company, agency, builder, seller or YouTube channel name. Only verified facts.
 
 HOOK label: choose type/angle/format different from these recent ones: {json.dumps(avoid['hooks'], ensure_ascii=False)}.
 Format must not be "{avoid['last_format']}".
@@ -203,9 +210,11 @@ def check(out: dict, ch: dict, phone_words: str, avoid: dict, direct: bool) -> l
             problems.append(f"{key} phrase must appear exactly in voice_text")
         elif not lo <= pos <= hi:
             problems.append(f"{key} starts at character {pos}; it must start between {lo} and {hi}")
-        if phrase in avoid["pivots"]:
+        if norm(phrase) in {norm(p) for p in avoid["pivots"]}:
             problems.append(f'{key} "{phrase}" was used recently; pick another')
-    if (out.get("turn1") or "").strip() == (out.get("turn2") or "").strip():
+    if BRAND.search(v) or BRAND.search(out.get("caption", "")):
+        problems.append("don't name any company, agency or seller")
+    if norm(out.get("turn1")) == norm(out.get("turn2")):
         problems.append("turn1 and turn2 must differ")
     if " ".join(v.split()[:4]) in avoid["openings"]:
         problems.append("the opening words repeat a recent video")

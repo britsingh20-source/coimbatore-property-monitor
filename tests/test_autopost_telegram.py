@@ -35,7 +35,10 @@ class WriteJobTests(unittest.TestCase):
         bad = dict(GOOD, voice_text=GOOD["voice_text"].replace("Ninety percent", "90% loan, no broker"),
                    turn1="Nalla news enna na", caption=GOOD["caption"] + " #Extra")
         problems = " | ".join(write_job.check(bad, CH, write_job.spoken_phone(CH["phone"]), AVOID, False))
-        for part in ("digits", "no broker", "used recently", "3 hashtags"):
+        bad["voice_text"] += " BigDeal Properties tharaanga."
+        bad["turn1"] = "Nalla news enna na?"
+        problems = " | ".join(write_job.check(bad, CH, write_job.spoken_phone(CH["phone"]), AVOID, False))
+        for part in ("digits", "no broker", "used recently", "3 hashtags", "company"):
             self.assertIn(part, problems)
 
 
