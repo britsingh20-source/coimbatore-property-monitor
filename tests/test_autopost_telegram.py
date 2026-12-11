@@ -25,6 +25,8 @@ class WriteJobTests(unittest.TestCase):
     def test_spoken_phone(self):
         self.assertEqual(write_job.spoken_phone("9003787621"), "nine double zero three, seven eight seven, six two one")
         self.assertEqual(write_job.spoken_phone("9629627467"), "nine six two nine, six two seven, four six seven")
+        self.assertEqual(write_job.spoken_phone("7708781135"), "seven seven zero eight, seven eight one, one three five")
+        self.assertEqual(write_job.spoken_phone("7845844721"), "seven eight four five, eight four four, seven two one")
 
     def test_good_script_passes(self):
         self.assertEqual(write_job.check(GOOD, CH, write_job.spoken_phone(CH["phone"]), AVOID, False), [])

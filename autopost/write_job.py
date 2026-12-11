@@ -19,6 +19,7 @@ import os
 import re
 import shutil
 import sys
+import time
 from pathlib import Path
 
 import requests
@@ -39,7 +40,7 @@ DIRECT_WORDS = re.compile(r"direct (owner|builder)|no broker|without broker|owne
 def spoken_group(group: str) -> str:
     words, i = [], 0
     while i < len(group):
-        if i + 1 < len(group) and group[i] == group[i + 1]:
+        if i + 1 < len(group) and group[i] == group[i + 1] == "0":  # "double" only for zeros, as in the chat jobs
             words.append("double " + DIGITS[int(group[i])])
             i += 2
         else:
@@ -153,13 +154,26 @@ def call_gemini(prompt: str) -> dict:
     models = [os.environ.get("AUTOPOST_SCRIPT_MODEL", "").strip() or "gemini-3.6-flash", "gemini-3.5-flash-lite"]
     last = ""
     for model in dict.fromkeys(models):
-        r = requests.post(
-            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-            headers={"x-goog-api-key": key, "Content-Type": "application/json"},
-            json={"contents": [{"parts": [{"text": prompt}]}],
-                  "generationConfig": {"temperature": 0.95, "responseMimeType": "application/json"}},
-            timeout=120,
-        )
+        r = None
+        for wait in (0, 10, 30):  # the model is sometimes slow or busy: try three times
+            time.sleep(wait)
+            try:
+                r = requests.post(
+                    f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                    headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+                    json={"contents": [{"parts": [{"text": prompt}]}],
+                          "generationConfig": {"temperature": 0.95, "responseMimeType": "application/json"}},
+                    timeout=240,
+                )
+            except requests.RequestException as exc:
+                last = f"{model}: {exc}"
+                continue
+            if r.status_code in (429, 500, 502, 503, 504):
+                last = f"{model}: HTTP {r.status_code}"
+                continue
+            break
+        if r is None or r.status_code in (429, 500, 502, 503, 504):
+            continue
         if r.status_code == 404:
             last = f"{model}: 404"
             continue
