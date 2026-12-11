@@ -1,0 +1,33 @@
+{
+ "job_id": "20261211-09",
+ "revision": 1,
+ "batch": "20261211",
+ "channel": "veeducbe7",
+ "voice_text": "Cent fourteen and half lakhs irundha land, ippo just eleven lakhs seventy five thousand thaan! Aana kelunga... Periyanaickenpalayam, Mettupalayam Road la, thirteen and half acre gated community. Ithu mattum illa... DTCP, RERA rendu approval-um irukku. One BHK thirty six and half lakhs la irundhu, four BHK sixty seven lakhs varaikkum veedu katti tharaanga. Bank loan kidaikkum. Seven eight four five, eight four four, seven two one ku call pannunga.",
+ "turns": [
+  {
+   "at_text": "Aana kelunga",
+   "text": "PERIYANAICKENPALAYAM"
+  },
+  {
+   "at_text": "Ithu mattum illa",
+   "text": "DTCP + RERA • ₹11.75L/CENT"
+  }
+ ],
+ "caption": "🏡 ₹11.75 Lakhs per cent Residential Plots in Periyanaickenpalayam, Coimbatore — would you visit this property?\n\nCent ku ₹14.5L irundha land, ippo offer price ₹11.75L thaan! 🎯\n\n📍 Metro Aura, Periyanaickenpalayam, Mettupalayam Road, Coimbatore\n🏠 Residential plots • Phase 1 launched\n📐 13.5 acre gated community\n✅ DTCP & RERA approved\n🏗️ House packages: 1BHK ₹36.5L to 4BHK ₹67L\n🏦 Bank loan: HDFC, LIC, PNB\n💰 ₹11,75,000 per cent (offer price, was ₹14,50,000)\n\n📞 Site visit: 7845844721\n\n#CoimbatoreProperty #PeriyanaickenpalayamProperty #CoimbatoreRealEstate",
+ "yt_title": "DTCP+RERA Plots ₹11.75L/cent | Periyanaickenpalayam Coimbatore #Shorts",
+ "yt_description": "Metro Aura — 13.5 acre gated community, Periyanaickenpalayam, Mettupalayam Road, Coimbatore.\nDTCP & RERA approved residential plots • Phase 1 launched\nOffer price ₹11,75,000 per cent (actual ₹14,50,000)\nHouse construction packages: 1BHK ₹36.5 Lakhs to 4BHK ₹67 Lakhs • Construction ₹2,100–2,500 per sq ft\nBank loans: HDFC, LIC, Punjab National Bank\n\nSite visit / details: 7845844721\n\n#Shorts #Coimbatore #Periyanaickenpalayam #DTCPPlots #GatedCommunity",
+ "hook": {
+  "type": "price-drop",
+  "angle": "offer-price-per-cent",
+  "format": "before-after-statement"
+ },
+ "property": {
+  "location": "Periyanaickenpalayam, Mettupalayam Road, Coimbatore",
+  "bhk": "",
+  "type": "Residential Plot (gated community)",
+  "land": "13.5 acre layout",
+  "price": "11.75 Lakhs per cent (offer)",
+  "source": "https://www.youtube.com/watch?v=b9KIfaUoCFQ"
+ }
+}
