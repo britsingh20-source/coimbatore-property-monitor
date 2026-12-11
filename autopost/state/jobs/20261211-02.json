@@ -1,59 +1,61 @@
 {
+ "channel": "veedu-vaanga",
+ "caption": "🏠 55 Cents Square Plot in Saravanampatti, Coimbatore — would you visit this property?\n\nNaalu pakkamum road, perfect square land! 🛣️\n\n📍 Saravanampatti, within 1 km of Sathy Road junction\n🏠 Residential plot\n📐 55 cents land, square shape\n🛣️ 80 ft main road + 40 ft road + two 23 ft roads (roads on all 4 sides)\n💰 Price: call for details\n\n📞 Site visit: 9629627467\n\n#CoimbatoreProperty #SaravanampattiProperty #CoimbatoreRealEstate",
+ "yt_title": "55 Cents Square Land, 4 Side Roads | Saravanampatti #Shorts",
+ "yt_description": "55 cents square residential land in Saravanampatti, Coimbatore, within 1 km of Sathy Road junction.\n80 ft main road, 40 ft road and two 23 ft roads (roads on all 4 sides).\nPrice: call for details\n\nSite visit / details: 9629627467\n\n#Shorts #Coimbatore #Saravanampatti #LandForSale #Plot",
+ "hook": {
+  "type": "rare-feature",
+  "angle": "four-side-road-square-land",
+  "format": "have-you-seen-question"
+ },
+ "property": {
+  "location": "Saravanampatti, Coimbatore",
+  "bhk": "",
+  "type": "Residential Plot",
+  "land": "55 cents",
+  "price": "",
+  "source": "https://www.youtube.com/watch?v=RwrrrE7ELSg"
+ },
+ "batch": "20261211",
+ "voice_text": "Naalu pakkamum road irukkura oru perfect square land, Saravanampatti la paathirukkeengala? Enga irukku theriyuma? Sathy Road, Saravanampatti junction la irundhu one kilometer kulla. Adutha highlight... fifty five cents land. Munnaadi eighty feet main road, side la forty feet road, matha rendu pakkam twenty three feet roads. Villa, commercial, investment, ethukkum use pannalaam. Price details, site visit rendukkum nine six two nine, six two seven, four six seven ku phone pannunga.",
+ "turns": [
+  {
+   "at_text": "Enga irukku theriyuma",
+   "text": "1 KM • SATHY ROAD"
+  },
+  {
+   "at_text": "Adutha highlight",
+   "text": "55 CENTS • 4 SIDE ROADS"
+  }
+ ],
+ "music_index": 16,
+ "job_id": "20261211-02",
+ "status": "approved",
+ "rendered_revision": 1,
+ "rendered_at": "2026-12-11T06:49:39+05:30",
+ "branch": "autopost/20261211",
+ "r2_clip": "autopost/20261211-02/clip.mp4",
+ "r2_final": "autopost/20261211-02/final-r1.mp4",
+ "r2_final_nobgm": "autopost/20261211-02/final-r1-nobgm.mp4",
+ "render": {
   "channel": "veedu-vaanga",
-  "caption": "🏠 55 Cents Square Plot in Saravanampatti, Coimbatore — would you visit this property?\n\nNaalu pakkamum road, perfect square land! 🛣️\n\n📍 Saravanampatti, within 1 km of Sathy Road junction\n🏠 Residential plot\n📐 55 cents land, square shape\n🛣️ 80 ft main road + 40 ft road + two 23 ft roads (roads on all 4 sides)\n💰 Price: call for details\n\n📞 Site visit: 9629627467\n\n#CoimbatoreProperty #SaravanampattiProperty #CoimbatoreRealEstate",
-  "yt_title": "55 Cents Square Land, 4 Side Roads | Saravanampatti #Shorts",
-  "yt_description": "55 cents square residential land in Saravanampatti, Coimbatore, within 1 km of Sathy Road junction.\n80 ft main road, 40 ft road and two 23 ft roads (roads on all 4 sides).\nPrice: call for details\n\nSite visit / details: 9629627467\n\n#Shorts #Coimbatore #Saravanampatti #LandForSale #Plot",
-  "hook": {
-    "type": "rare-feature",
-    "angle": "four-side-road-square-land",
-    "format": "have-you-seen-question"
-  },
-  "property": {
-    "location": "Saravanampatti, Coimbatore",
-    "bhk": "",
-    "type": "Residential Plot",
-    "land": "55 cents",
-    "price": "",
-    "source": "https://www.youtube.com/watch?v=RwrrrE7ELSg"
-  },
-  "batch": "20261211",
-  "voice_text": "Naalu pakkamum road irukkura oru perfect square land, Saravanampatti la paathirukkeengala? Enga irukku theriyuma? Sathy Road, Saravanampatti junction la irundhu one kilometer kulla. Adutha highlight... fifty five cents land. Munnaadi eighty feet main road, side la forty feet road, matha rendu pakkam twenty three feet roads. Villa, commercial, investment, ethukkum use pannalaam. Price details, site visit rendukkum nine six two nine, six two seven, four six seven ku phone pannunga.",
+  "slow_factor": 2.949,
+  "voice_seconds": 28.72,
+  "video_seconds": 29.57,
   "turns": [
-    {
-      "at_text": "Enga irukku theriyuma",
-      "text": "1 KM • SATHY ROAD"
-    },
-    {
-      "at_text": "Adutha highlight",
-      "text": "55 CENTS • 4 SIDE ROADS"
-    }
+   {
+    "t": 5.33,
+    "text": "1 KM • SATHY ROAD"
+   },
+   {
+    "t": 10.57,
+    "text": "55 CENTS • 4 SIDE ROADS"
+   }
   ],
-  "music_index": 16,
-  "job_id": "20261211-02",
-  "status": "preview_ready",
-  "rendered_revision": 1,
-  "rendered_at": "2026-12-11T06:49:39+05:30",
-  "branch": "autopost/20261211",
-  "r2_clip": "autopost/20261211-02/clip.mp4",
-  "r2_final": "autopost/20261211-02/final-r1.mp4",
-  "r2_final_nobgm": "autopost/20261211-02/final-r1-nobgm.mp4",
-  "render": {
-    "channel": "veedu-vaanga",
-    "slow_factor": 2.949,
-    "voice_seconds": 28.72,
-    "video_seconds": 29.57,
-    "turns": [
-      {
-        "t": 5.33,
-        "text": "1 KM • SATHY ROAD"
-      },
-      {
-        "t": 10.57,
-        "text": "55 CENTS • 4 SIDE ROADS"
-      }
-    ],
-    "nobgm_file": "final-nobgm.mp4"
-  },
-  "error": null,
-  "created_at": "2026-12-11T06:49:39+05:30"
+  "nobgm_file": "final-nobgm.mp4"
+ },
+ "error": null,
+ "created_at": "2026-12-11T06:49:39+05:30",
+ "approved_at": "2026-12-11T01:28:31Z",
+ "approved_revision": 1
 }
