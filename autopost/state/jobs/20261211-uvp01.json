@@ -17,7 +17,7 @@
   "batch": "20261211-uvp",
   "music_index": null,
   "job_id": "20261211-uvp01",
-  "status": "approved",
+  "status": "posted",
   "rendered_revision": 1,
   "rendered_at": "2026-12-11T01:09:43+05:30",
   "branch": "autopost/20261211-uvp",
@@ -32,5 +32,21 @@
   "created_at": "2026-12-11T01:09:43+05:30",
   "approved_at": "2026-12-10T19:40:00Z",
   "approved_revision": 1,
-  "post_at": "2026-12-11T07:00:00+05:30"
+  "post_at": "2026-12-11T07:00:00+05:30",
+  "posted_at": "2026-12-11T07:14:53+05:30",
+  "slot": "timed 2026-12-11T07:00:00+05:30",
+  "post_results": {
+    "instagram": {
+      "media_id": "18112975922357974",
+      "url": "https://www.instagram.com/reel/Dgyk1yMBFcQ/"
+    },
+    "instagram_story": {
+      "media_id": "18065083613639474"
+    },
+    "youtube": {
+      "video_id": "pCrP6d0j7ak",
+      "url": "https://youtube.com/shorts/pCrP6d0j7ak"
+    }
+  },
+  "post_errors": {}
 }
