@@ -15,16 +15,17 @@
   "music_index": null,
   "job_id": "20261211-uvp02",
   "status": "preview_ready",
-  "rendered_revision": 2,
-  "rendered_at": "2026-12-11T11:03:02+05:30",
+  "rendered_revision": 3,
+  "rendered_at": "2026-12-11T11:06:07+05:30",
   "branch": "autopost/20261211-uvp02",
   "r2_clip": "autopost/20261211-uvp02/clip.mp4",
-  "r2_final": "autopost/20261211-uvp02/final-r2.mp4",
-  "r2_final_nobgm": null,
-  "r2_story": "autopost/20261211-uvp02/story-r2.mp4",
+  "r2_final": "autopost/20261211-uvp02/final-r3.mp4",
+  "r2_final_nobgm": "autopost/20261211-uvp02/final-r3-nobgm.mp4",
+  "r2_story": "autopost/20261211-uvp02/story-r3.mp4",
   "render": {
     "ready_video": true,
-    "seconds": 124.5
+    "seconds": 124.5,
+    "nobgm_file": "nobgm.mp4"
   },
   "error": null,
   "created_at": "2026-12-11T10:57:31+05:30",
