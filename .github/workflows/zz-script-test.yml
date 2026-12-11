@@ -1,0 +1,20 @@
+name: TEMP - script writer test (no posting, no Telegram)
+on:
+  push:
+    branches: ["autopost-scripttest/**"]
+permissions: { contents: read }
+jobs:
+  t:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - run: pip install -q "requests>=2.31"
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          for v in c9m7GtMgzP4 $(python -c "import json;q=json.load(open('data/telegram_prompt_queue.json'));print(' '.join([p['video_id'] for p in q['prompts'] if p.get('status')=='pending_mobile_upload'][-3:-1]))"); do
+            python autopost/write_job.py --video-id "$v" --inbox /tmp/inbox --batch test-tg || echo "FAILED $v"
+          done
+          for f in /tmp/inbox/*/job.json; do echo "=== $f"; cat "$f"; done
