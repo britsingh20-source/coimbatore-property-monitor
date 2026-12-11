@@ -1,0 +1,34 @@
+{
+ "job_id": "20261211-06",
+ "revision": 1,
+ "batch": "20261211",
+ "channel": "veedu-vaanga",
+ "voice_text": "Just three to five lakhs advance kuduthaa, sontha duplex veedu ungalukku! Nambave mudiyalaya? Nalla news enna na... Kinathukadavu la, east facing, DTCP approved duplex house. Ulla enna irukku na... thirteen eighty five square feet, two BHK, semi furnished, covered car parking. Ninety percent bank loan kidaikkum. Price fifty six and half lakhs. Visit book panna nine six two nine, six two seven, four six seven ku oru call pannunga.",
+ "turns": [
+  {
+   "at_text": "Nalla news enna na",
+   "text": "KINATHUKADAVU • DTCP"
+  },
+  {
+   "at_text": "Ulla enna irukku na",
+   "text": "2BHK DUPLEX • ₹56.5 L"
+  }
+ ],
+ "caption": "🏠 ₹56.5 Lakhs 2BHK Duplex Independent House in Kinathukadavu, Coimbatore — would you visit this property?\n\nJust 3–5 lakhs advance la sontha duplex veedu! 🏡✨\n\n📍 Kinathukadavu, Coimbatore\n🏠 2BHK semi-furnished duplex independent house\n📐 1385 sq.ft built-up\n🧭 East facing\n🚗 1 covered car parking\n✅ DTCP approved\n🏦 90% bank loan available • Advance ₹3–5 Lakhs\n💰 ₹56.5 Lakhs\n\n📞 Site visit: 9629627467\n\n#CoimbatoreProperty #KinathukadavuProperty #CoimbatoreRealEstate",
+ "yt_title": "2BHK Duplex House ₹56.5 Lakhs | Kinathukadavu Coimbatore #Shorts",
+ "yt_description": "East facing 2BHK semi-furnished duplex independent house in Kinathukadavu, Coimbatore.\n1385 sq.ft built-up • 1 covered car parking • DTCP approved\n90% bank loan available • Advance ₹3–5 Lakhs\nPrice: ₹56.5 Lakhs\n\nSite visit / details: 9629627467\n\n#Shorts #Coimbatore #Kinathukadavu #2BHK #DuplexHouse",
+ "hook": {
+  "type": "low-advance",
+  "angle": "budget-entry",
+  "format": "surprise-statement"
+ },
+ "property": {
+  "location": "Kinathukadavu, Coimbatore",
+  "bhk": "2",
+  "type": "Semi-furnished Duplex Independent House",
+  "built_up": "1385 sqft",
+  "facing": "East",
+  "price": "56.5 Lakhs",
+  "source": "https://www.youtube.com/watch?v=MbzqlCKZ_w0"
+ }
+}
