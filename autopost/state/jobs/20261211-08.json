@@ -1,0 +1,61 @@
+{
+  "channel": "kathavu-en",
+  "caption": "🏠 ₹1.53 Crore 3BHK Independent House in Saravanampatti, Coimbatore — would you visit this property?\n\nMoonu bedroom, moonukkum attached bathroom, rendu balcony — family-kku perfect! 🏡\n\n📍 Karattumedu Kovil Backside, Saravanampatti, Coimbatore\n🏠 3BHK independent house\n📐 4 cent land (1740 sqft) • 2800 sqft built-up\n🧭 East facing house (south facing site)\n🚗 Car parking (18 x 15 ft)\n✅ DTCP approved site\n🛕 Pooja room • Lounge • 2 balconies\n💰 ₹1.53 Crore (Negotiable)\n\n📞 Site visit: 7708781135\n\n#CoimbatoreProperty #SaravanampattiProperty #CoimbatoreRealEstate",
+  "yt_title": "3BHK House 2800 sqft ₹1.53 Cr | Saravanampatti Coimbatore #Shorts",
+  "yt_description": "East facing 3BHK independent house, Karattumedu Kovil backside, Saravanampatti, Coimbatore.\n4 cent land (1740 sqft) • 2800 sqft built-up • DTCP approved site\nGround floor: car parking 18x15, foyer, living cum dining, pooja room, kitchen, bedroom with attached bath\nFirst floor: lounge, bedroom with dressing room & attached bath, private balcony, bedroom with attached bath, front balcony\nTerrace: weather-proofing tiles, water tanks\nPrice: ₹1.53 Crore (Negotiable)\n\nSite visit / details: 7708781135\n\n#Shorts #Coimbatore #Saravanampatti #3BHK #IndependentHouse",
+  "hook": {
+    "type": "feature-checklist",
+    "angle": "attached-baths-family-comfort",
+    "format": "list-then-question"
+  },
+  "property": {
+    "location": "Karattumedu Kovil Backside, Saravanampatti, Coimbatore",
+    "bhk": "3",
+    "type": "Independent House",
+    "land": "4 cent (1740 sqft)",
+    "built_up": "2800 sqft",
+    "facing": "East (south facing site)",
+    "price": "1.53 Crore (Negotiable)",
+    "source": "https://www.youtube.com/watch?v=c9m7GtMgzP4"
+  },
+  "batch": "20261211",
+  "voice_text": "Moonu bedroom-ukkum attached bathroom, rendu balcony, pooja room, ellame oru veetla venumaa? Ippo paarunga... Saravanampatti, Karattumedu kovil pinnaadi, DTCP approved four cent land. Mukkiyamaana vishayam... twenty eight hundred square feet, east facing thani veedu. Eighteen by fifteen car parking, hall cum dining, lounge, dressing room. Price one point five three crore, negotiable. Seven seven zero eight, seven eight one, one three five ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Ippo paarunga",
+      "text": "KARATTUMEDU, SARAVANAMPATTI"
+    },
+    {
+      "at_text": "Mukkiyamaana vishayam",
+      "text": "3BHK • 2800 SQFT • ₹1.53 CR"
+    }
+  ],
+  "music_index": 22,
+  "job_id": "20261211-08",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-11T19:29:53+05:30",
+  "branch": "autopost/20261211",
+  "r2_clip": "autopost/20261211-08/clip.mp4",
+  "r2_final": "autopost/20261211-08/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261211-08/final-r1-nobgm.mp4",
+  "render": {
+    "channel": "kathavu-en",
+    "slow_factor": 3.069,
+    "voice_seconds": 29.92,
+    "video_seconds": 30.77,
+    "turns": [
+      {
+        "t": 6.33,
+        "text": "KARATTUMEDU, SARAVANAMPATTI"
+      },
+      {
+        "t": 12.53,
+        "text": "3BHK • 2800 SQFT • ₹1.53 CR"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "error": null,
+  "created_at": "2026-12-11T19:29:53+05:30"
+}
