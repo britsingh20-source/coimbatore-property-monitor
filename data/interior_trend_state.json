@@ -175,7 +175,8 @@
     "d6VaXBZvHEk",
     "J0j3xLjX0f0",
     "ZF8tVy9YAJk",
-    "SIR7kkbtLoI"
+    "SIR7kkbtLoI",
+    "DwhdhFRDq2E"
   ],
   "history": [
     {
@@ -1057,6 +1058,11 @@
       "video_id": "SIR7kkbtLoI",
       "creator": "Interior Coach",
       "url": "https://www.youtube.com/watch?v=SIR7kkbtLoI"
+    },
+    {
+      "video_id": "DwhdhFRDq2E",
+      "creator": "Interior Coach",
+      "url": "https://www.youtube.com/watch?v=DwhdhFRDq2E"
     }
   ],
   "night_channel_cursor": 1
