@@ -1,0 +1,51 @@
+name: Diag - UVP Instagram insights (read-only)
+on:
+  push:
+    branches: [diag/uvp-insights]
+permissions:
+  contents: read
+jobs:
+  diag:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: pip install -q requests
+      - name: Fetch read-only insights
+        env:
+          TOKEN: ${{ secrets.UVP_META_TOKEN }}
+          IGID_SECRET: ${{ secrets.UVP_IG_USER_ID }}
+        run: |
+          python - <<'PY'
+          import json, os, requests, time
+          G="https://graph.facebook.com/v23.0"; T=os.environ["TOKEN"]
+          ig=os.environ.get("IGID_SECRET") or "17841467328277899"
+          out={}
+          def get(path, **p):
+              p["access_token"]=T
+              r=requests.get(f"{G}/{path}",params=p,timeout=30)
+              try: b=r.json()
+              except Exception: b={"raw":r.text[:500]}
+              return b
+          out["ig_id_used"]=ig
+          out["token_debug_me"]=get("me",fields="id,name")
+          out["profile"]=get(ig,fields="id,username,name,biography,website,followers_count,follows_count,media_count,account_type")
+          out["profile_min"]=get(ig,fields="id,username,name,biography,website,followers_count,follows_count,media_count")
+          now=int(time.time())
+          out["acct_insights_day"]=get(f"{ig}/insights",metric="reach,follower_count",period="day",since=now-6*86400,until=now)
+          out["acct_total"]=get(f"{ig}/insights",metric="views,reach,accounts_engaged,total_interactions,profile_links_taps",period="day",metric_type="total_value",since=now-6*86400,until=now)
+          out["demographics"]=get(f"{ig}/insights",metric="follower_demographics",period="lifetime",metric_type="total_value",breakdown="city")
+          media=get(f"{ig}/media",fields="id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count,is_shared_to_feed",limit=50)
+          out["media"]=media
+          ins={}
+          for m in media.get("data",[]):
+              ins[m["id"]]=get(f"{m['id']}/insights",metric="views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time")
+              if "error" in ins[m["id"]]:
+                  ins[m["id"]+"_basic"]=get(f"{m['id']}/insights",metric="reach,views,likes,comments,shares,saved")
+          out["media_insights"]=ins
+          stories=get(f"{ig}/stories",fields="id,timestamp,media_type")
+          out["stories"]=stories
+          out["story_insights"]={s["id"]:get(f"{s['id']}/insights",metric="reach,views,navigation,replies,shares") for s in stories.get("data",[])}
+          json.dump(out,open("uvp.json","w"),ensure_ascii=False,indent=1)
+          print("done", len(media.get("data",[])), "media")
+          PY
+      - uses: actions/upload-artifact@v4
+        with: { name: uvp-insights, path: uvp.json, retention-days: 1 }
