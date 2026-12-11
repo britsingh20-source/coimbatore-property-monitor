@@ -1,0 +1,61 @@
+{
+  "channel": "kathavu-en",
+  "caption": "🏠 ₹1.37 Crore 3BHK Duplex Independent House in Saravanampatti, Coimbatore — would you visit this property?\n\nFront balcony la morning coffee, sontha duplex veetla! ☕🏡\n\n📍 Saravanampatti IT Park area, Coimbatore\n🏠 3BHK duplex independent house\n📐 3 cent land (24 x 53.25 ft) • 2300 sqft built-up\n🧭 East facing\n🚗 1 car parking (19 x 11 ft)\n✅ DTCP approved • Borewell & sump\n🏦 Bank loan available\n💰 ₹1.37 Crore (Negotiable)\n\n📞 Site visit: 7708781135\n\n#CoimbatoreProperty #SaravanampattiProperty #CoimbatoreRealEstate",
+  "yt_title": "3BHK Duplex 2300 sqft ₹1.37 Cr | Saravanampatti Coimbatore #Shorts",
+  "yt_description": "East facing 3BHK duplex independent house near Saravanampatti IT Park, Coimbatore.\n3 cent land (24 x 53.25 ft) • 2300 sqft built-up\nGround floor: hall 17.5x16, kitchen & dining 16x10, bedroom 16x11 with dressing room and attached bath, car parking 19x11\nFirst floor: lounge 16x10, 2 bedrooms (17x16, 17x11) with attached baths, front balcony 21x6\nDTCP approved • Borewell & sump • Bank loan available\nPrice: ₹1.37 Crore (Negotiable)\n\nSite visit / details: 7708781135\n\n#Shorts #Coimbatore #Saravanampatti #3BHK #DuplexHouse",
+  "hook": {
+    "type": "lifestyle-imagine",
+    "angle": "front-balcony-duplex",
+    "format": "imagine-statement-question"
+  },
+  "property": {
+    "location": "Saravanampatti IT Park, Coimbatore",
+    "bhk": "3",
+    "type": "Duplex Independent House",
+    "land": "3 cent",
+    "built_up": "2300 sqft",
+    "facing": "East",
+    "price": "1.37 Crore (Negotiable)",
+    "source": "https://www.youtube.com/watch?v=g8OZOzlGw3g"
+  },
+  "batch": "20261211",
+  "voice_text": "Kaalaila front balcony la oru coffee, sontha duplex veetla! Ippadi oru life venumaa? Itha kelunga... Saravanampatti IT Park area la, three cent land la, east facing duplex house. Veetukulla poalaam... seventeen by sixteen hall, kitchen dining, moonu bedroom, twenty one feet balcony, car parking, borewell. DTCP approved, bank loan kidaikkum. Price one point three seven crore, negotiable. Paakka vara seven seven zero eight, seven eight one, one three five ku phone pannunga.",
+  "turns": [
+    {
+      "at_text": "Itha kelunga",
+      "text": "SARAVANAMPATTI IT PARK"
+    },
+    {
+      "at_text": "Veetukulla poalaam",
+      "text": "3BHK DUPLEX • ₹1.37 CR"
+    }
+  ],
+  "music_index": 18,
+  "job_id": "20261211-04",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-11T09:20:29+05:30",
+  "branch": "autopost/20261211",
+  "r2_clip": "autopost/20261211-04/clip.mp4",
+  "r2_final": "autopost/20261211-04/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261211-04/final-r1-nobgm.mp4",
+  "render": {
+    "channel": "kathavu-en",
+    "slow_factor": 2.997,
+    "voice_seconds": 29.2,
+    "video_seconds": 30.05,
+    "turns": [
+      {
+        "t": 6.01,
+        "text": "SARAVANAMPATTI IT PARK"
+      },
+      {
+        "t": 12.21,
+        "text": "3BHK DUPLEX • ₹1.37 CR"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "error": null,
+  "created_at": "2026-12-11T09:20:29+05:30"
+}
