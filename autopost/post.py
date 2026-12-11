@@ -98,7 +98,7 @@ def post_facebook(ch: dict, video: Path, caption: str) -> dict:
     return {"video_id": start["video_id"], "url": f"https://www.facebook.com/reel/{start['video_id']}"}
 
 
-def post_youtube(ch: dict, video: Path, title: str, description: str) -> dict:
+def post_youtube(ch: dict, video: Path, title: str, description: str, synthetic: bool = True) -> dict:
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
     from googleapiclient.http import MediaFileUpload
@@ -115,7 +115,7 @@ def post_youtube(ch: dict, video: Path, title: str, description: str) -> dict:
         part="snippet,status",
         body={"snippet": {"title": title[:100], "description": description[:4900], "categoryId": "22",
                           "tags": ["Coimbatore Real Estate", "Coimbatore Property", "House For Sale", "Shorts"]},
-              "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}},
+              "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": synthetic}},
         media_body=MediaFileUpload(str(video), mimetype="video/mp4", resumable=True))
     resp = None
     while resp is None:
@@ -158,13 +158,16 @@ def publish(cfg: dict, job: dict, only: list | None = None) -> dict:
     ch = channel(cfg, job["channel"])
     s3, bucket = r2_client(), r2_bucket()
     caption = job["caption"].strip()
-    if cfg.get("disclosure") and cfg["disclosure"] not in caption:
-        caption += "\n\n" + cfg["disclosure"]
+    disclosure = job.get("disclosure", cfg.get("disclosure", ""))  # a job can carry its own (e.g. real footage + AI voice)
+    if disclosure and disclosure not in caption:
+        caption += "\n\n" + disclosure
     results, errors = {}, {}
     with tempfile.TemporaryDirectory() as td:
         video = Path(td) / "final.mp4"
         s3.download_file(bucket, job["r2_final"], str(video))
         url = s3.generate_presigned_url("get_object", Params={"Bucket": bucket, "Key": job["r2_final"]}, ExpiresIn=6 * 3600)
+        story_url = (s3.generate_presigned_url("get_object", Params={"Bucket": bucket, "Key": job["r2_story"]}, ExpiresIn=6 * 3600)
+                     if job.get("r2_story") else url)  # Stories take max 60 s: long videos carry a short story cut
         acfg = cfg.get("trending_audio", {})
 
         def ig_reel():
@@ -186,10 +189,11 @@ def publish(cfg: dict, job: dict, only: list | None = None) -> dict:
 
         steps = {
             "instagram": ig_reel,
-            "instagram_story": lambda: post_instagram(ch, url, caption, story=True),
+            "instagram_story": lambda: post_instagram(ch, story_url, caption, story=True),
             "facebook": lambda: post_facebook(ch, video, caption),
             "youtube": lambda: post_youtube(ch, video, job.get("yt_title") or job["caption"][:90],
-                                            (job.get("yt_description") or caption) + "\n\n" + cfg.get("disclosure", "")),
+                                            (job.get("yt_description") or caption) + ("\n\n" + disclosure if disclosure else ""),
+                                            synthetic=job.get("synthetic_media", True)),
         }
         for name in (only if only is not None else ch.get("platforms", [])):
             try:
@@ -199,7 +203,7 @@ def publish(cfg: dict, job: dict, only: list | None = None) -> dict:
                 errors[name] = str(exc)[:1500]
                 print(f"{job['job_id']} -> {ch['slug']} {name} FAILED: {exc}", file=sys.stderr)
     if results and not errors and only is None:
-        for key in (job.get("r2_clip"), job.get("r2_final"), job.get("r2_final_nobgm")):
+        for key in (job.get("r2_clip"), job.get("r2_final"), job.get("r2_final_nobgm"), job.get("r2_story")):
             if key:
                 try:
                     s3.delete_object(Bucket=bucket, Key=key)

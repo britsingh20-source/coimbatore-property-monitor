@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import now_ist, probe_duration, r2_bucket, r2_client, read_json, write_json  # noqa: E402
 from edit import render  # noqa: E402
 
-META_FIELDS = ("channel", "caption", "yt_title", "yt_description", "hook", "property", "batch", "voice_text", "turns")
+META_FIELDS = ("channel", "caption", "yt_title", "yt_description", "hook", "property", "batch", "voice_text", "turns", "disclosure", "post_at", "synthetic_media")
 
 
 def main() -> None:
@@ -65,6 +65,10 @@ def main() -> None:
             final_key = f"autopost/{job_id}/final-r{revision}.mp4"
             s3.upload_file(str(clip), bucket, raw_key, ExtraArgs={"ContentType": "video/mp4"})
             s3.upload_file(str(final), bucket, final_key, ExtraArgs={"ContentType": "video/mp4"})
+            story_key = None
+            if (folder / "story.mp4").exists():  # optional short cut for Instagram Stories (max 60 s)
+                story_key = f"autopost/{job_id}/story-r{revision}.mp4"
+                s3.upload_file(str(folder / "story.mp4"), bucket, story_key, ExtraArgs={"ContentType": "video/mp4"})
             ig_key = None
             if info.get("nobgm_file"):
                 nb = final.with_name(info["nobgm_file"])
@@ -84,6 +88,7 @@ def main() -> None:
                 "r2_clip": raw_key,
                 "r2_final": final_key,
                 "r2_final_nobgm": ig_key,
+                "r2_story": story_key,
                 "render": info,
                 "error": None,
             })
