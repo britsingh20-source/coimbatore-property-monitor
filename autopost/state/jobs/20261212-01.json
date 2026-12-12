@@ -17,7 +17,7 @@
     "source": "https://www.youtube.com/watch?v=znZoGf65lTM"
   },
   "batch": "20261212",
-  "voice_text": "School um supermarket um nadakkura dhoorathula, sontha veedu katta oru plot venumaa? Idam enga na... Vadavalli, Thondamuthur Main Road pakkathula, Amman Nagar street. Plot vishayam paarunga... North facing, thirty feet tar road. Chinmaya school, Day to Day supermarket walkable distance. Rendu joint sites, three point seven five cents la irundhu six cents varaikkum. Cent ku twenty five lakhs. Site visit ku nine six two nine, six two seven, four six seven ku call pannunga.",
+  "voice_text": "School um supermarket um nadakkura dhoorathula, sontha veedu katta oru nalla plot venumaa? Idam enga na... Vadavalli la, Thondamuthur Main Road pakkathula, Amman Nagar street la irukku. Plot vishayam paarunga... North facing, thirty feet tar road. Chinmaya school, Day to Day supermarket walkable distance. Rendu joint sites, three point seven five cents la irundhu six cents varaikkum. Cent ku twenty five lakhs. Site visit ku nine six two nine, six two seven, four six seven ku call pannunga.",
   "turns": [
     {
       "at_text": "Idam enga na",
@@ -31,25 +31,25 @@
   "music_index": 24,
   "job_id": "20261212-01",
   "status": "preview_ready",
-  "rendered_revision": 1,
-  "rendered_at": "2026-12-12T07:11:53+05:30",
+  "rendered_revision": 2,
+  "rendered_at": "2026-12-12T07:19:50+05:30",
   "branch": "autopost/20261212",
   "r2_clip": "autopost/20261212-01/clip.mp4",
-  "r2_final": "autopost/20261212-01/final-r1.mp4",
-  "r2_final_nobgm": "autopost/20261212-01/final-r1-nobgm.mp4",
+  "r2_final": "autopost/20261212-01/final-r2.mp4",
+  "r2_final_nobgm": "autopost/20261212-01/final-r2-nobgm.mp4",
   "r2_story": null,
   "render": {
     "channel": "veedu-vaanga",
-    "slow_factor": 2.933,
-    "voice_seconds": 28.56,
-    "video_seconds": 29.41,
+    "slow_factor": 2.941,
+    "voice_seconds": 28.64,
+    "video_seconds": 29.49,
     "turns": [
       {
-        "t": 5.29,
+        "t": 5.61,
         "text": "VADAVALLI • AMMAN NAGAR"
       },
       {
-        "t": 10.13,
+        "t": 10.97,
         "text": "NORTH FACING • ₹25L/CENT"
       }
     ],
