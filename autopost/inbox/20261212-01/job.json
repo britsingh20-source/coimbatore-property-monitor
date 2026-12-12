@@ -1,0 +1,33 @@
+{
+ "job_id": "20261212-01",
+ "revision": 1,
+ "batch": "20261212",
+ "channel": "veedu-vaanga",
+ "voice_text": "School um supermarket um nadakkura dhoorathula, sontha veedu katta oru plot venumaa? Idam enga na... Vadavalli, Thondamuthur Main Road pakkathula, Amman Nagar street. Plot vishayam paarunga... North facing, thirty feet tar road. Chinmaya school, Day to Day supermarket walkable distance. Rendu joint sites, three point seven five cents la irundhu six cents varaikkum. Cent ku twenty five lakhs. Site visit ku nine six two nine, six two seven, four six seven ku call pannunga.",
+ "turns": [
+  {
+   "at_text": "Idam enga na",
+   "text": "VADAVALLI • AMMAN NAGAR"
+  },
+  {
+   "at_text": "Plot vishayam paarunga",
+   "text": "NORTH FACING • ₹25L/CENT"
+  }
+ ],
+ "caption": "🏡 ₹25 Lakhs per cent Residential Plot in Vadavalli, Coimbatore — would you visit this property?\n\nSchool, supermarket ellam nadakkura dhoorathula sontha plot! 🎯\n\n📍 Amman Nagar, off Thondamuthur Main Road, Vadavalli, Coimbatore\n🏠 Residential plot • 2 joint sites\n📐 Min 3.75 cents – Max 6 cents\n🧭 North facing\n🛣️ 30 feet tar road\n🚶 Walkable to Chinmaya school & Day to Day supermarket\n💰 ₹25 Lakhs per cent\n\n📞 Site visit: 9629627467\n\n#CoimbatoreProperty #VadavalliProperty #CoimbatoreRealEstate",
+ "yt_title": "North Facing Plot ₹25L/cent | Vadavalli Coimbatore #Shorts",
+ "yt_description": "Residential plot in Amman Nagar, off Thondamuthur Main Road, Vadavalli, Coimbatore.\nNorth facing • 30 feet tar road • 2 joint sites\nMin 3.75 cents – Max 6 cents • ₹25 Lakhs per cent\nWalkable to Chinmaya school and Day to Day supermarket\n\nSite visit / details: 9629627467\n\n#Shorts #Coimbatore #Vadavalli #PlotForSale #NorthFacing",
+ "hook": {
+  "type": "walkability",
+  "angle": "school-supermarket-nearby",
+  "format": "want-it-question"
+ },
+ "property": {
+  "location": "Vadavalli, Amman Nagar, Thondamuthur Main Road, Coimbatore",
+  "bhk": "",
+  "type": "Residential Plot",
+  "land": "Min 3.75 - Max 6 cents",
+  "price": "25 Lakhs per cent",
+  "source": "https://www.youtube.com/watch?v=znZoGf65lTM"
+ }
+}
