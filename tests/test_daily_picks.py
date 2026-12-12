@@ -94,3 +94,11 @@ def test_gemini_comments_parses_and_filters(monkeypatch):
     monkeypatch.setattr(dp.requests, "post", lambda *a, **k: R())
     out = dp.gemini_comments([item("ig:1", 1), item("ig:2", 1)], "k", "m", set())
     assert out == ["Vadavalli la old home, nalla location", ""]
+
+
+def test_app_usage_header():
+    class R:
+        headers = {"x-app-usage": '{"call_count": 82, "total_time": 10, "total_cputime": 5}'}
+    assert dp.app_usage(R()) == 82
+    R.headers = {}
+    assert dp.app_usage(R()) == 0

@@ -24,7 +24,7 @@ concurrency:
 jobs:
   picks:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -45,7 +45,7 @@ jobs:
           VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
-            python autopost/daily_picks.py --test --private-only
+            PICKS_WAIT_MINUTES=50 python autopost/daily_picks.py --test --private-only
           else
             python autopost/daily_picks.py
           fi

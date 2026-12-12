@@ -42,7 +42,50 @@ YOUTUBE_API = "https://www.googleapis.com/youtube/v3"
 IST = timezone(timedelta(hours=5, minutes=30))
 IG_FIELDS = "id,caption,media_type,comments_count,like_count,permalink,timestamp"
 RATE_LIMIT_CODES = {4, 17, 32, 613}
-RATE_LIMIT_WAIT = int(os.environ.get("PICKS_RATE_LIMIT_WAIT", "90"))
+USAGE_STOP = 75       # % of the Meta app's hourly allowance; above this, stop Instagram calls
+USAGE_START = 50      # wait before starting until usage is below this
+IG_STOPPED = False
+
+
+def app_usage(resp: requests.Response) -> int:
+    """Highest value in Meta's X-App-Usage / X-Business-Use-Case-Usage headers (percent)."""
+    best = 0
+    for h in ("x-app-usage", "x-business-use-case-usage"):
+        raw = resp.headers.get(h)
+        if not raw:
+            continue
+        try:
+            data = json.loads(raw)
+        except ValueError:
+            continue
+        rows = [data] if h == "x-app-usage" else [x for v in data.values() for x in (v if isinstance(v, list) else [])]
+        for row in rows:
+            for k in ("call_count", "total_time", "total_cputime"):
+                try:
+                    best = max(best, int(row.get(k, 0)))
+                except (TypeError, ValueError, AttributeError):
+                    pass
+    return best
+
+
+def wait_for_meta_headroom(token: str, ig_user: str, max_minutes: int) -> bool:
+    """Probe with one cheap call; wait in 5-minute steps while the app is busy."""
+    deadline = time.time() + max_minutes * 60
+    while True:
+        try:
+            r = requests.get(f"{GRAPH}/{ig_user}", params={"fields": "id", "access_token": token}, timeout=30)
+            code = ((r.json() if r.content else {}).get("error") or {}).get("code")
+            usage = app_usage(r)
+        except (requests.RequestException, ValueError):
+            code, usage = None, 0
+        if code not in RATE_LIMIT_CODES and usage < USAGE_START:
+            print(f"  Meta app usage {usage}%, starting")
+            return True
+        if time.time() + 300 > deadline:
+            print(f"  Meta app still busy (code {code}, {usage}%), using YouTube only today")
+            return False
+        print(f"  Meta app busy (code {code}, {usage}%), waiting 5 min")
+        time.sleep(300)
 
 PROPERTY_WORDS = [
     "house", "houses", "home", "homes", "villa", "villas", "plot", "plots", "site", "sites", "land", "lands", "flat",
@@ -164,18 +207,21 @@ class Instagram:
         self.token, self.ig = token, ig_user
 
     def get(self, path: str, **params) -> dict:
+        """One Graph call. Stops all Instagram calls once the shared Meta app nears its hourly
+        limit, so the reel autopost (same app) always keeps headroom."""
+        global IG_STOPPED
+        if IG_STOPPED:
+            raise RuntimeError("skipped: Meta app near its hourly limit")
         params["access_token"] = self.token
-        for attempt in range(3):
-            r = requests.get(f"{GRAPH}/{path}", params=params, timeout=40)
-            try:
-                data = r.json()
-            except ValueError:
-                data = {"raw": r.text[:300]}
-            code = (data.get("error") or {}).get("code") if isinstance(data, dict) else None
-            if r.ok or code not in RATE_LIMIT_CODES or attempt == 2:
-                break
-            print(f"    rate limited on {path.split('/')[-1]}, waiting {RATE_LIMIT_WAIT}s", file=sys.stderr)
-            time.sleep(RATE_LIMIT_WAIT)
+        r = requests.get(f"{GRAPH}/{path}", params=params, timeout=40)
+        try:
+            data = r.json()
+        except ValueError:
+            data = {"raw": r.text[:300]}
+        code = (data.get("error") or {}).get("code") if isinstance(data, dict) else None
+        if app_usage(r) >= USAGE_STOP or code in RATE_LIMIT_CODES:
+            IG_STOPPED = True
+            print(f"    Meta app usage high (code {code}, {app_usage(r)}%), no more Instagram calls this run", file=sys.stderr)
         if not r.ok:
             err = data.get("error", {}) if isinstance(data, dict) else {}
             raise RuntimeError(f"HTTP {r.status_code} code {err.get('code')}/{err.get('error_subcode')}: {err.get('message', '')[:200]}")
@@ -211,6 +257,8 @@ def instagram_candidates(ch: dict, tags: list[str], token: str, ig_user: str, ar
     api = Instagram(token, ig_user)
     found: dict[str, dict] = {}
     for tag in tags:
+        if IG_STOPPED:
+            break
         try:
             media = api.hashtag_media(tag)
         except RuntimeError as exc:
@@ -504,6 +552,13 @@ def main() -> int:
     ig_pools: dict[str, list[dict]] = {}
     own_ids: set[str] = set()
     apis = {}
+    global IG_STOPPED
+    first = next(((os.environ.get(c.get("meta_token_secret", ""), "").strip(),
+                   (c.get("ig_user_id") or os.environ.get(c.get("ig_user_id_secret", ""), "")).strip())
+                  for c in channels), ("", ""))
+    if all(first) and not wait_for_meta_headroom(*first, int(os.environ.get("PICKS_WAIT_MINUTES", "20"))):
+        IG_STOPPED = True
+        problems.append("Instagram busy this morning, picks are from YouTube only")
     for ch in channels:
         token = os.environ.get(ch.get("meta_token_secret", ""), "").strip()
         ig_user = (ch.get("ig_user_id") or os.environ.get(ch.get("ig_user_id_secret", ""), "")).strip()
@@ -511,7 +566,8 @@ def main() -> int:
             problems.append(f"{ch['name']}: Instagram token or account id missing")
             continue
         apis[ch["slug"]] = (token, ig_user)
-        own_ids |= Instagram(token, ig_user).own_media_ids()
+        if not IG_STOPPED:
+            own_ids |= Instagram(token, ig_user).own_media_ids()
     rot = day_index % max(1, len(channels))
     for ch in channels[rot:] + channels[:rot]:
         if ch["slug"] not in apis:
@@ -520,6 +576,8 @@ def main() -> int:
         start = (day_index * tags_per_day) % len(pool)
         tags = [pool[(start + i) % len(pool)] for i in range(min(tags_per_day, len(pool)))]
         token, ig_user = apis[ch["slug"]]
+        if IG_STOPPED:
+            break
         ig_pools[ch["slug"]] = instagram_candidates(ch, tags, token, ig_user, area, own_ids, now, max_age, problems)
 
     yt_pool: list[dict] = []
