@@ -23,6 +23,7 @@ import math
 import os
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -40,6 +41,8 @@ GRAPH = "https://graph.facebook.com/v26.0"
 YOUTUBE_API = "https://www.googleapis.com/youtube/v3"
 IST = timezone(timedelta(hours=5, minutes=30))
 IG_FIELDS = "id,caption,media_type,comments_count,like_count,permalink,timestamp"
+RATE_LIMIT_CODES = {4, 17, 32, 613}
+RATE_LIMIT_WAIT = int(os.environ.get("PICKS_RATE_LIMIT_WAIT", "90"))
 
 PROPERTY_WORDS = [
     "house", "houses", "home", "homes", "villa", "villas", "plot", "plots", "site", "sites", "land", "lands", "flat",
@@ -162,11 +165,17 @@ class Instagram:
 
     def get(self, path: str, **params) -> dict:
         params["access_token"] = self.token
-        r = requests.get(f"{GRAPH}/{path}", params=params, timeout=40)
-        try:
-            data = r.json()
-        except ValueError:
-            data = {"raw": r.text[:300]}
+        for attempt in range(3):
+            r = requests.get(f"{GRAPH}/{path}", params=params, timeout=40)
+            try:
+                data = r.json()
+            except ValueError:
+                data = {"raw": r.text[:300]}
+            code = (data.get("error") or {}).get("code") if isinstance(data, dict) else None
+            if r.ok or code not in RATE_LIMIT_CODES or attempt == 2:
+                break
+            print(f"    rate limited on {path.split('/')[-1]}, waiting {RATE_LIMIT_WAIT}s", file=sys.stderr)
+            time.sleep(RATE_LIMIT_WAIT)
         if not r.ok:
             err = data.get("error", {}) if isinstance(data, dict) else {}
             raise RuntimeError(f"HTTP {r.status_code} code {err.get('code')}/{err.get('error_subcode')}: {err.get('message', '')[:200]}")
@@ -301,12 +310,19 @@ def assign(channels: list[dict], ig_pools: dict[str, list[dict]], yt_pool: list[
     shared_ig = sorted([c for p in ig_pools.values() for c in p], key=lambda x: -x["score"])
     yt = sorted(yt_pool, key=lambda x: -x["score"])
 
+    titles: set[str] = set()
+
+    def title_key(c: dict) -> str:
+        return re.sub(r"\W+", "", c.get("title", "").lower())[:40]
+
     def take(slug: str, pool: list[dict], limit: int):
         for c in pool:
             if len(picks[slug]) >= limit:
                 return
-            if c["key"] not in used:
+            tk = title_key(c)
+            if c["key"] not in used and (len(tk) < 12 or tk not in titles):
                 used.add(c["key"])
+                titles.add(tk)
                 picks[slug].append(c)
 
     # Round-robin, one item per channel per pass, so the strongest posts are spread out.
@@ -395,7 +411,8 @@ def main() -> int:
             continue
         apis[ch["slug"]] = (token, ig_user)
         own_ids |= Instagram(token, ig_user).own_media_ids()
-    for ch in channels:
+    rot = day_index % max(1, len(channels))
+    for ch in channels[rot:] + channels[:rot]:
         if ch["slug"] not in apis:
             continue
         pool = pools[ch["slug"]]

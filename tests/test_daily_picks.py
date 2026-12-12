@@ -58,3 +58,12 @@ def test_hashtag_only_captions():
     area = dp.locality_words()
     assert dp.is_related("Dream home ✨ #coimbatorehouse #villaforsale", area)
     assert not dp.is_related("Modular kitchen ideas #coimbatoreinteriors #homedecor", area)
+
+
+def test_same_post_reposted_goes_to_one_channel_only():
+    ig = {c["slug"]: [] for c in CHANNELS}
+    ig["a"] = [item("ig:1", 9) | {"title": "Weekend farmhouse near Sulur for sale"}]
+    ig["b"] = [item("ig:2", 8) | {"title": "Weekend farmhouse near Sulur for sale"}]
+    picks = dp.assign(CHANNELS, ig, [], set(), 10, 7, 0)
+    keys = [x["key"] for p in picks.values() for x in p]
+    assert keys.count("ig:1") + keys.count("ig:2") == 1
