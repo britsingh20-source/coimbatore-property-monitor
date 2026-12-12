@@ -1,9 +1,9 @@
 {
  "job_id": "20261212-01",
- "revision": 1,
+ "revision": 2,
  "batch": "20261212",
  "channel": "veedu-vaanga",
- "voice_text": "School um supermarket um nadakkura dhoorathula, sontha veedu katta oru plot venumaa? Idam enga na... Vadavalli, Thondamuthur Main Road pakkathula, Amman Nagar street. Plot vishayam paarunga... North facing, thirty feet tar road. Chinmaya school, Day to Day supermarket walkable distance. Rendu joint sites, three point seven five cents la irundhu six cents varaikkum. Cent ku twenty five lakhs. Site visit ku nine six two nine, six two seven, four six seven ku call pannunga.",
+ "voice_text": "School um supermarket um nadakkura dhoorathula, sontha veedu katta oru nalla plot venumaa? Idam enga na... Vadavalli la, Thondamuthur Main Road pakkathula, Amman Nagar street la irukku. Plot vishayam paarunga... North facing, thirty feet tar road. Chinmaya school, Day to Day supermarket walkable distance. Rendu joint sites, three point seven five cents la irundhu six cents varaikkum. Cent ku twenty five lakhs. Site visit ku nine six two nine, six two seven, four six seven ku call pannunga.",
  "turns": [
   {
    "at_text": "Idam enga na",
