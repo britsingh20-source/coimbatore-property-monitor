@@ -73,7 +73,8 @@ def wait_for_meta_headroom(token: str, ig_user: str, max_minutes: int) -> bool:
     deadline = time.time() + max_minutes * 60
     while True:
         try:
-            r = requests.get(f"{GRAPH}/{ig_user}", params={"fields": "id", "access_token": token}, timeout=30)
+            r = requests.get(f"{GRAPH}/{ig_user}/media", params={"fields": "id", "limit": 1, "access_token": token},
+                             timeout=30)
             code = ((r.json() if r.content else {}).get("error") or {}).get("code")
             usage = app_usage(r)
         except (requests.RequestException, ValueError):
@@ -169,6 +170,12 @@ def is_related(text: str, extra_area: list[str]) -> bool:
     return any(a in t for a in AREA_STEMS) or has(AREA_WORDS) or has(extra_area)
 
 
+def is_own_post(text: str, own_phones: set[str] | None) -> bool:
+    """A post carrying one of our own channel phone numbers is ours, not a pick."""
+    digits = re.sub(r"\D", "", text or "")
+    return bool(own_phones) and any(p in digits for p in own_phones)
+
+
 def snippet(text: str, limit: int = 70) -> str:
     first = ""
     for line in (text or "").splitlines():
@@ -234,11 +241,14 @@ class Instagram:
         except Exception:
             return set()
 
-    def hashtag_media(self, tag: str) -> list[dict]:
-        hid = self.get("ig_hashtag_search", user_id=self.ig, q=tag).get("data", [])
+    def hashtag_media(self, tag: str, cache: dict | None = None) -> list[dict]:
+        cache = {} if cache is None else cache
+        hid = cache.get(tag)
         if not hid:
-            return []
-        hid = hid[0]["id"]
+            found = self.get("ig_hashtag_search", user_id=self.ig, q=tag).get("data", [])
+            if not found:
+                return []
+            hid = cache[tag] = found[0]["id"]
         out = []
         for edge in ("top_media", "recent_media"):
             try:
@@ -253,14 +263,15 @@ class Instagram:
 
 
 def instagram_candidates(ch: dict, tags: list[str], token: str, ig_user: str, area: list[str],
-                         own_ids: set[str], now: datetime, max_age: float, problems: list[str]) -> list[dict]:
+                         own_ids: set[str], now: datetime, max_age: float, problems: list[str],
+                         tag_cache: dict | None = None, own_phones: set[str] | None = None) -> list[dict]:
     api = Instagram(token, ig_user)
     found: dict[str, dict] = {}
     for tag in tags:
         if IG_STOPPED:
             break
         try:
-            media = api.hashtag_media(tag)
+            media = api.hashtag_media(tag, tag_cache)
         except RuntimeError as exc:
             problems.append(f"{ch['name']}: Instagram #{tag} failed ({exc})")
             print(f"  {ch['slug']} #{tag}: {exc}", file=sys.stderr)
@@ -268,6 +279,8 @@ def instagram_candidates(ch: dict, tags: list[str], token: str, ig_user: str, ar
         kept = 0
         for m in media:
             if m["id"] in own_ids or m["id"] in found or not m.get("permalink"):
+                continue
+            if is_own_post(m.get("caption", ""), own_phones):
                 continue
             days = age_days(m.get("timestamp", ""), now)
             if days > max_age or not is_related(m.get("caption", ""), area):
@@ -287,7 +300,7 @@ def instagram_candidates(ch: dict, tags: list[str], token: str, ig_user: str, ar
 
 
 def youtube_candidates(api_key: str, handles: list[dict], now: datetime, max_age: float,
-                       per_channel: int, problems: list[str]) -> list[dict]:
+                       per_channel: int, problems: list[str], area: list[str]) -> list[dict]:
     vids: list[dict] = []
     for c in handles:
         try:
@@ -306,7 +319,7 @@ def youtube_candidates(api_key: str, handles: list[dict], now: datetime, max_age
                 sn = it.get("snippet", {})
                 ts = it.get("contentDetails", {}).get("videoPublishedAt") or sn.get("publishedAt", "")
                 days = age_days(ts, now)
-                if vid and days <= max_age:
+                if vid and days <= max_age and is_related(sn.get("title", "") + "\n" + sn.get("description", ""), area):
                     vids.append({"id": vid, "title": sn.get("title", ""), "age": days, "source": c["name"],
                                  "text": (sn.get("title", "") + "\n" + sn.get("description", ""))[:700]})
         except requests.RequestException as exc:
@@ -549,8 +562,11 @@ def main() -> int:
     area = locality_words()
     problems: list[str] = []
 
+    history = read_json(HISTORY_PATH, {"days": {}})
+    tag_cache = history.setdefault("hashtag_ids", {})
     ig_pools: dict[str, list[dict]] = {}
     own_ids: set[str] = set()
+    own_phones = {re.sub(r"\D", "", c.get("phone", ""))[-10:] for c in channels_cfg.get("channels", []) if c.get("phone")}
     apis = {}
     global IG_STOPPED
     first = next(((os.environ.get(c.get("meta_token_secret", ""), "").strip(),
@@ -566,8 +582,6 @@ def main() -> int:
             problems.append(f"{ch['name']}: Instagram token or account id missing")
             continue
         apis[ch["slug"]] = (token, ig_user)
-        if not IG_STOPPED:
-            own_ids |= Instagram(token, ig_user).own_media_ids()
     rot = day_index % max(1, len(channels))
     for ch in channels[rot:] + channels[:rot]:
         if ch["slug"] not in apis:
@@ -578,16 +592,16 @@ def main() -> int:
         token, ig_user = apis[ch["slug"]]
         if IG_STOPPED:
             break
-        ig_pools[ch["slug"]] = instagram_candidates(ch, tags, token, ig_user, area, own_ids, now, max_age, problems)
+        ig_pools[ch["slug"]] = instagram_candidates(ch, tags, token, ig_user, area, own_ids, now, max_age, problems,
+                                                    tag_cache, own_phones)
 
     yt_pool: list[dict] = []
     yt_key = os.environ.get("YOUTUBE_API_KEY", "").strip()
     if yt_key:
-        yt_pool = youtube_candidates(yt_key, competitors, now, max_age, int(cfg.get("youtube_per_competitor", 8)), problems)
+        yt_pool = youtube_candidates(yt_key, competitors, now, max_age, int(cfg.get("youtube_per_competitor", 8)), problems, area)
     else:
         problems.append("YouTube key missing, no YouTube fill")
 
-    history = read_json(HISTORY_PATH, {"days": {}})
     blocked = recent_keys(history, today.isoformat(), no_repeat)
     picks = assign(channels, ig_pools, yt_pool, blocked, per_channel, ig_target, day_index)
     if not args.no_comments:

@@ -102,3 +102,8 @@ def test_app_usage_header():
     assert dp.app_usage(R()) == 82
     R.headers = {}
     assert dp.app_usage(R()) == 0
+
+
+def test_own_posts_are_skipped():
+    assert dp.is_own_post("2BHK villa call 90037 87621", {"9003787621"})
+    assert not dp.is_own_post("2BHK villa call 98765 43210", {"9003787621"})

@@ -45,9 +45,9 @@ jobs:
           VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
-            PICKS_WAIT_MINUTES=50 python autopost/daily_picks.py --test --private-only
+            python -u autopost/daily_picks.py --test --no-send
           else
-            python autopost/daily_picks.py
+            python -u autopost/daily_picks.py
           fi
       - name: Save history
         if: github.event_name != 'push'
