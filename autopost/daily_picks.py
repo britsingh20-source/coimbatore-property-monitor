@@ -49,6 +49,9 @@ PROPERTY_WORDS = [
     "veedu", "nilam", "manai", "வீடு", "மனை", "நிலம்", "விற்பனை", "இடம்",
 ]
 AREA_WORDS = ["coimbatore", "covai", "kovai", "cbe", "கோவை", "கோயம்புத்தூர்"]
+AREA_STEMS = ["coimbatore", "covai", "kovai", "கோவை"]  # also inside hashtags like #coimbatorehouse
+TAG_PROPERTY_PARTS = ["realestate", "property", "properties", "forsale", "villa", "plot", "house", "bhk", "dtcp",
+                      "veedu", "apartment", "flats", "lands"]
 BAD_WORDS = ["rent", "rental", "lease", "pg", "hostel", "giveaway", "crypto", "forex"]
 
 
@@ -113,9 +116,11 @@ def is_related(text: str, extra_area: list[str]) -> bool:
                 return True
         return False
 
-    if has(BAD_WORDS) or not has(PROPERTY_WORDS):
+    tags = " ".join(re.findall(r"#(\w+)", t))
+    in_tags = any(w in tags for w in TAG_PROPERTY_PARTS)
+    if has(BAD_WORDS) or not (has(PROPERTY_WORDS) or in_tags):
         return False
-    return has(AREA_WORDS) or has(extra_area)
+    return any(a in t for a in AREA_STEMS) or has(AREA_WORDS) or has(extra_area)
 
 
 def snippet(text: str, limit: int = 70) -> str:

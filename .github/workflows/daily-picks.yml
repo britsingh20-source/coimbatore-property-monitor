@@ -3,7 +3,7 @@ name: Daily picks - related property posts for each channel
 # Every morning: a different top 10 related property posts for each of the 5 property channels,
 # sent to Telegram so Bright can like or comment by hand from that channel's account.
 # Read-only on Instagram and YouTube: nothing is liked, commented or followed automatically.
-# Schedule: 07:00 IST. A push to the daily-picks branch sends one labelled sample (no history saved).
+# Schedule: 07:00 IST. A push to the daily-picks branch is a dry run: picks print in the log, nothing is sent or saved.
 
 on:
   schedule:
@@ -43,7 +43,7 @@ jobs:
           VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
-            python autopost/daily_picks.py --test --private-only
+            python autopost/daily_picks.py --test --no-send
           else
             python autopost/daily_picks.py
           fi

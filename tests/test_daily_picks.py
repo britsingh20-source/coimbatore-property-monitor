@@ -52,3 +52,9 @@ def test_word_boundaries():
     assert dp.is_related("Current price 2BHK house Coimbatore", area)
     assert dp.is_related("#2bhk #houseforsale #coimbatore", area)
     assert not dp.is_related("Best website for Coimbatore wholesale", area)
+
+
+def test_hashtag_only_captions():
+    area = dp.locality_words()
+    assert dp.is_related("Dream home ✨ #coimbatorehouse #villaforsale", area)
+    assert not dp.is_related("Modular kitchen ideas #coimbatoreinteriors #homedecor", area)
