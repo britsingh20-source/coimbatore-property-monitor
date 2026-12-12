@@ -18,7 +18,7 @@
     "source": "https://www.youtube.com/watch?v=gD2cB-fMiX8"
   },
   "batch": "20261212",
-  "voice_text": "Maadiyila three kilowatt solar, current bill romba kammi, sontha three BHK thani veedu venumaa? Sollattumaa... L and T Bypass la, Karpagam College pakkathula, Malumichampatti la irukku. Ulla vaanga... East facing main door, three cents la seventeen fifty square feet. Car parking irukku, DTCP approved, seventy five percent bank loan kidaikkum. Price one crore fifteen lakhs, negotiable. Nine double zero three, seven eight seven, six two one ku call pannunga.",
+  "voice_text": "Maadiyila three kilowatt solar, current bill romba kammi, sontha three BHK thani veedu venumaa? Sollattumaa... L and T Bypass la, Karpagam College pakkathula, Malumichapatti la irukku. Ulla vaanga... East facing main door, three cents la seventeen fifty square feet. Car parking irukku, DTCP approved, seventy five percent bank loan kidaikkum. Price one crore fifteen lakhs, negotiable. Nine double zero three, seven eight seven, six two one ku call pannunga.",
   "turns": [
     {
       "at_text": "Sollattumaa",
@@ -32,25 +32,25 @@
   "music_index": 25,
   "job_id": "20261212-02",
   "status": "preview_ready",
-  "rendered_revision": 1,
-  "rendered_at": "2026-12-12T21:01:01+05:30",
+  "rendered_revision": 2,
+  "rendered_at": "2026-12-12T23:15:08+05:30",
   "branch": "autopost/20261212",
   "r2_clip": "autopost/20261212-02/clip.mp4",
-  "r2_final": "autopost/20261212-02/final-r1.mp4",
-  "r2_final_nobgm": "autopost/20261212-02/final-r1-nobgm.mp4",
+  "r2_final": "autopost/20261212-02/final-r2.mp4",
+  "r2_final_nobgm": "autopost/20261212-02/final-r2-nobgm.mp4",
   "r2_story": null,
   "render": {
     "channel": "smartbuycart7",
-    "slow_factor": 2.925,
-    "voice_seconds": 28.48,
-    "video_seconds": 29.33,
+    "slow_factor": 2.965,
+    "voice_seconds": 28.88,
+    "video_seconds": 29.73,
     "turns": [
       {
-        "t": 6.65,
+        "t": 6.73,
         "text": "MALUMICHAMPATTI • L&T BYPASS"
       },
       {
-        "t": 12.2,
+        "t": 12.36,
         "text": "3BHK • ₹1.15 CR"
       }
     ],
