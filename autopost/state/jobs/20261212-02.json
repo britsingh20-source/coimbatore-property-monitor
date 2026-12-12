@@ -1,0 +1,61 @@
+{
+  "channel": "smartbuycart7",
+  "caption": "🏠 ₹1.15 Crore 3BHK Independent House in Malumichampatti, Coimbatore — would you visit this property?\n\nMaadiyila solar, sontha thani veedu — current bill kammi! ☀️\n\n📍 L&T Bypass, Near Karpagam College, Malumichampatti, Coimbatore\n🏠 3BHK Independent House\n📐 3 cents land • 1750 sqft built-up\n🧭 East facing site & main door\n🚗 1 car + two-wheelers parking\n✅ DTCP approved\n☀️ 3 kW rooftop solar\n🏦 75% bank loan available\n💰 ₹1.15 Crore (negotiable)\n\n📞 Site visit: 9003787621\n\n#CoimbatoreProperty #MalumichampattiProperty #CoimbatoreRealEstate",
+  "yt_title": "3BHK House with Solar ₹1.15Cr | Malumichampatti Coimbatore #Shorts",
+  "yt_description": "3BHK independent house near Karpagam College, L&T Bypass, Malumichampatti, Coimbatore.\nEast facing • 3 cents • 1750 sqft • DTCP approved\n3 kW rooftop solar • 1 car + two-wheeler parking\n75% bank loan • ₹1.15 Crore (negotiable)\n\nSite visit / details: 9003787621\n\n#Shorts #Coimbatore #Malumichampatti #IndependentHouse #3BHK",
+  "hook": {
+    "type": "eco-savings",
+    "angle": "rooftop-solar-low-bill",
+    "format": "feature-want-question"
+  },
+  "property": {
+    "location": "L&T Bypass, Near Karpagam College, Malumichampatti, Coimbatore",
+    "bhk": "3",
+    "type": "Independent House",
+    "land": "3 cents",
+    "built_up": "1750 sqft",
+    "price": "1.15 Crore",
+    "source": "https://www.youtube.com/watch?v=gD2cB-fMiX8"
+  },
+  "batch": "20261212",
+  "voice_text": "Maadiyila three kilowatt solar, current bill romba kammi, sontha three BHK thani veedu venumaa? Sollattumaa... L and T Bypass la, Karpagam College pakkathula, Malumichampatti la irukku. Ulla vaanga... East facing main door, three cents la seventeen fifty square feet. Car parking irukku, DTCP approved, seventy five percent bank loan kidaikkum. Price one crore fifteen lakhs, negotiable. Nine double zero three, seven eight seven, six two one ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Sollattumaa",
+      "text": "MALUMICHAMPATTI • L&T BYPASS"
+    },
+    {
+      "at_text": "Ulla vaanga",
+      "text": "3BHK • ₹1.15 CR"
+    }
+  ],
+  "music_index": 25,
+  "job_id": "20261212-02",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-12T21:01:01+05:30",
+  "branch": "autopost/20261212",
+  "r2_clip": "autopost/20261212-02/clip.mp4",
+  "r2_final": "autopost/20261212-02/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261212-02/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "smartbuycart7",
+    "slow_factor": 2.925,
+    "voice_seconds": 28.48,
+    "video_seconds": 29.33,
+    "turns": [
+      {
+        "t": 6.65,
+        "text": "MALUMICHAMPATTI • L&T BYPASS"
+      },
+      {
+        "t": 12.2,
+        "text": "3BHK • ₹1.15 CR"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "error": null,
+  "created_at": "2026-12-12T21:01:01+05:30"
+}
