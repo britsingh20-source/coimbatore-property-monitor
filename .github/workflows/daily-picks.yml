@@ -3,6 +3,7 @@ name: Daily picks - related property posts for each channel
 # Every morning: a different top 10 related property posts for each of the 5 property channels,
 # sent to Telegram so Bright can like or comment by hand from that channel's account.
 # Read-only on Instagram and YouTube: nothing is liked, commented or followed automatically.
+# Each link comes with a ready Tanglish comment (Gemini) that Bright can paste by hand.
 # Schedule: 07:00 IST. A push to the daily-picks branch is a dry run: picks print in the log, nothing is sent or saved.
 
 on:
@@ -34,6 +35,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
           META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
           UVP_META_TOKEN: ${{ secrets.UVP_META_TOKEN }}
@@ -43,7 +45,7 @@ jobs:
           VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
-            python autopost/daily_picks.py --test --no-send
+            python autopost/daily_picks.py --test --private-only
           else
             python autopost/daily_picks.py
           fi

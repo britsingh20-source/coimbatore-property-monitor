@@ -67,3 +67,30 @@ def test_same_post_reposted_goes_to_one_channel_only():
     picks = dp.assign(CHANNELS, ig, [], set(), 10, 7, 0)
     keys = [x["key"] for p in picks.values() for x in p]
     assert keys.count("ig:1") + keys.count("ig:2") == 1
+
+
+def test_clean_comment_blocks_links_numbers_and_promotion():
+    assert dp.clean_comment("Saravanampatti la 3BHK semma elevation 👌") == "Saravanampatti la 3BHK semma elevation 👌"
+    assert dp.clean_comment("Call 9876543210 for details") == ""
+    assert dp.clean_comment("Nice villa, check our page for more") == ""
+    assert dp.clean_comment("Super #villa") == ""
+    assert dp.clean_comment("Nice") == ""
+
+
+def test_message_shows_copyable_comment():
+    it = item("ig:1", 1) | {"comment": "East facing 2BHK, garden space super ah iruku"}
+    msg = dp.format_message({"name": "Veedu Vaanga", "instagram_handle": "veeduvaanga"}, [it], "Sat 12 Dec", False)
+    assert "<code>East facing 2BHK, garden space super ah iruku</code>" in msg
+
+
+def test_gemini_comments_parses_and_filters(monkeypatch):
+    class R:
+        ok, status_code = True, 200
+
+        def json(self):
+            text = '[{"n": 1, "comment": "Vadavalli la old home, nalla location"}, {"n": 2, "comment": "Call 9876543210"}]'
+            return {"candidates": [{"content": {"parts": [{"text": text}]}}]}
+
+    monkeypatch.setattr(dp.requests, "post", lambda *a, **k: R())
+    out = dp.gemini_comments([item("ig:1", 1), item("ig:2", 1)], "k", "m", set())
+    assert out == ["Vadavalli la old home, nalla location", ""]
