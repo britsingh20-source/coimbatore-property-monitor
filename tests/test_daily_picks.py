@@ -1,0 +1,54 @@
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "autopost"))
+import daily_picks as dp  # noqa: E402
+
+
+def item(key, score, platform="Instagram"):
+    return {"key": key, "score": score, "platform": platform, "url": "https://x/" + key, "title": key,
+            "likes": 1, "comments": 0, "age": 1.0}
+
+
+CHANNELS = [{"slug": s, "name": s} for s in ("a", "b", "c", "d", "e")]
+
+
+def test_no_post_in_two_channels_and_no_recent_repeat():
+    shared = [item(f"ig:{i}", 100 - i) for i in range(40)]
+    ig = {c["slug"]: list(shared) for c in CHANNELS}
+    yt = [item(f"yt:{i}", 50 - i, "YouTube") for i in range(30)]
+    picks = dp.assign(CHANNELS, ig, yt, {"ig:0", "ig:1"}, 10, 7, 3)
+    keys = [x["key"] for p in picks.values() for x in p]
+    assert len(keys) == len(set(keys)) == 50
+    assert "ig:0" not in keys and "ig:1" not in keys
+    assert all(len(p) == 10 for p in picks.values())
+
+
+def test_youtube_fills_when_instagram_is_short():
+    ig = {"a": [item("ig:1", 5)], "b": [], "c": [], "d": [], "e": []}
+    yt = [item(f"yt:{i}", 50 - i, "YouTube") for i in range(60)]
+    picks = dp.assign(CHANNELS, ig, yt, set(), 10, 7, 0)
+    assert picks["a"][0]["key"] == "ig:1"
+    assert all(len(p) == 10 for p in picks.values())
+
+
+def test_related_filter():
+    area = dp.locality_words()
+    assert dp.is_related("2BHK house for sale in Saravanampatti", area)
+    assert dp.is_related("Villa sale Coimbatore DTCP approved", area)
+    assert not dp.is_related("Biryani in Coimbatore", area)
+    assert not dp.is_related("3BHK house for sale in Chennai", area)
+    assert not dp.is_related("House for rent in Coimbatore", area)
+
+
+def test_message_has_links_and_escapes():
+    msg = dp.format_message({"name": "Kathavu En", "instagram_handle": "kathavuen"},
+                            [item("ig:1", 1) | {"title": "2BHK <villa> & plot"}], "Sat 12 Dec", True)
+    assert "Sample" in msg and "&lt;villa&gt; &amp; plot" in msg and 'href="https://x/ig:1"' in msg
+
+
+def test_word_boundaries():
+    area = dp.locality_words()
+    assert dp.is_related("Current price 2BHK house Coimbatore", area)
+    assert dp.is_related("#2bhk #houseforsale #coimbatore", area)
+    assert not dp.is_related("Best website for Coimbatore wholesale", area)

@@ -1,0 +1,446 @@
+"""Daily engagement picks: a different top 10 related property posts for each property channel.
+
+Runs once a morning from GitHub Actions. For each of the 5 property channels it finds related
+Coimbatore property posts and sends one Telegram message per channel with 10 links, so Bright can
+open them from that channel's own account and like or comment by hand. Nothing here likes, comments,
+follows or browses on Instagram or YouTube: it only reads public posts and sends links to Telegram.
+
+Sources
+- Instagram hashtag search (ig_hashtag_search + top_media / recent_media), run as each channel's own
+  Instagram account with its own hashtag pool. Instagram allows 30 different hashtags per account
+  in 7 days; each channel uses at most 2 a day from a pool of 6, so it stays under that.
+- Latest uploads of the competitor YouTube channels in config/channels.json, as a fill.
+
+No repeats: a post goes to only one channel per day, and anything sent in the last NO_REPEAT_DAYS
+days is skipped. History lives in autopost/state/daily_picks_history.json.
+"""
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import math
+import os
+import re
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+
+ROOT = Path(__file__).resolve().parent
+REPO = ROOT.parent
+CHANNELS_PATH = ROOT / "config" / "channels.json"
+PICKS_CONFIG_PATH = ROOT / "config" / "daily_picks.json"
+COMPETITORS_PATH = REPO / "config" / "channels.json"
+LOCATIONS_PATH = REPO / "config" / "locations.json"
+HISTORY_PATH = ROOT / "state" / "daily_picks_history.json"
+
+GRAPH = "https://graph.facebook.com/v26.0"
+YOUTUBE_API = "https://www.googleapis.com/youtube/v3"
+IST = timezone(timedelta(hours=5, minutes=30))
+IG_FIELDS = "id,caption,media_type,comments_count,like_count,permalink,timestamp"
+
+PROPERTY_WORDS = [
+    "house", "houses", "home", "homes", "villa", "villas", "plot", "plots", "site", "sites", "land", "lands", "flat",
+    "flats", "apartment", "apartments", "bhk", "1bhk", "2bhk", "3bhk", "4bhk", "cent", "cents", "sq ft", "sqft",
+    "forsale", "houseforsale", "realestate", "coimbatorerealestate",
+    "sale", "property", "properties", "real estate", "realestate", "dtcp", "rera", "duplex", "independent",
+    "veedu", "nilam", "manai", "வீடு", "மனை", "நிலம்", "விற்பனை", "இடம்",
+]
+AREA_WORDS = ["coimbatore", "covai", "kovai", "cbe", "கோவை", "கோயம்புத்தூர்"]
+BAD_WORDS = ["rent", "rental", "lease", "pg", "hostel", "giveaway", "crypto", "forex"]
+
+
+# ---------------------------------------------------------------- helpers
+
+def now_ist() -> datetime:
+    return datetime.now(IST)
+
+
+def read_json(path: Path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        return default
+
+
+def parse_time(value: str) -> datetime | None:
+    if not value:
+        return None
+    try:
+        return datetime.fromisoformat(value.replace("Z", "+00:00").replace("+0000", "+00:00"))
+    except ValueError:
+        return None
+
+
+def age_days(ts: str, now: datetime) -> float:
+    t = parse_time(ts)
+    if not t:
+        return 30.0
+    return max(0.0, (now - t).total_seconds() / 86400)
+
+
+def locality_words() -> list[str]:
+    data = read_json(LOCATIONS_PATH, {})
+    words: list[str] = []
+
+    def walk(node):
+        if isinstance(node, str):
+            words.append(node)
+        elif isinstance(node, list):
+            for x in node:
+                walk(x)
+        elif isinstance(node, dict):
+            for k, v in node.items():
+                if not str(k).startswith("_"):
+                    walk(v)
+
+    walk({k: v for k, v in data.items() if isinstance(v, (list, dict))} if isinstance(data, dict) else data)
+    clean = {w.strip().lower() for w in words if isinstance(w, str) and 4 <= len(w.strip()) <= 30}
+    return sorted(clean)
+
+
+def is_related(text: str, extra_area: list[str]) -> bool:
+    t = f" {text.lower()} "
+
+    def has(words):
+        for w in words:
+            if w.isascii():
+                if re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", t):
+                    return True
+            elif w in t:
+                return True
+        return False
+
+    if has(BAD_WORDS) or not has(PROPERTY_WORDS):
+        return False
+    return has(AREA_WORDS) or has(extra_area)
+
+
+def snippet(text: str, limit: int = 70) -> str:
+    first = ""
+    for line in (text or "").splitlines():
+        line = re.sub(r"#\S+", "", line).strip(" -•|:.")
+        line = re.sub(r"\s+", " ", line)
+        if len(line) >= 8:
+            first = line
+            break
+    if not first:
+        first = "Property post"
+    return first if len(first) <= limit else first[: limit - 1].rstrip() + "…"
+
+
+def short_count(n) -> str:
+    if n is None:
+        return "–"
+    n = int(n)
+    if n >= 100_000:
+        return f"{n / 100_000:.1f}L".replace(".0L", "L")
+    if n >= 1000:
+        return f"{n / 1000:.1f}k".replace(".0k", "k")
+    return str(n)
+
+
+def age_label(days: float) -> str:
+    if days < 1:
+        h = max(1, int(days * 24))
+        return f"{h}h ago"
+    return f"{int(days)}d ago"
+
+
+# ---------------------------------------------------------------- sources
+
+class Instagram:
+    def __init__(self, token: str, ig_user: str):
+        self.token, self.ig = token, ig_user
+
+    def get(self, path: str, **params) -> dict:
+        params["access_token"] = self.token
+        r = requests.get(f"{GRAPH}/{path}", params=params, timeout=40)
+        try:
+            data = r.json()
+        except ValueError:
+            data = {"raw": r.text[:300]}
+        if not r.ok:
+            err = data.get("error", {}) if isinstance(data, dict) else {}
+            raise RuntimeError(f"HTTP {r.status_code} code {err.get('code')}/{err.get('error_subcode')}: {err.get('message', '')[:200]}")
+        return data
+
+    def own_media_ids(self) -> set[str]:
+        try:
+            d = self.get(f"{self.ig}/media", fields="id", limit=50)
+            return {m["id"] for m in d.get("data", [])}
+        except Exception:
+            return set()
+
+    def hashtag_media(self, tag: str) -> list[dict]:
+        hid = self.get("ig_hashtag_search", user_id=self.ig, q=tag).get("data", [])
+        if not hid:
+            return []
+        hid = hid[0]["id"]
+        out = []
+        for edge in ("top_media", "recent_media"):
+            try:
+                d = self.get(f"{hid}/{edge}", user_id=self.ig, fields=IG_FIELDS, limit=50)
+            except RuntimeError as exc:
+                print(f"    {edge} #{tag}: {exc}", file=sys.stderr)
+                continue
+            for m in d.get("data", []):
+                m["_edge"], m["_tag"] = edge, tag
+                out.append(m)
+        return out
+
+
+def instagram_candidates(ch: dict, tags: list[str], token: str, ig_user: str, area: list[str],
+                         own_ids: set[str], now: datetime, max_age: float, problems: list[str]) -> list[dict]:
+    api = Instagram(token, ig_user)
+    found: dict[str, dict] = {}
+    for tag in tags:
+        try:
+            media = api.hashtag_media(tag)
+        except RuntimeError as exc:
+            problems.append(f"{ch['name']}: Instagram #{tag} failed ({exc})")
+            print(f"  {ch['slug']} #{tag}: {exc}", file=sys.stderr)
+            continue
+        kept = 0
+        for m in media:
+            if m["id"] in own_ids or m["id"] in found or not m.get("permalink"):
+                continue
+            days = age_days(m.get("timestamp", ""), now)
+            if days > max_age or not is_related(m.get("caption", ""), area):
+                continue
+            likes = m.get("like_count")
+            comments = m.get("comments_count") or 0
+            engagement = (likes or 0) + 3 * comments
+            score = (math.log1p(engagement) + 1.0) / (1 + days / 5)
+            found[m["id"]] = {
+                "key": f"ig:{m['id']}", "platform": "Instagram", "url": m["permalink"],
+                "title": snippet(m.get("caption", "")), "likes": likes, "comments": comments,
+                "age": days, "score": score, "via": f"#{tag}",
+            }
+            kept += 1
+        print(f"  {ch['slug']} #{tag}: {len(media)} posts, {kept} related")
+    return list(found.values())
+
+
+def youtube_candidates(api_key: str, handles: list[dict], now: datetime, max_age: float,
+                       per_channel: int, problems: list[str]) -> list[dict]:
+    vids: list[dict] = []
+    for c in handles:
+        try:
+            r = requests.get(f"{YOUTUBE_API}/channels", params={"part": "contentDetails", "forHandle": c["handle"],
+                                                                 "key": api_key}, timeout=30)
+            r.raise_for_status()
+            items = r.json().get("items", [])
+            if not items:
+                continue
+            playlist = items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+            r = requests.get(f"{YOUTUBE_API}/playlistItems", params={"part": "snippet,contentDetails",
+                             "playlistId": playlist, "maxResults": per_channel, "key": api_key}, timeout=30)
+            r.raise_for_status()
+            for it in r.json().get("items", []):
+                vid = it.get("contentDetails", {}).get("videoId")
+                sn = it.get("snippet", {})
+                ts = it.get("contentDetails", {}).get("videoPublishedAt") or sn.get("publishedAt", "")
+                days = age_days(ts, now)
+                if vid and days <= max_age:
+                    vids.append({"id": vid, "title": sn.get("title", ""), "age": days, "source": c["name"]})
+        except requests.RequestException as exc:
+            problems.append(f"YouTube {c['name']} failed ({str(exc)[:120]})")
+    stats: dict[str, dict] = {}
+    for i in range(0, len(vids), 50):
+        ids = ",".join(v["id"] for v in vids[i:i + 50])
+        try:
+            r = requests.get(f"{YOUTUBE_API}/videos", params={"part": "statistics", "id": ids, "key": api_key}, timeout=30)
+            r.raise_for_status()
+            for it in r.json().get("items", []):
+                stats[it["id"]] = it.get("statistics", {})
+        except requests.RequestException as exc:
+            problems.append(f"YouTube stats failed ({str(exc)[:120]})")
+    out = []
+    for v in vids:
+        s = stats.get(v["id"], {})
+        views = int(s.get("viewCount", 0) or 0)
+        likes = int(s["likeCount"]) if "likeCount" in s else None
+        comments = int(s.get("commentCount", 0) or 0)
+        score = (math.log1p(views / 20 + (likes or 0) + 3 * comments) + 1.0) / (1 + v["age"] / 5)
+        out.append({
+            "key": f"yt:{v['id']}", "platform": "YouTube", "url": f"https://www.youtube.com/watch?v={v['id']}",
+            "title": snippet(v["title"]), "likes": likes, "comments": comments, "views": views,
+            "age": v["age"], "score": score, "via": v["source"],
+        })
+    print(f"  YouTube: {len(out)} recent videos from {len(handles)} competitor channels")
+    return out
+
+
+# ---------------------------------------------------------------- picking
+
+def recent_keys(history: dict, today: str, days: int) -> set[str]:
+    cutoff = (datetime.fromisoformat(today) - timedelta(days=days)).date().isoformat()
+    keys: set[str] = set()
+    for day, per_ch in history.get("days", {}).items():
+        if cutoff <= day < today:
+            for lst in per_ch.values():
+                keys.update(lst)
+    return keys
+
+
+def assign(channels: list[dict], ig_pools: dict[str, list[dict]], yt_pool: list[dict], blocked: set[str],
+           per_channel: int, ig_target: int, day_index: int) -> dict[str, list[dict]]:
+    """Give each channel its own list: no post in two channels, nothing from recent days."""
+    used = set(blocked)
+    picks: dict[str, list[dict]] = {c["slug"]: [] for c in channels}
+    order = channels[day_index % len(channels):] + channels[: day_index % len(channels)]
+    ranked_ig = {s: sorted(p, key=lambda x: -x["score"]) for s, p in ig_pools.items()}
+    shared_ig = sorted([c for p in ig_pools.values() for c in p], key=lambda x: -x["score"])
+    yt = sorted(yt_pool, key=lambda x: -x["score"])
+
+    def take(slug: str, pool: list[dict], limit: int):
+        for c in pool:
+            if len(picks[slug]) >= limit:
+                return
+            if c["key"] not in used:
+                used.add(c["key"])
+                picks[slug].append(c)
+
+    # Round-robin, one item per channel per pass, so the strongest posts are spread out.
+    passes = ((ig_target, "own_ig"), (ig_target, "shared_ig"), (per_channel, "yt"), (per_channel, "shared_ig"))
+    for target, source in passes:
+        progress = True
+        while progress:
+            progress = False
+            for ch in order:
+                s = ch["slug"]
+                if len(picks[s]) >= target:
+                    continue
+                pool = ranked_ig.get(s, []) if source == "own_ig" else yt if source == "yt" else shared_ig
+                before = len(picks[s])
+                take(s, pool, before + 1)
+                progress = progress or len(picks[s]) > before
+    for s in picks:
+        picks[s].sort(key=lambda x: (x["platform"] != "Instagram", -x["score"]))
+    return picks
+
+
+# ---------------------------------------------------------------- telegram
+
+def format_message(ch: dict, items: list[dict], day_label: str, test: bool) -> str:
+    handle = ch.get("instagram_handle") or ch["name"]
+    head = "Sample · " if test else ""
+    lines = [f"<b>{head}{html.escape(ch['name'])}</b> · picks for {html.escape(day_label)}",
+             html.escape(f"Open these as {handle}, like, and leave a real comment.")]
+    if not items:
+        lines.append("No new related posts found today.")
+    for i, it in enumerate(items, 1):
+        icon = "📸" if it["platform"] == "Instagram" else "▶️"
+        stat = f"👁 {short_count(it['views'])} " if it.get("views") is not None else ""
+        stat += f"❤️ {short_count(it.get('likes'))} 💬 {short_count(it.get('comments'))} · {age_label(it['age'])}"
+        lines.append(f"{i}. {icon} <a href=\"{html.escape(it['url'], quote=True)}\">{html.escape(it['title'])}</a>\n    {stat}")
+    return "\n".join(lines)
+
+
+def telegram_send(token: str, chat_id: str, text: str) -> None:
+    r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", data={
+        "chat_id": chat_id, "text": text, "parse_mode": "HTML", "disable_web_page_preview": "true",
+    }, timeout=30)
+    if not r.ok:
+        raise RuntimeError(f"Telegram HTTP {r.status_code}: {r.text[:300]}")
+
+
+def telegram_chat_is_private(token: str, chat_id: str) -> bool:
+    r = requests.get(f"https://api.telegram.org/bot{token}/getChat", params={"chat_id": chat_id}, timeout=30)
+    return r.ok and r.json().get("result", {}).get("type") == "private"
+
+
+# ---------------------------------------------------------------- main
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--test", action="store_true", help="label as a sample and do not save history")
+    ap.add_argument("--no-send", action="store_true", help="print the messages instead of sending")
+    ap.add_argument("--private-only", action="store_true", help="send only if TELEGRAM_CHAT_ID is a private chat")
+    args = ap.parse_args()
+
+    cfg = read_json(PICKS_CONFIG_PATH, {})
+    channels_cfg = read_json(CHANNELS_PATH, {})
+    competitors = read_json(COMPETITORS_PATH, {}).get("channels", [])
+    per_channel = int(cfg.get("per_channel", 10))
+    ig_target = int(cfg.get("instagram_per_channel", 7))
+    no_repeat = int(cfg.get("no_repeat_days", 14))
+    max_age = float(cfg.get("max_age_days", 21))
+    tags_per_day = int(cfg.get("hashtags_per_day", 2))
+    pools = cfg.get("hashtags", {})
+
+    now = datetime.now(timezone.utc)
+    today = now_ist().date()
+    day_index = today.toordinal()
+    channels = [c for c in channels_cfg.get("channels", []) if c["slug"] in pools]
+    area = locality_words()
+    problems: list[str] = []
+
+    ig_pools: dict[str, list[dict]] = {}
+    own_ids: set[str] = set()
+    apis = {}
+    for ch in channels:
+        token = os.environ.get(ch.get("meta_token_secret", ""), "").strip()
+        ig_user = (ch.get("ig_user_id") or os.environ.get(ch.get("ig_user_id_secret", ""), "")).strip()
+        if not token or not ig_user:
+            problems.append(f"{ch['name']}: Instagram token or account id missing")
+            continue
+        apis[ch["slug"]] = (token, ig_user)
+        own_ids |= Instagram(token, ig_user).own_media_ids()
+    for ch in channels:
+        if ch["slug"] not in apis:
+            continue
+        pool = pools[ch["slug"]]
+        start = (day_index * tags_per_day) % len(pool)
+        tags = [pool[(start + i) % len(pool)] for i in range(min(tags_per_day, len(pool)))]
+        token, ig_user = apis[ch["slug"]]
+        ig_pools[ch["slug"]] = instagram_candidates(ch, tags, token, ig_user, area, own_ids, now, max_age, problems)
+
+    yt_pool: list[dict] = []
+    yt_key = os.environ.get("YOUTUBE_API_KEY", "").strip()
+    if yt_key:
+        yt_pool = youtube_candidates(yt_key, competitors, now, max_age, int(cfg.get("youtube_per_competitor", 8)), problems)
+    else:
+        problems.append("YouTube key missing, no YouTube fill")
+
+    history = read_json(HISTORY_PATH, {"days": {}})
+    blocked = recent_keys(history, today.isoformat(), no_repeat)
+    picks = assign(channels, ig_pools, yt_pool, blocked, per_channel, ig_target, day_index)
+
+    day_label = today.strftime("%a %d %b").replace(" 0", " ")
+    messages = [format_message(ch, picks[ch["slug"]], day_label, args.test) for ch in channels]
+    for ch in channels:
+        p = picks[ch["slug"]]
+        print(f"{ch['slug']}: {len(p)} picks ({sum(1 for x in p if x['platform'] == 'Instagram')} Instagram)")
+    if problems:
+        print("Problems:\n  " + "\n  ".join(problems))
+
+    if args.no_send:
+        print("\n\n".join(messages))
+    else:
+        bot, chat = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip(), os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+        if not bot or not chat:
+            print("Telegram token or chat id missing; not sent", file=sys.stderr)
+            return 1
+        if args.private_only and not telegram_chat_is_private(bot, chat):
+            print("TELEGRAM_CHAT_ID is not a private chat; sample not sent", file=sys.stderr)
+            print("\n\n".join(messages))
+            return 0
+        for m in messages:
+            telegram_send(bot, chat, m)
+        print(f"Sent {len(messages)} Telegram messages")
+
+    if not args.test:
+        history.setdefault("days", {})[today.isoformat()] = {s: [x["key"] for x in p] for s, p in picks.items()}
+        cutoff = (today - timedelta(days=max(no_repeat, 30))).isoformat()
+        history["days"] = {d: v for d, v in sorted(history["days"].items()) if d >= cutoff}
+        HISTORY_PATH.parent.mkdir(parents=True, exist_ok=True)
+        HISTORY_PATH.write_text(json.dumps(history, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,59 @@
+name: Daily picks - related property posts for each channel
+
+# Every morning: a different top 10 related property posts for each of the 5 property channels,
+# sent to Telegram so Bright can like or comment by hand from that channel's account.
+# Read-only on Instagram and YouTube: nothing is liked, commented or followed automatically.
+# Schedule: 07:00 IST. A push to the daily-picks branch sends one labelled sample (no history saved).
+
+on:
+  schedule:
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [daily-picks]
+    paths: [autopost/daily_picks.py, autopost/config/daily_picks.json, .github/workflows/daily-picks.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-picks
+  cancel-in-progress: false
+
+jobs:
+  picks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - run: pip install -q "requests>=2.31"
+      - name: Find picks and send to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          UVP_META_TOKEN: ${{ secrets.UVP_META_TOKEN }}
+          UVP_IG_USER_ID: ${{ secrets.UVP_IG_USER_ID }}
+          KATHAVU_IG_USER_ID: ${{ secrets.KATHAVU_IG_USER_ID }}
+          VEEDUCBE7_IG_USER_ID: ${{ secrets.VEEDUCBE7_IG_USER_ID }}
+          VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            python autopost/daily_picks.py --test --private-only
+          else
+            python autopost/daily_picks.py
+          fi
+      - name: Save history
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "property-social-bot"
+          git config user.email "actions@github.com"
+          git add autopost/state/daily_picks_history.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Daily picks history [automated]"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1

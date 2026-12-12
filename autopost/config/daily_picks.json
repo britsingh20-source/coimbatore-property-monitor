@@ -1,0 +1,16 @@
+{
+  "_help": "Daily engagement picks (autopost/daily_picks.py). Each channel searches only its own hashtags, 2 a day in rotation. Instagram allows 30 different hashtags per account in 7 days, so keep each pool at 6 to 12. Pools differ so each channel sees different posts.",
+  "per_channel": 10,
+  "instagram_per_channel": 7,
+  "hashtags_per_day": 2,
+  "no_repeat_days": 14,
+  "max_age_days": 21,
+  "youtube_per_competitor": 8,
+  "hashtags": {
+    "kathavu-en": ["coimbatorerealestate", "houseforsaleincoimbatore", "coimbatorehomes", "kovaiveedu", "coimbatorevilla", "saravanampatti"],
+    "veeducbe7": ["coimbatoreproperty", "coimbatorehouse", "coimbatoreplots", "covaiveedu", "independenthouseforsale", "thudiyalur"],
+    "veedu-vaanga": ["covairealestate", "coimbatorevillas", "plotforsaleincoimbatore", "coimbatoreland", "dtcpapprovedplots", "vadavalli"],
+    "smartbuycart7": ["coimbatoreproperties", "kovairealestate", "coimbatorerealtor", "coimbatoreinvestment", "villaforsale", "karamadai"],
+    "ungal-veetu-pillai": ["coimbatorehomesforsale", "directowner", "ownerproperty", "nobroker", "houseforsale", "coimbatorebuilders"]
+  }
+}
