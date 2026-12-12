@@ -30,7 +30,7 @@
   ],
   "music_index": 23,
   "job_id": "20261211-09",
-  "status": "preview_ready",
+  "status": "approved",
   "rendered_revision": 1,
   "rendered_at": "2026-12-11T22:09:09+05:30",
   "branch": "autopost/20261211",
@@ -55,5 +55,7 @@
     "nobgm_file": "final-nobgm.mp4"
   },
   "error": null,
-  "created_at": "2026-12-11T22:09:09+05:30"
+  "created_at": "2026-12-11T22:09:09+05:30",
+  "approved_at": "2026-12-12T01:57:23Z",
+  "approved_revision": 1
 }
