@@ -1,63 +1,85 @@
 {
- "channel": "veeducbe7",
- "caption": "🏠 ₹95 Lakhs 3BHK Independent House in Veerapandi Pirivu, Coimbatore — would you visit this property?\n\n2100 sqft, 3BHK thani veedu, one crore kooda illa! 🏡\n\n📍 Veerapandi Pirivu, Mettupalayam Road, Coimbatore\n🏠 3BHK independent house\n📐 3.1 cents land • 2100 sqft built-up\n🧭 South facing site • East facing main door\n🚗 1 covered car parking\n✅ DTCP approved • Borewell\n🏦 75% bank loan available\n💰 ₹95 Lakhs (Negotiable)\n\n📞 Site visit: 7845844721\n\n#CoimbatoreProperty #VeerapandiProperty #CoimbatoreRealEstate",
- "yt_title": "3BHK House 2100 sqft ₹95L | Veerapandi Pirivu Coimbatore #Shorts",
- "yt_description": "3BHK independent house, 3.1 cents land, 2100 sqft built-up, Veerapandi Pirivu, Mettupalayam Road, Coimbatore.\nSouth facing site, east facing main door • 1 covered car parking • DTCP approved • Borewell • 75% bank loan\nPrice: ₹95 Lakhs (Negotiable)\n\nSite visit / details: 7845844721\n\n#Shorts #Coimbatore #MettupalayamRoad #3BHK #IndependentHouse",
- "hook": {
-  "type": "number-shock",
-  "angle": "big-house-under-crore",
-  "format": "statement-exclaim"
- },
- "property": {
-  "location": "Veerapandi Pirivu, Mettupalayam Road, Coimbatore",
-  "bhk": "3",
-  "type": "Independent House",
-  "land": "3.1 cents",
-  "built_up": "2100 sqft",
-  "facing": "South site, East main door",
-  "price": "95 Lakhs (Negotiable)",
-  "source": "https://www.youtube.com/watch?v=qPjCvLdzrw4"
- },
- "batch": "20261211",
- "voice_text": "Twenty one hundred square feet, three BHK thani veedu, aana price one crore kooda illa! Aana wait... Mettupalayam Road, Veerapandi Pirivu la irukku. Three point one cents land. Innoru vishayam... periya hall, kitchen, moonu bedroom, car parking. South facing site, east facing main door. DTCP approval, borewell, seventy five percent bank loan kidaikkum. Price ninety five lakhs, negotiable. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
- "turns": [
-  {
-   "at_text": "Aana wait",
-   "text": "VEERAPANDI PIRIVU"
-  },
-  {
-   "at_text": "Innoru vishayam",
-   "text": "3BHK • ₹95 LAKHS"
-  }
- ],
- "music_index": 15,
- "job_id": "20261211-01",
- "status": "approved",
- "rendered_revision": 1,
- "rendered_at": "2026-12-11T01:42:31+05:30",
- "branch": "autopost/20261211",
- "r2_clip": "autopost/20261211-01/clip.mp4",
- "r2_final": "autopost/20261211-01/final-r1.mp4",
- "r2_final_nobgm": "autopost/20261211-01/final-r1-nobgm.mp4",
- "render": {
   "channel": "veeducbe7",
-  "slow_factor": 3.141,
-  "voice_seconds": 30.64,
-  "video_seconds": 31.49,
+  "caption": "🏠 ₹95 Lakhs 3BHK Independent House in Veerapandi Pirivu, Coimbatore — would you visit this property?\n\n2100 sqft, 3BHK thani veedu, one crore kooda illa! 🏡\n\n📍 Veerapandi Pirivu, Mettupalayam Road, Coimbatore\n🏠 3BHK independent house\n📐 3.1 cents land • 2100 sqft built-up\n🧭 South facing site • East facing main door\n🚗 1 covered car parking\n✅ DTCP approved • Borewell\n🏦 75% bank loan available\n💰 ₹95 Lakhs (Negotiable)\n\n📞 Site visit: 7845844721\n\n#CoimbatoreProperty #VeerapandiProperty #CoimbatoreRealEstate",
+  "yt_title": "3BHK House 2100 sqft ₹95L | Veerapandi Pirivu Coimbatore #Shorts",
+  "yt_description": "3BHK independent house, 3.1 cents land, 2100 sqft built-up, Veerapandi Pirivu, Mettupalayam Road, Coimbatore.\nSouth facing site, east facing main door • 1 covered car parking • DTCP approved • Borewell • 75% bank loan\nPrice: ₹95 Lakhs (Negotiable)\n\nSite visit / details: 7845844721\n\n#Shorts #Coimbatore #MettupalayamRoad #3BHK #IndependentHouse",
+  "hook": {
+    "type": "number-shock",
+    "angle": "big-house-under-crore",
+    "format": "statement-exclaim"
+  },
+  "property": {
+    "location": "Veerapandi Pirivu, Mettupalayam Road, Coimbatore",
+    "bhk": "3",
+    "type": "Independent House",
+    "land": "3.1 cents",
+    "built_up": "2100 sqft",
+    "facing": "South site, East main door",
+    "price": "95 Lakhs (Negotiable)",
+    "source": "https://www.youtube.com/watch?v=qPjCvLdzrw4"
+  },
+  "batch": "20261211",
+  "voice_text": "Twenty one hundred square feet, three BHK thani veedu, aana price one crore kooda illa! Aana wait... Mettupalayam Road, Veerapandi Pirivu la irukku. Three point one cents land. Innoru vishayam... periya hall, kitchen, moonu bedroom, car parking. South facing site, east facing main door. DTCP approval, borewell, seventy five percent bank loan kidaikkum. Price ninety five lakhs, negotiable. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
   "turns": [
-   {
-    "t": 6.25,
-    "text": "VEERAPANDI PIRIVU"
-   },
-   {
-    "t": 12.05,
-    "text": "3BHK • ₹95 LAKHS"
-   }
+    {
+      "at_text": "Aana wait",
+      "text": "VEERAPANDI PIRIVU"
+    },
+    {
+      "at_text": "Innoru vishayam",
+      "text": "3BHK • ₹95 LAKHS"
+    }
   ],
-  "nobgm_file": "final-nobgm.mp4"
- },
- "error": null,
- "created_at": "2026-12-11T01:42:31+05:30",
- "approved_at": "2026-12-11T00:59:50Z",
- "approved_revision": 1
+  "music_index": 15,
+  "job_id": "20261211-01",
+  "status": "posted",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-11T01:42:31+05:30",
+  "branch": "autopost/20261211",
+  "r2_clip": "autopost/20261211-01/clip.mp4",
+  "r2_final": "autopost/20261211-01/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261211-01/final-r1-nobgm.mp4",
+  "render": {
+    "channel": "veeducbe7",
+    "slow_factor": 3.141,
+    "voice_seconds": 30.64,
+    "video_seconds": 31.49,
+    "turns": [
+      {
+        "t": 6.25,
+        "text": "VEERAPANDI PIRIVU"
+      },
+      {
+        "t": 12.05,
+        "text": "3BHK • ₹95 LAKHS"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "error": null,
+  "created_at": "2026-12-11T01:42:31+05:30",
+  "approved_at": "2026-12-11T00:59:50Z",
+  "approved_revision": 1,
+  "posted_at": "2026-12-12T13:15:18+05:30",
+  "slot": "2026-12-12 12:30",
+  "post_results": {
+    "instagram": {
+      "media_id": "18148173592591142",
+      "url": "https://www.instagram.com/reel/Dg1y1HzhubH/",
+      "audio": {
+        "audio_id": "177945734116924",
+        "title": "Beautiful (Instrumental)",
+        "artist": "Jonny Houlihan",
+        "query": "tamil"
+      }
+    },
+    "instagram_story": {
+      "media_id": "18241300510324414"
+    },
+    "youtube": {
+      "video_id": "dBtyYJXhOtg",
+      "url": "https://youtube.com/shorts/dBtyYJXhOtg"
+    }
+  },
+  "post_errors": {}
 }
