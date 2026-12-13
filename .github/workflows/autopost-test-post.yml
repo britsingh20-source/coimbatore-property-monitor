@@ -101,6 +101,7 @@ jobs:
           python autopost/tools/trend_preview.py kathavu-en "$(cat autopost/test/check_trend.txt)"
           git config user.name "autopost-bot"; git config user.email "actions@github.com"
           git add -f autopost/test/trend_preview.* && git commit -qm "trend preview [automated]" && git push -q origin "HEAD:$GITHUB_REF_NAME"
+      - name: Post test reel
         if: hashFiles('autopost/test/caption.txt') != ''
         env:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
