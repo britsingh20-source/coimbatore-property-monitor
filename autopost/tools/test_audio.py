@@ -29,7 +29,7 @@ def main() -> None:
     url = s3.generate_presigned_url("get_object", Params={"Bucket": bucket, "Key": key}, ExpiresIn=3600)
     token, ig = env(ch["meta_token_secret"]), (ch.get("ig_user_id") or env(ch["ig_user_id_secret"]))
     data = {"media_type": "REELS", "video_url": url, "caption": "audio check (not published)", "access_token": token,
-            "audio_configuration": json.dumps({"audio_id": audio["audio_id"], "audio_volume": acfg.get("volume", 12),
+            "audio_configuration": json.dumps({"audio_id": audio["audio_id"], "audio_volume": int(sys.argv[3]) if len(sys.argv) > 3 else acfg.get("volume", 6),
                                                "video_volume": 100, "should_loop_audio": True})}
     try:
         c = meta(requests.post(f"{GRAPH}/{ig}/media", data=data, timeout=60))

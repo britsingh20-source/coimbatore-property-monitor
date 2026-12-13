@@ -114,3 +114,35 @@ def mix_preview(nobgm: Path, song: Path, volume: int, out: Path) -> None:
                     "-stream_loop", "-1", "-i", str(song), "-filter_complex", graph,
                     "-map", "0:v", "-map", "[a]", "-t", f"{dur:.2f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
                     "-movflags", "+faststart", str(out)], check=True)
+
+
+# ---- mix variants (for comparing by ear) ----
+VOICE_POLISH = ("acompressor=threshold=-22dB:ratio=3:attack=5:release=120:makeup=2,"
+                "equalizer=f=3000:t=q:w=1:g=2,loudnorm=I=-14:TP=-1.5:LRA=7")
+MUSIC_ROOM = "highpass=f=60,equalizer=f=250:t=q:w=1:g=-3,equalizer=f=2500:t=q:w=1.5:g=-5"
+
+
+def mix_variant(nobgm: Path, song: Path, song_lufs: float, out: Path, *, polish: bool, duck: bool,
+                gap_lufs: float, flat_volume: int | None = None) -> None:
+    """polish: steady the voice. duck: music rises in the pauses and dips under the voice (only possible
+    when WE mix the song in; Instagram's attach is one flat volume). gap_lufs: music level in the pauses."""
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
+                                "default=nw=1:nk=1", str(nobgm)], capture_output=True, text=True, check=True).stdout)
+    fo = max(0.0, dur - 1.2)
+    v = "[0:a]" + (VOICE_POLISH if polish else "anull")
+    if flat_volume is not None:
+        gain = f"volume={flat_volume / 100:.4f}"
+    else:
+        gain = f"volume={gap_lufs - song_lufs:.1f}dB"
+    m = (f"[1:a]atrim=0:{dur:.2f},asetpts=PTS-STARTPTS,{MUSIC_ROOM if duck else 'anull'},{gain},"
+         f"afade=t=in:d=0.8,afade=t=out:st={fo:.2f}:d=1.2")
+    if duck:
+        g = (f"{v},asplit=2[v][sc];{m}[mr];"
+             "[mr][sc]sidechaincompress=threshold=0.015:ratio=10:attack=30:release=450:knee=4[m];"
+             "[v][m]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.95[a]")
+    else:
+        g = f"{v}[v];{m}[m];[v][m]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.95[a]"
+    subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(nobgm),
+                    "-stream_loop", "-1", "-i", str(song), "-filter_complex", g, "-map", "0:v", "-map", "[a]",
+                    "-t", f"{dur:.2f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
+                    str(out)], check=True)

@@ -171,6 +171,9 @@
     "enabled": true,
     "volume": 6,
     "pick_at_render": true,
+    "mix_mode": "baked",
+    "music_lufs": -18,
+    "attach_volume": 1,
     "gap_db": 24,
     "max_volume": 6,
     "instrumental_only": true,
@@ -183,6 +186,7 @@
     "top_n": 10,
     "no_repeat": 12,
     "max_seconds": 400,
+    "_mix_note": "mix_mode baked (Bright chose Mix C 2026-12-13): we mix the song into the Reel ourselves (voice steadied, song -18 LUFS in pauses, dips under voice, voice frequencies carved out) and Instagram attaches the same audio_id at volume 1 (API minimum) just to keep the trending link. Set mix_mode attach to go back to Instagram mixing.",
     "_note": "Instagram Audio API: licensed trending song, chosen at RENDER time (trending.py): instrumentals only, loudness measured, audio_volume set so the song sits gap_db (24 dB) under the voice, capped at max_volume 6 (12 was too loud on Instagram), and preview.mp4 carries that exact mix. post.py attaches the same audio_id + volume. volume (6) is only the fallback when no song was picked at render. Per job: trending_volume, trending_gap_db, trending_reroll, trending_off. Reel uses the no-BGM render; Story/YouTube keep our BGM (Bright 2026-12-13: trending song was too loud over the voice)."
   }
 }
