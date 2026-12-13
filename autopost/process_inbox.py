@@ -25,7 +25,8 @@ META_FIELDS = ("channel", "caption", "yt_title", "yt_description", "hook", "prop
 
 def pick_trending(job: dict, state: dict, ch: dict, acfg: dict, taken: set, nobgm: Path, folder: Path):
     """Choose the Instagram trending song now, set its volume from its loudness, and make preview.mp4 with it.
-    job.json can steer it: "trending_volume" (1-100, fixed), "trending_gap_db" (how far under the voice),
+    job.json can steer it: "trending_music_lufs" (baked mode: song level in the pauses, -18 default; -22 softer,
+    -15 louder), "trending_volume" / "trending_gap_db" (attach mode),
     "trending_reroll": true (pick a different song), "trending_off": true (Reel posts with our own BGM)."""
     try:
         keep = None if job.get("trending_reroll") else state.get("trending_audio")
@@ -35,13 +36,23 @@ def pick_trending(job: dict, state: dict, ch: dict, acfg: dict, taken: set, nobg
         if not t:
             print(f"{job['job_id']}: no usable trending song; Reel will use our BGM", file=sys.stderr)
             return None
-        gap = float(job.get("trending_gap_db", acfg.get("gap_db", 20)))
-        vol = int(job["trending_volume"]) if job.get("trending_volume") else trending.volume_for(t["lufs"], gap, int(acfg.get("max_volume", 100)))
-        trending.mix_preview(nobgm, t["file"], vol, folder / "preview.mp4")
+        out = {k: t[k] for k in ("audio_id", "title", "artist", "query", "lufs")}
+        if acfg.get("mix_mode") == "baked":
+            # Bright 2026-12-13 chose "Mix C": WE mix the song in (voice steadied, song rises in pauses and dips
+            # under the voice); Instagram attaches the same song at volume 1 (lowest allowed) only for the link.
+            music = float(job.get("trending_music_lufs", acfg.get("music_lufs", -18)))
+            trending.mix_variant(nobgm, t["file"], t["lufs"], folder / "preview.mp4", polish=True, duck=True,
+                                 gap_lufs=music)
+            vol = int(acfg.get("attach_volume", 1))
+            out.update({"mode": "baked", "music_lufs": music, "volume": vol, "baked_file": "preview.mp4"})
+        else:
+            gap = float(job.get("trending_gap_db", acfg.get("gap_db", 20)))
+            vol = (int(job["trending_volume"]) if job.get("trending_volume")
+                   else trending.volume_for(t["lufs"], gap, int(acfg.get("max_volume", 100))))
+            trending.mix_preview(nobgm, t["file"], vol, folder / "preview.mp4")
+            out.update({"mode": "attach", "volume": vol, "gap_db": gap, "manual_volume": bool(job.get("trending_volume"))})
         t["file"].unlink()
         taken.add(t["audio_id"])
-        out = {k: t[k] for k in ("audio_id", "title", "artist", "query", "lufs")}
-        out.update({"volume": vol, "gap_db": gap, "manual_volume": bool(job.get("trending_volume"))})
         print(f"{job['job_id']}: trending song {out}")
         return out
     except Exception:
@@ -116,6 +127,9 @@ def main() -> None:
             trend = None
             if ig_key and acfg.get("enabled") and acfg.get("pick_at_render", True) and not job.get("trending_off"):
                 trend = pick_trending(job, state, channel(cfg, job["channel"]), acfg, taken, nb, folder)
+                if trend and trend.get("mode") == "baked":  # the Reel uploads our own mix (song inside)
+                    s3.upload_file(str(folder / "preview.mp4"), bucket, ig_key, ExtraArgs={"ContentType": "video/mp4"})
+                    trend.pop("baked_file", None)
             if info.get("nobgm_file"):
                 nb.unlink()
             if not trend:

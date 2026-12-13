@@ -185,7 +185,18 @@ def publish(cfg: dict, job: dict, only: list | None = None) -> dict:
                                            check=True, capture_output=True, timeout=300)
                         used = {u.get("audio_id") for u in read_json(AUDIO_LOG, [])[-int(acfg.get("no_repeat", 12)):]}
                         t = trending.choose(ch, acfg, used, Path(td))
-                        if t:
+                        if t and acfg.get("mix_mode") == "baked":  # mix the song in now, attach it at volume 1
+                            nb = Path(td) / "nobgm.mp4"
+                            s3.download_file(bucket, job["r2_final_nobgm"], str(nb))
+                            trending.mix_variant(nb, t["file"], t["lufs"], Path(td) / "baked.mp4", polish=True,
+                                                 duck=True, gap_lufs=float(acfg.get("music_lufs", -18)))
+                            baked_key = job["r2_final_nobgm"].replace("-nobgm.mp4", "-baked.mp4")
+                            s3.upload_file(str(Path(td) / "baked.mp4"), bucket, baked_key,
+                                           ExtraArgs={"ContentType": "video/mp4"})
+                            job["r2_final_nobgm"] = baked_key
+                            vol = int(acfg.get("attach_volume", 1))
+                            audio = {k: t[k] for k in ("audio_id", "title", "artist", "query")}
+                        elif t:
                             vol = trending.volume_for(t["lufs"], float(acfg.get("gap_db", 20)), int(acfg.get("max_volume", 100)))
                             audio = {k: t[k] for k in ("audio_id", "title", "artist", "query")}
                     except Exception as exc:

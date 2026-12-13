@@ -85,7 +85,7 @@ jobs:
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
-        run: pip install -q boto3 && python autopost/tools/test_audio.py kathavu-en autopost/test/audio_test.mp4
+        run: pip install -q boto3 && python autopost/tools/test_audio.py kathavu-en autopost/test/mix_C.mp4 1
       - name: Trending song mix preview (dry run, posts nothing)
         if: hashFiles('autopost/test/check_trend.txt') != ''
         env:
