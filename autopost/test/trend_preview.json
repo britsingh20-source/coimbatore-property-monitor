@@ -1,0 +1,48 @@
+{
+ "job": "20261213-01",
+ "candidates": [
+  {
+   "title": "Maya Maya (Instrumental)",
+   "artist": "Neha Karode",
+   "query": "tamil instrumental"
+  },
+  {
+   "title": "Beautiful (Instrumental)",
+   "artist": "Jonny Houlihan",
+   "query": "tamil instrumental"
+  },
+  {
+   "title": "Peaceful Piano",
+   "artist": "Dr. Pheel",
+   "query": "tamil instrumental"
+  },
+  {
+   "title": "Yummylicious (Instrumental)",
+   "artist": "PiNKSHGRFNGR",
+   "query": "tamil instrumental"
+  },
+  {
+   "title": "Sunset Lullaby (Instrumental)",
+   "artist": "Niranjana Ramanan",
+   "query": "tamil bgm"
+  },
+  {
+   "title": "Me Gusta (Instrumental)",
+   "artist": "Giulio Cercato",
+   "query": "instrumental"
+  },
+  {
+   "title": "Someday (Instrumental)",
+   "artist": "Cy Curnin",
+   "query": "instrumental"
+  }
+ ],
+ "picked": {
+  "title": "Maya Maya (Instrumental)",
+  "artist": "Neha Karode",
+  "lufs": -13.7,
+  "volume": 10,
+  "voice_lufs": -15.5,
+  "old_volume_12_would_be_db_under_voice": 18.1
+ }
+}
