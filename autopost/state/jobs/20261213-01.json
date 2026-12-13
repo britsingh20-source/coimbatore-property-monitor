@@ -18,7 +18,7 @@
     "source": "https://www.youtube.com/watch?v=jEvyHXU9JTM"
   },
   "batch": "20261213",
-  "voice_text": "Corner plot la sontha veedu katta yaarukku dhaan aasai illa? Saravanampatti la oru super corner plot ready! Location enna na... Saravanampatti junction la irundhu just one kilometer dhoorathula irukku. Innoru vishayam... Five and half cents land, north west facing corner plot. Veedu katta nalla size. Price, site visit details ku seven seven zero eight, seven eight one, one three five ku call pannunga.",
+  "voice_text": "Sontha corner plot la veedu katta aasai irukka? Saravanampatti la oru super chance! Location enna na... Saravanampatti junction la irundhu just one kilometer dhoorathula irukku. Innoru vishayam... Five and half cents land, north west facing corner plot. Family veedu katta romba nalla size. Price, site visit details ku seven seven zero eight, seven eight one, one three five ku call pannunga. Seekiram call pannunga!",
   "turns": [
     {
       "at_text": "Location enna na",
@@ -32,25 +32,25 @@
   "music_index": 26,
   "job_id": "20261213-01",
   "status": "preview_ready",
-  "rendered_revision": 1,
-  "rendered_at": "2026-12-13T07:31:33+05:30",
+  "rendered_revision": 2,
+  "rendered_at": "2026-12-13T07:43:34+05:30",
   "branch": "autopost/20261213",
   "r2_clip": "autopost/20261213-01/clip.mp4",
-  "r2_final": "autopost/20261213-01/final-r1.mp4",
-  "r2_final_nobgm": "autopost/20261213-01/final-r1-nobgm.mp4",
+  "r2_final": "autopost/20261213-01/final-r2.mp4",
+  "r2_final_nobgm": "autopost/20261213-01/final-r2-nobgm.mp4",
   "r2_story": null,
   "render": {
     "channel": "kathavu-en",
-    "slow_factor": 2.614,
-    "voice_seconds": 25.36,
-    "video_seconds": 26.21,
+    "slow_factor": 2.574,
+    "voice_seconds": 24.96,
+    "video_seconds": 25.81,
     "turns": [
       {
-        "t": 7.21,
+        "t": 5.69,
         "text": "SARAVANAMPATTI • 1 KM FROM JUNCTION"
       },
       {
-        "t": 12.57,
+        "t": 10.77,
         "text": "5.5 CENT • NW CORNER PLOT"
       }
     ],
