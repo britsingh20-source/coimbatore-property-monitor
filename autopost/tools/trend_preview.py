@@ -31,6 +31,14 @@ def main() -> None:
         report["picked"] = {"title": t["title"], "artist": t["artist"], "lufs": t["lufs"], "volume": vol,
                             "voice_lufs": round(trending.loudness(nobgm), 1),
                             "old_volume_12_would_be_db_under_voice": round(-14 - (t["lufs"] + 20 * __import__("math").log10(0.12)), 1)}
+        d = out_dir
+        trending.mix_variant(nobgm, t["file"], t["lufs"], d / "mix_A.mp4", polish=True, duck=False, gap_lufs=0,
+                             flat_volume=10)
+        trending.mix_variant(nobgm, t["file"], t["lufs"], d / "mix_B.mp4", polish=True, duck=True, gap_lufs=-22)
+        trending.mix_variant(nobgm, t["file"], t["lufs"], d / "mix_C.mp4", polish=True, duck=True, gap_lufs=-18)
+        report["variants"] = {"A": "Instagram style: flat song volume 10, voice steadied",
+                              "B": "our mix: song rises in pauses (-22), dips under voice, voice steadied",
+                              "C": "our mix: like B, song louder in pauses (-18)"}
         t["file"].unlink()
     nobgm.unlink()
     (out_dir / "trend_preview.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
