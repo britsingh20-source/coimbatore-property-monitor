@@ -17,8 +17,36 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import now_ist, probe_duration, r2_bucket, r2_client, read_json, write_json  # noqa: E402
 from edit import render  # noqa: E402
+import trending  # noqa: E402
+from common import channel, load_config  # noqa: E402
 
 META_FIELDS = ("channel", "caption", "yt_title", "yt_description", "hook", "property", "batch", "voice_text", "turns", "disclosure", "post_at", "synthetic_media")
+
+
+def pick_trending(job: dict, state: dict, ch: dict, acfg: dict, taken: set, nobgm: Path, folder: Path):
+    """Choose the Instagram trending song now, set its volume from its loudness, and make preview.mp4 with it.
+    job.json can steer it: "trending_volume" (1-100, fixed), "trending_gap_db" (how far under the voice),
+    "trending_reroll": true (pick a different song), "trending_off": true (Reel posts with our own BGM)."""
+    try:
+        keep = None if job.get("trending_reroll") else state.get("trending_audio")
+        old = (state.get("trending_audio") or {}).get("audio_id")
+        excl = (taken | ({old} if old and job.get("trending_reroll") else set())) - ({old} if keep and old else set())
+        t = trending.choose(ch, acfg, excl, folder, keep=keep)
+        if not t:
+            print(f"{job['job_id']}: no usable trending song; Reel will use our BGM", file=sys.stderr)
+            return None
+        gap = float(job.get("trending_gap_db", acfg.get("gap_db", 20)))
+        vol = int(job["trending_volume"]) if job.get("trending_volume") else trending.volume_for(t["lufs"], gap)
+        trending.mix_preview(nobgm, t["file"], vol, folder / "preview.mp4")
+        t["file"].unlink()
+        taken.add(t["audio_id"])
+        out = {k: t[k] for k in ("audio_id", "title", "artist", "query", "lufs")}
+        out.update({"volume": vol, "gap_db": gap, "manual_volume": bool(job.get("trending_volume"))})
+        print(f"{job['job_id']}: trending song {out}")
+        return out
+    except Exception:
+        traceback.print_exc()
+        return None
 
 
 def main() -> None:
@@ -33,6 +61,15 @@ def main() -> None:
     failures = 0
     music_state = Path(a.main_root) / "autopost" / "state" / "music.json"
     mstate = read_json(music_state, {"next": 0})
+    cfg = load_config()
+    acfg = cfg.get("trending_audio", {})
+    # songs not to reuse: recently posted + already picked for reels still waiting to post
+    alog = read_json(Path(a.main_root) / "autopost" / "state" / "audio_log.json", [])
+    taken = {x.get("audio_id") for x in alog[-int(acfg.get("no_repeat", 12)):]}
+    for sp in jobs_dir.glob("*.json"):
+        st = read_json(sp, {})
+        if st.get("status") not in {"posted", "failed"} and (st.get("trending_audio") or {}).get("audio_id"):
+            taken.add(st["trending_audio"]["audio_id"])
     for job_file in sorted(inbox.glob("*/job.json")):
         folder = job_file.parent
         job = json.loads(job_file.read_text(encoding="utf-8"))
@@ -76,8 +113,13 @@ def main() -> None:
                 nb = final.with_name(info["nobgm_file"])
                 ig_key = f"autopost/{job_id}/final-r{revision}-nobgm.mp4"
                 s3.upload_file(str(nb), bucket, ig_key, ExtraArgs={"ContentType": "video/mp4"})
+            trend = None
+            if ig_key and acfg.get("enabled") and acfg.get("pick_at_render", True) and not job.get("trending_off"):
+                trend = pick_trending(job, state, channel(cfg, job["channel"]), acfg, taken, nb, folder)
+            if info.get("nobgm_file"):
                 nb.unlink()
-            shutil.copyfile(final, folder / "preview.mp4")
+            if not trend:
+                shutil.copyfile(final, folder / "preview.mp4")
             final.unlink()
             state.update({k: job.get(k) for k in META_FIELDS if k in job})
             state["music_index"] = job["music_index"]
@@ -92,6 +134,7 @@ def main() -> None:
                 "r2_final_nobgm": ig_key,
                 "r2_story": story_key,
                 "render": info,
+                "trending_audio": trend,
                 "error": None,
             })
             state.setdefault("created_at", state["rendered_at"])

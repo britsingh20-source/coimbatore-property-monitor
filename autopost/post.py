@@ -171,16 +171,19 @@ def publish(cfg: dict, job: dict, only: list | None = None) -> dict:
         acfg = cfg.get("trending_audio", {})
 
         def ig_reel():
-            if acfg.get("enabled") and job.get("r2_final_nobgm"):
-                audio = pick_trending_audio(ch, acfg)
+            if acfg.get("enabled") and job.get("r2_final_nobgm") and not job.get("trending_off"):
+                chosen = job.get("trending_audio")  # picked at render time; Bright heard it in the preview
+                audio = ({k: chosen.get(k) for k in ("audio_id", "title", "artist", "query")} if chosen
+                         else pick_trending_audio(ch, acfg))
+                vol = int(chosen["volume"]) if chosen else acfg.get("volume", 12)
                 if audio:
                     nb_url = s3.generate_presigned_url("get_object", Params={"Bucket": bucket, "Key": job["r2_final_nobgm"]},
                                                        ExpiresIn=6 * 3600)
                     try:
-                        r = post_instagram(ch, nb_url, caption, audio=audio, audio_volume=acfg.get("volume", 12))
+                        r = post_instagram(ch, nb_url, caption, audio=audio, audio_volume=vol)
                         r["audio"] = audio
                         log = read_json(AUDIO_LOG, [])
-                        log.append({**audio, "job_id": job["job_id"], "channel": ch["slug"]})
+                        log.append({**audio, "volume": vol, "job_id": job["job_id"], "channel": ch["slug"]})
                         write_json(AUDIO_LOG, log[-200:])
                         return r
                     except Exception as exc:  # fall back to the version with our own BGM

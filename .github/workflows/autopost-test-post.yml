@@ -6,7 +6,7 @@ name: Autopost - test post to one channel
 on:
   push:
     branches: ["autopost-test/**"]
-    paths: ["autopost/test/caption.txt", "autopost/test/check_youtube.txt", "autopost/test/check_elevenlabs.txt", "autopost/test/check_voice.txt", "autopost/test/check_voices.txt", "autopost/test/check_ig.txt", "autopost/test/check_audio.txt"]
+    paths: ["autopost/test/caption.txt", "autopost/test/check_youtube.txt", "autopost/test/check_elevenlabs.txt", "autopost/test/check_voice.txt", "autopost/test/check_voices.txt", "autopost/test/check_ig.txt", "autopost/test/check_audio.txt", "autopost/test/check_trend.txt"]
 
 permissions:
   contents: write
@@ -86,7 +86,21 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
         run: pip install -q boto3 && python autopost/tools/test_audio.py kathavu-en autopost/test/audio_test.mp4
-      - name: Post test reel
+      - name: Trending song mix preview (dry run, posts nothing)
+        if: hashFiles('autopost/test/check_trend.txt') != ''
+        env:
+          KATHAVU_META_TOKEN: ${{ secrets.KATHAVU_META_TOKEN }}
+          UVP_META_TOKEN: ${{ secrets.UVP_META_TOKEN }}
+          KATHAVU_IG_USER_ID: ${{ secrets.KATHAVU_IG_USER_ID }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          python autopost/tools/trend_preview.py kathavu-en "$(cat autopost/test/check_trend.txt)"
+          git config user.name "autopost-bot"; git config user.email "actions@github.com"
+          git add -f autopost/test/trend_preview.* && git commit -qm "trend preview [automated]" && git push -q origin "HEAD:$GITHUB_REF_NAME"
         if: hashFiles('autopost/test/caption.txt') != ''
         env:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
