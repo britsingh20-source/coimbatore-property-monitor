@@ -34,6 +34,8 @@
   "2026-12-13": {
     "ungal-veetu-pillai 07:00": "empty-queue",
     "ungal-veetu-pillai 11:00": "empty-queue",
-    "12:30": "20261211-04"
+    "12:30": "20261211-04",
+    "ungal-veetu-pillai 20:00": "empty-queue",
+    "19:00": "20261211-05"
   }
 }
