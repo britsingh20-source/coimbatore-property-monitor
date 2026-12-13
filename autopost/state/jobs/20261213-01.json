@@ -1,61 +1,63 @@
 {
+ "channel": "kathavu-en",
+ "caption": "🏡 5.5 Cent Corner Plot in Saravanampatti, Coimbatore — would you visit this property?\n\nCorner plot la sontha veedu katta ready ah? 🎯\n\n📍 Saravanampatti, Coimbatore (about 1 km from Saravanampatti junction)\n🏠 Residential corner plot\n📐 5.5 cents\n🧭 North-West facing\n\n📞 Site visit: 7708781135\n\n#CoimbatoreProperty #SaravanampattiProperty #CoimbatoreRealEstate",
+ "yt_title": "5.5 Cent Corner Plot | Saravanampatti Coimbatore #Shorts",
+ "yt_description": "Residential corner plot in Saravanampatti, Coimbatore.\n5.5 cents • North-West facing corner plot\nAbout 1 km from Saravanampatti junction\n\nSite visit / details: 7708781135\n\n#Shorts #Coimbatore #Saravanampatti #PlotForSale #CornerPlot",
+ "hook": {
+  "type": "aspiration-question",
+  "angle": "corner-plot-dream",
+  "format": "who-wouldnt-want-question"
+ },
+ "property": {
+  "location": "Saravanampatti, Coimbatore (~1 km from Saravanampatti junction)",
+  "bhk": "",
+  "type": "Residential Plot",
+  "land": "5.5 cent",
+  "facing": "North-West",
+  "price": "",
+  "source": "https://www.youtube.com/watch?v=jEvyHXU9JTM"
+ },
+ "batch": "20261213",
+ "voice_text": "Sontha corner plot la veedu katta aasai irukka? Saravanampatti la oru super chance! Location enna na... Saravanampatti junction la irundhu just one kilometer dhoorathula irukku. Innoru vishayam... Five and half cents land, north west facing corner plot. Family veedu katta romba nalla size. Price, site visit details ku seven seven zero eight, seven eight one, one three five ku call pannunga. Seekiram call pannunga!",
+ "turns": [
+  {
+   "at_text": "Location enna na",
+   "text": "SARAVANAMPATTI • 1 KM FROM JUNCTION"
+  },
+  {
+   "at_text": "Innoru vishayam",
+   "text": "5.5 CENT • NW CORNER PLOT"
+  }
+ ],
+ "music_index": 26,
+ "job_id": "20261213-01",
+ "status": "approved",
+ "rendered_revision": 2,
+ "rendered_at": "2026-12-13T07:43:34+05:30",
+ "branch": "autopost/20261213",
+ "r2_clip": "autopost/20261213-01/clip.mp4",
+ "r2_final": "autopost/20261213-01/final-r2.mp4",
+ "r2_final_nobgm": "autopost/20261213-01/final-r2-nobgm.mp4",
+ "r2_story": null,
+ "render": {
   "channel": "kathavu-en",
-  "caption": "🏡 5.5 Cent Corner Plot in Saravanampatti, Coimbatore — would you visit this property?\n\nCorner plot la sontha veedu katta ready ah? 🎯\n\n📍 Saravanampatti, Coimbatore (about 1 km from Saravanampatti junction)\n🏠 Residential corner plot\n📐 5.5 cents\n🧭 North-West facing\n\n📞 Site visit: 7708781135\n\n#CoimbatoreProperty #SaravanampattiProperty #CoimbatoreRealEstate",
-  "yt_title": "5.5 Cent Corner Plot | Saravanampatti Coimbatore #Shorts",
-  "yt_description": "Residential corner plot in Saravanampatti, Coimbatore.\n5.5 cents • North-West facing corner plot\nAbout 1 km from Saravanampatti junction\n\nSite visit / details: 7708781135\n\n#Shorts #Coimbatore #Saravanampatti #PlotForSale #CornerPlot",
-  "hook": {
-    "type": "aspiration-question",
-    "angle": "corner-plot-dream",
-    "format": "who-wouldnt-want-question"
-  },
-  "property": {
-    "location": "Saravanampatti, Coimbatore (~1 km from Saravanampatti junction)",
-    "bhk": "",
-    "type": "Residential Plot",
-    "land": "5.5 cent",
-    "facing": "North-West",
-    "price": "",
-    "source": "https://www.youtube.com/watch?v=jEvyHXU9JTM"
-  },
-  "batch": "20261213",
-  "voice_text": "Sontha corner plot la veedu katta aasai irukka? Saravanampatti la oru super chance! Location enna na... Saravanampatti junction la irundhu just one kilometer dhoorathula irukku. Innoru vishayam... Five and half cents land, north west facing corner plot. Family veedu katta romba nalla size. Price, site visit details ku seven seven zero eight, seven eight one, one three five ku call pannunga. Seekiram call pannunga!",
+  "slow_factor": 2.574,
+  "voice_seconds": 24.96,
+  "video_seconds": 25.81,
   "turns": [
-    {
-      "at_text": "Location enna na",
-      "text": "SARAVANAMPATTI • 1 KM FROM JUNCTION"
-    },
-    {
-      "at_text": "Innoru vishayam",
-      "text": "5.5 CENT • NW CORNER PLOT"
-    }
+   {
+    "t": 5.69,
+    "text": "SARAVANAMPATTI • 1 KM FROM JUNCTION"
+   },
+   {
+    "t": 10.77,
+    "text": "5.5 CENT • NW CORNER PLOT"
+   }
   ],
-  "music_index": 26,
-  "job_id": "20261213-01",
-  "status": "preview_ready",
-  "rendered_revision": 2,
-  "rendered_at": "2026-12-13T07:43:34+05:30",
-  "branch": "autopost/20261213",
-  "r2_clip": "autopost/20261213-01/clip.mp4",
-  "r2_final": "autopost/20261213-01/final-r2.mp4",
-  "r2_final_nobgm": "autopost/20261213-01/final-r2-nobgm.mp4",
-  "r2_story": null,
-  "render": {
-    "channel": "kathavu-en",
-    "slow_factor": 2.574,
-    "voice_seconds": 24.96,
-    "video_seconds": 25.81,
-    "turns": [
-      {
-        "t": 5.69,
-        "text": "SARAVANAMPATTI • 1 KM FROM JUNCTION"
-      },
-      {
-        "t": 10.77,
-        "text": "5.5 CENT • NW CORNER PLOT"
-      }
-    ],
-    "nobgm_file": "final-nobgm.mp4"
-  },
-  "error": null,
-  "created_at": "2026-12-13T07:31:33+05:30"
+  "nobgm_file": "final-nobgm.mp4"
+ },
+ "error": null,
+ "created_at": "2026-12-13T07:31:33+05:30",
+ "approved_at": "2026-12-13T02:30:41Z",
+ "approved_revision": 2
 }
