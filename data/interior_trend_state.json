@@ -183,7 +183,8 @@
     "dMnUTxoUTts",
     "MjviHZGhDKQ",
     "Q7tDkEpC-Z4",
-    "OtKSr9cIG5U"
+    "OtKSr9cIG5U",
+    "utpFGwSMSVY"
   ],
   "history": [
     {
@@ -1105,6 +1106,11 @@
       "video_id": "OtKSr9cIG5U",
       "creator": "Interior Coach",
       "url": "https://www.youtube.com/watch?v=OtKSr9cIG5U"
+    },
+    {
+      "video_id": "utpFGwSMSVY",
+      "creator": "Stayincbe",
+      "url": "https://www.youtube.com/shorts/utpFGwSMSVY"
     }
   ],
   "night_channel_cursor": 1
