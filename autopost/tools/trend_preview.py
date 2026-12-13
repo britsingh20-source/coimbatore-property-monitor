@@ -26,7 +26,7 @@ def main() -> None:
     report = {"job": job_id, "candidates": [{k: c[k] for k in ("title", "artist", "query")} for c in pool[:12]]}
     t = trending.choose(channel(cfg, slug), acfg, set(), out_dir)
     if t:
-        vol = trending.volume_for(t["lufs"], float(acfg.get("gap_db", 20)))
+        vol = trending.volume_for(t["lufs"], float(acfg.get("gap_db", 20)), int(acfg.get("max_volume", 100)))
         trending.mix_preview(nobgm, t["file"], vol, out_dir / "trend_preview.mp4")
         report["picked"] = {"title": t["title"], "artist": t["artist"], "lufs": t["lufs"], "volume": vol,
                             "voice_lufs": round(trending.loudness(nobgm), 1),

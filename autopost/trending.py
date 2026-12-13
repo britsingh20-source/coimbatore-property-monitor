@@ -73,10 +73,11 @@ def loudness(path: Path) -> float:
     return float(json.loads(m.group(0))["input_i"])
 
 
-def volume_for(song_lufs: float, gap_db: float) -> int:
-    """Instagram audio_volume (1-100, linear %) that puts the song gap_db under the voice."""
+def volume_for(song_lufs: float, gap_db: float, max_volume: int = 100) -> int:
+    """Instagram audio_volume (1-100, treated as linear %) that puts the song gap_db under the voice.
+    Instagram does not document its scale, and 12 already sounded too loud to Bright, so max_volume caps it."""
     gain_db = (VOICE_LUFS - gap_db) - song_lufs
-    return max(1, min(100, round(100 * 10 ** (gain_db / 20))))
+    return max(1, min(int(max_volume), round(100 * 10 ** (gain_db / 20))))
 
 
 def choose(ch: dict, acfg: dict, exclude: set[str], work: Path, keep: dict | None = None) -> dict | None:

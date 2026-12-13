@@ -169,9 +169,10 @@
   ],
   "trending_audio": {
     "enabled": true,
-    "volume": 8,
+    "volume": 6,
     "pick_at_render": true,
-    "gap_db": 20,
+    "gap_db": 24,
+    "max_volume": 6,
     "instrumental_only": true,
     "queries": [
       "tamil instrumental",
@@ -182,6 +183,6 @@
     "top_n": 10,
     "no_repeat": 12,
     "max_seconds": 400,
-    "_note": "Instagram Audio API: licensed trending song, chosen at RENDER time (trending.py): instrumentals only, loudness measured, audio_volume set so the song sits gap_db (20 dB) under the voice, and preview.mp4 carries that exact mix. post.py attaches the same audio_id + volume. volume (8) is only the fallback when no song was picked at render. Per job: trending_volume, trending_gap_db, trending_reroll, trending_off. Reel uses the no-BGM render; Story/YouTube keep our BGM (Bright 2026-12-13: trending song was too loud over the voice)."
+    "_note": "Instagram Audio API: licensed trending song, chosen at RENDER time (trending.py): instrumentals only, loudness measured, audio_volume set so the song sits gap_db (24 dB) under the voice, capped at max_volume 6 (12 was too loud on Instagram), and preview.mp4 carries that exact mix. post.py attaches the same audio_id + volume. volume (6) is only the fallback when no song was picked at render. Per job: trending_volume, trending_gap_db, trending_reroll, trending_off. Reel uses the no-BGM render; Story/YouTube keep our BGM (Bright 2026-12-13: trending song was too loud over the voice)."
   }
 }

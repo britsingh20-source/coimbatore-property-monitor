@@ -36,7 +36,7 @@ def pick_trending(job: dict, state: dict, ch: dict, acfg: dict, taken: set, nobg
             print(f"{job['job_id']}: no usable trending song; Reel will use our BGM", file=sys.stderr)
             return None
         gap = float(job.get("trending_gap_db", acfg.get("gap_db", 20)))
-        vol = int(job["trending_volume"]) if job.get("trending_volume") else trending.volume_for(t["lufs"], gap)
+        vol = int(job["trending_volume"]) if job.get("trending_volume") else trending.volume_for(t["lufs"], gap, int(acfg.get("max_volume", 100)))
         trending.mix_preview(nobgm, t["file"], vol, folder / "preview.mp4")
         t["file"].unlink()
         taken.add(t["audio_id"])

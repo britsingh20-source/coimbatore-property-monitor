@@ -173,9 +173,25 @@ def publish(cfg: dict, job: dict, only: list | None = None) -> dict:
         def ig_reel():
             if acfg.get("enabled") and job.get("r2_final_nobgm") and not job.get("trending_off"):
                 chosen = job.get("trending_audio")  # picked at render time; Bright heard it in the preview
-                audio = ({k: chosen.get(k) for k in ("audio_id", "title", "artist", "query")} if chosen
-                         else pick_trending_audio(ch, acfg))
-                vol = int(chosen["volume"]) if chosen else acfg.get("volume", 12)
+                vol = int(chosen["volume"]) if chosen else acfg.get("volume", 6)
+                audio = {k: chosen.get(k) for k in ("audio_id", "title", "artist", "query")} if chosen else None
+                if not audio:  # rendered before 2026-12-13: pick now, instrumental only, level measured
+                    try:
+                        import shutil
+                        import subprocess
+                        import trending
+                        if not shutil.which("ffmpeg"):  # only needed for the measurement; not on the runner by default
+                            subprocess.run("sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg", shell=True,
+                                           check=True, capture_output=True, timeout=300)
+                        used = {u.get("audio_id") for u in read_json(AUDIO_LOG, [])[-int(acfg.get("no_repeat", 12)):]}
+                        t = trending.choose(ch, acfg, used, Path(td))
+                        if t:
+                            vol = trending.volume_for(t["lufs"], float(acfg.get("gap_db", 20)), int(acfg.get("max_volume", 100)))
+                            audio = {k: t[k] for k in ("audio_id", "title", "artist", "query")}
+                    except Exception as exc:
+                        print("measured trending pick failed:", exc, file=sys.stderr)
+                if not audio:
+                    audio = pick_trending_audio(ch, acfg)
                 if audio:
                     nb_url = s3.generate_presigned_url("get_object", Params={"Bucket": bucket, "Key": job["r2_final_nobgm"]},
                                                        ExpiresIn=6 * 3600)
