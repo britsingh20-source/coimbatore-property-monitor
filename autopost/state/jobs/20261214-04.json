@@ -1,62 +1,64 @@
 {
+ "channel": "kathavu-en",
+ "caption": "🏠 ₹25 Lakhs/cent 5 Cent DTCP Plot in Villankurichi, Coimbatore — would you visit this property?\n\nSontha veedu kanavukku first step, oru nalla plot thaan! 🌳\n\n📍 Villankurichi Sri Garden, near Orchids International School, Saravanampatti\n🏠 Residential plot\n📐 5 cents • 40 ft frontage x 56 ft length\n🛣️ 23 ft road\n🧭 East facing\n✅ DTCP approved\n🏦 Bank loan available\n💰 ₹25 Lakhs per cent\n\n👉 Follow for daily Coimbatore homes & plots\n📞 Site visit: 7708781135\n\n#CoimbatoreProperty #VillankurichiProperty #CoimbatoreRealEstate",
+ "yt_title": "5 Cent DTCP Plot East Facing | Villankurichi Coimbatore #Shorts",
+ "yt_description": "5 cent residential plot for sale in Villankurichi Sri Garden, Coimbatore, near Orchids International School, Saravanampatti.\nEast facing • DTCP approved • 40 ft frontage x 56 ft length • 23 ft road\nBank loan available\nPrice: ₹25 Lakhs per cent\n\nSite visit / details: 7708781135\nFollow for daily Coimbatore homes and plots.\n\n#Shorts #Coimbatore #Villankurichi #PlotForSale #DTCPApproved",
+ "hook": {
+  "type": "dream-home-first-step",
+  "angle": "build-your-own-home-plot",
+  "format": "aspirational-statement"
+ },
+ "property": {
+  "location": "Villankurichi Sri Garden (near Orchids International School, Saravanampatti), Coimbatore",
+  "type": "Residential Plot",
+  "land": "5 cents (40 x 56 ft)",
+  "facing": "East",
+  "approval": "DTCP",
+  "price": "25 Lakhs per cent",
+  "source": "https://www.youtube.com/watch?v=UVCk1YZUWBo"
+ },
+ "batch": "20261214",
+ "voice_text": "Sontha veedu kanavukku first step, oru nalla plot thaan! Saravanampatti side la semma chance. Romba mukkiyam... Villankurichi Sri Garden la, Orchids International School pakkathula. Adutha highlight... Anju cent, east facing, DTCP approved. Forty by fifty six, twenty three feet road, bank loan kidaikkum. Nalla plots miss aagaama irukka, page-a follow pannunga. Cent ku twenty five lakhs. Seven seven zero eight, seven eight one, one three five ku call pannunga.",
+ "turns": [
+  {
+   "at_text": "Romba mukkiyam",
+   "text": "VILLANKURICHI • SRI GARDEN"
+  },
+  {
+   "at_text": "Adutha highlight",
+   "text": "5 CENT • EAST • DTCP"
+  }
+ ],
+ "music_index": 30,
+ "job_id": "20261214-04",
+ "status": "approved",
+ "rendered_revision": 3,
+ "rendered_at": "2026-12-15T00:07:26+05:30",
+ "branch": "autopost/20261214",
+ "r2_clip": "autopost/20261214-04/clip.mp4",
+ "r2_final": "autopost/20261214-04/final-r3.mp4",
+ "r2_final_nobgm": "autopost/20261214-04/final-r3-nobgm.mp4",
+ "r2_story": null,
+ "render": {
   "channel": "kathavu-en",
-  "caption": "🏠 ₹25 Lakhs/cent 5 Cent DTCP Plot in Villankurichi, Coimbatore — would you visit this property?\n\nSontha veedu kanavukku first step, oru nalla plot thaan! 🌳\n\n📍 Villankurichi Sri Garden, near Orchids International School, Saravanampatti\n🏠 Residential plot\n📐 5 cents • 40 ft frontage x 56 ft length\n🛣️ 23 ft road\n🧭 East facing\n✅ DTCP approved\n🏦 Bank loan available\n💰 ₹25 Lakhs per cent\n\n👉 Follow for daily Coimbatore homes & plots\n📞 Site visit: 7708781135\n\n#CoimbatoreProperty #VillankurichiProperty #CoimbatoreRealEstate",
-  "yt_title": "5 Cent DTCP Plot East Facing | Villankurichi Coimbatore #Shorts",
-  "yt_description": "5 cent residential plot for sale in Villankurichi Sri Garden, Coimbatore, near Orchids International School, Saravanampatti.\nEast facing • DTCP approved • 40 ft frontage x 56 ft length • 23 ft road\nBank loan available\nPrice: ₹25 Lakhs per cent\n\nSite visit / details: 7708781135\nFollow for daily Coimbatore homes and plots.\n\n#Shorts #Coimbatore #Villankurichi #PlotForSale #DTCPApproved",
-  "hook": {
-    "type": "dream-home-first-step",
-    "angle": "build-your-own-home-plot",
-    "format": "aspirational-statement"
-  },
-  "property": {
-    "location": "Villankurichi Sri Garden (near Orchids International School, Saravanampatti), Coimbatore",
-    "type": "Residential Plot",
-    "land": "5 cents (40 x 56 ft)",
-    "facing": "East",
-    "approval": "DTCP",
-    "price": "25 Lakhs per cent",
-    "source": "https://www.youtube.com/watch?v=UVCk1YZUWBo"
-  },
-  "batch": "20261214",
-  "voice_text": "Sontha veedu kanavukku first step, oru nalla plot thaan! Saravanampatti side la semma chance. Romba mukkiyam... Villankurichi Sri Garden la, Orchids International School pakkathula. Adutha highlight... Anju cent, east facing, DTCP approved. Forty by fifty six, twenty three feet road, bank loan kidaikkum. Nalla plots miss aagaama irukka, page-a follow pannunga. Cent ku twenty five lakhs. Seven seven zero eight, seven eight one, one three five ku call pannunga.",
+  "slow_factor": 2.829,
+  "voice_seconds": 27.44,
+  "video_seconds": 28.29,
   "turns": [
-    {
-      "at_text": "Romba mukkiyam",
-      "text": "VILLANKURICHI • SRI GARDEN"
-    },
-    {
-      "at_text": "Adutha highlight",
-      "text": "5 CENT • EAST • DTCP"
-    }
+   {
+    "t": 6.33,
+    "text": "VILLANKURICHI • SRI GARDEN"
+   },
+   {
+    "t": 11.17,
+    "text": "5 CENT • EAST • DTCP"
+   }
   ],
-  "music_index": 30,
-  "job_id": "20261214-04",
-  "status": "preview_ready",
-  "rendered_revision": 3,
-  "rendered_at": "2026-12-15T00:07:26+05:30",
-  "branch": "autopost/20261214",
-  "r2_clip": "autopost/20261214-04/clip.mp4",
-  "r2_final": "autopost/20261214-04/final-r3.mp4",
-  "r2_final_nobgm": "autopost/20261214-04/final-r3-nobgm.mp4",
-  "r2_story": null,
-  "render": {
-    "channel": "kathavu-en",
-    "slow_factor": 2.829,
-    "voice_seconds": 27.44,
-    "video_seconds": 28.29,
-    "turns": [
-      {
-        "t": 6.33,
-        "text": "VILLANKURICHI • SRI GARDEN"
-      },
-      {
-        "t": 11.17,
-        "text": "5 CENT • EAST • DTCP"
-      }
-    ],
-    "nobgm_file": "final-nobgm.mp4"
-  },
-  "trending_audio": null,
-  "error": null,
-  "created_at": "2026-12-14T23:47:15+05:30"
+  "nobgm_file": "final-nobgm.mp4"
+ },
+ "trending_audio": null,
+ "error": null,
+ "created_at": "2026-12-14T23:47:15+05:30",
+ "approved_at": "2026-12-14T18:43:12Z",
+ "approved_revision": 3
 }
