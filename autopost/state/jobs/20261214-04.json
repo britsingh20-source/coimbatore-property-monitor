@@ -32,25 +32,25 @@
   "music_index": 30,
   "job_id": "20261214-04",
   "status": "preview_ready",
-  "rendered_revision": 2,
-  "rendered_at": "2026-12-14T23:54:58+05:30",
+  "rendered_revision": 3,
+  "rendered_at": "2026-12-15T00:07:26+05:30",
   "branch": "autopost/20261214",
   "r2_clip": "autopost/20261214-04/clip.mp4",
-  "r2_final": "autopost/20261214-04/final-r2.mp4",
-  "r2_final_nobgm": "autopost/20261214-04/final-r2-nobgm.mp4",
+  "r2_final": "autopost/20261214-04/final-r3.mp4",
+  "r2_final_nobgm": "autopost/20261214-04/final-r3-nobgm.mp4",
   "r2_story": null,
   "render": {
     "channel": "kathavu-en",
-    "slow_factor": 2.837,
-    "voice_seconds": 27.6,
-    "video_seconds": 28.45,
+    "slow_factor": 2.829,
+    "voice_seconds": 27.44,
+    "video_seconds": 28.29,
     "turns": [
       {
         "t": 6.33,
         "text": "VILLANKURICHI • SRI GARDEN"
       },
       {
-        "t": 11.21,
+        "t": 11.17,
         "text": "5 CENT • EAST • DTCP"
       }
     ],
