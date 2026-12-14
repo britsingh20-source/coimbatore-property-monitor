@@ -19,7 +19,7 @@
     "source": "https://www.youtube.com/watch?v=f43MR6IDE0o"
   },
   "batch": "20261214",
-  "voice_text": "Joint family ellarum onna irukka, anju bedroom ulla periya sontha veedu venumaa? Enga irukku theriyuma... Coimbatore Vadavalli la, corporation limit kulla irukku. Veetukulla poalaam... Four thousand four hundred square feet built-up, east facing veedu. Five point seven cent land, forty by sixty two. Twenty by twenty car parking, DTCP approved, bank loan facility irukku. Price two crore ninety five lakhs, negotiable. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
+  "voice_text": "Joint family ellarum onna santhoshama irukka, anju bedroom ulla periya sontha veedu venumaa? Enga irukku theriyuma... Coimbatore city la, Vadavalli area la, corporation limit kulla thaan irukku. Veetukulla poalaam... Four thousand four hundred square feet built-up, east facing veedu. Five point seven cent land, forty by sixty two. Twenty by twenty car parking, DTCP approved, bank loan kidaikkum. Price two crore ninety five lakhs, negotiable. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
   "turns": [
     {
       "at_text": "Enga irukku theriyuma",
@@ -33,25 +33,25 @@
   "music_index": 27,
   "job_id": "20261214-01",
   "status": "preview_ready",
-  "rendered_revision": 1,
-  "rendered_at": "2026-12-14T07:58:06+05:30",
+  "rendered_revision": 2,
+  "rendered_at": "2026-12-14T08:12:42+05:30",
   "branch": "autopost/20261214",
   "r2_clip": "autopost/20261214-01/clip.mp4",
-  "r2_final": "autopost/20261214-01/final-r1.mp4",
-  "r2_final_nobgm": "autopost/20261214-01/final-r1-nobgm.mp4",
+  "r2_final": "autopost/20261214-01/final-r2.mp4",
+  "r2_final_nobgm": "autopost/20261214-01/final-r2-nobgm.mp4",
   "r2_story": null,
   "render": {
     "channel": "veeducbe7",
-    "slow_factor": 3.101,
-    "voice_seconds": 30.24,
-    "video_seconds": 31.09,
+    "slow_factor": 3.236,
+    "voice_seconds": 31.6,
+    "video_seconds": 32.45,
     "turns": [
       {
-        "t": 5.37,
+        "t": 6.29,
         "text": "VADAVALLI • CORPORATION LIMIT"
       },
       {
-        "t": 9.65,
+        "t": 11.89,
         "text": "5 BHK • 4400 SQFT • DTCP"
       }
     ],
