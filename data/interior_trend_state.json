@@ -185,7 +185,8 @@
     "Q7tDkEpC-Z4",
     "OtKSr9cIG5U",
     "utpFGwSMSVY",
-    "2ZsRDosSlvU"
+    "2ZsRDosSlvU",
+    "EWWsalXbMLI"
   ],
   "history": [
     {
@@ -1117,6 +1118,11 @@
       "video_id": "2ZsRDosSlvU",
       "creator": "Ground Zero Realtors",
       "url": "https://www.youtube.com/shorts/2ZsRDosSlvU"
+    },
+    {
+      "video_id": "EWWsalXbMLI",
+      "creator": "Ridhi Khosla Jalan",
+      "url": "https://www.youtube.com/watch?v=EWWsalXbMLI"
     }
   ],
   "night_channel_cursor": 1
