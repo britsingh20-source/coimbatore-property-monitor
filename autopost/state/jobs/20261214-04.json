@@ -18,7 +18,7 @@
     "source": "https://www.youtube.com/watch?v=UVCk1YZUWBo"
   },
   "batch": "20261214",
-  "voice_text": "Sontha veedu kanavukku first step, oru nalla plot thaan! Saravanampatti side la semma chance. Romba mukkiyam... Villankurichi Sri Garden la, Orchids school pakkathula. Adutha highlight... Anju cent, east facing, DTCP approved. Forty by fifty six, twenty three feet road, bank loan kidaikkum. Nalla plots miss aagaama irukka, page-a follow pannunga. Cent ku twenty five lakhs. Seven seven zero eight, seven eight one, one three five ku call pannunga.",
+  "voice_text": "Sontha veedu kanavukku first step, oru nalla plot thaan! Saravanampatti side la semma chance. Romba mukkiyam... Villankurichi Sri Garden la, Orchids International School pakkathula. Adutha highlight... Anju cent, east facing, DTCP approved. Forty by fifty six, twenty three feet road, bank loan kidaikkum. Nalla plots miss aagaama irukka, page-a follow pannunga. Cent ku twenty five lakhs. Seven seven zero eight, seven eight one, one three five ku call pannunga.",
   "turns": [
     {
       "at_text": "Romba mukkiyam",
@@ -32,25 +32,25 @@
   "music_index": 30,
   "job_id": "20261214-04",
   "status": "preview_ready",
-  "rendered_revision": 1,
-  "rendered_at": "2026-12-14T23:47:15+05:30",
+  "rendered_revision": 2,
+  "rendered_at": "2026-12-14T23:54:58+05:30",
   "branch": "autopost/20261214",
   "r2_clip": "autopost/20261214-04/clip.mp4",
-  "r2_final": "autopost/20261214-04/final-r1.mp4",
-  "r2_final_nobgm": "autopost/20261214-04/final-r1-nobgm.mp4",
+  "r2_final": "autopost/20261214-04/final-r2.mp4",
+  "r2_final_nobgm": "autopost/20261214-04/final-r2-nobgm.mp4",
   "r2_story": null,
   "render": {
     "channel": "kathavu-en",
-    "slow_factor": 2.79,
-    "voice_seconds": 27.12,
-    "video_seconds": 27.97,
+    "slow_factor": 2.837,
+    "voice_seconds": 27.6,
+    "video_seconds": 28.45,
     "turns": [
       {
         "t": 6.33,
         "text": "VILLANKURICHI • SRI GARDEN"
       },
       {
-        "t": 10.65,
+        "t": 11.21,
         "text": "5 CENT • EAST • DTCP"
       }
     ],
