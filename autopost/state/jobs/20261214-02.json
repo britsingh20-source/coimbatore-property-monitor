@@ -1,71 +1,73 @@
 {
+ "channel": "veedu-vaanga",
+ "caption": "🏠 ₹1.05 Crore 3BHK Independent House in Thudiyalur, Coimbatore — would you visit this property?\n\nNorth facing sontha veedu, kaathu velicham nalla varum! 🏡\n\n📍 Thoppampatti, Thudiyalur, Coimbatore\n🏠 3BHK Independent House\n📐 2000 sqft land\n🧭 North facing\n🚗 Covered car parking\n💰 ₹1.05 Crore\n\n📞 Site visit: 9629627467\n\n#CoimbatoreProperty #ThudiyalurProperty #CoimbatoreRealEstate",
+ "yt_title": "3BHK North Facing House ₹1.05 Cr | Thudiyalur Coimbatore #Shorts",
+ "yt_description": "3BHK independent house in Thoppampatti, near Thudiyalur, Coimbatore.\n2000 sqft land • North facing • Covered car parking\nPrice: ₹1.05 Crore\n\nSite visit / details: 9629627467\n\n#Shorts #Coimbatore #Thudiyalur #HouseForSale #IndependentHouse",
+ "hook": {
+  "type": "vastu-light",
+  "angle": "north-facing-airy-home",
+  "format": "feature-want-question"
+ },
+ "property": {
+  "location": "Thoppampatti, Thudiyalur, Coimbatore",
+  "bhk": "3",
+  "type": "Independent House",
+  "land": "2000 sqft",
+  "facing": "North",
+  "price": "1.05 Crore",
+  "source": "https://www.youtube.com/watch?v=mywqpogQyH0"
+ },
+ "batch": "20261214",
+ "voice_text": "North facing vaasal, kaathu velicham nalla varra, sontha moonu BHK thani veedu venumaa? Konjam kavaninga... Coimbatore, Thudiyalur pakkathula, Thoppampatti la thaan intha veedu irukku. Inside tour paakalaam... Rendu thousand square feet land, moonu bedroom, covered car parking, North facing. Family ku romba comfortable aana veedu. Price one crore five lakhs. Site visit ku nine six two nine, six two seven, four six seven ku call pannunga.",
+ "turns": [
+  {
+   "at_text": "Konjam kavaninga",
+   "text": "THOPPAMPATTI • THUDIYALUR"
+  },
+  {
+   "at_text": "Inside tour paakalaam",
+   "text": "3 BHK • 2000 SQFT LAND"
+  }
+ ],
+ "music_index": 28,
+ "job_id": "20261214-02",
+ "status": "approved",
+ "rendered_revision": 1,
+ "rendered_at": "2026-12-14T21:40:03+05:30",
+ "branch": "autopost/20261214",
+ "r2_clip": "autopost/20261214-02/clip.mp4",
+ "r2_final": "autopost/20261214-02/final-r1.mp4",
+ "r2_final_nobgm": "autopost/20261214-02/final-r1-nobgm.mp4",
+ "r2_story": null,
+ "render": {
   "channel": "veedu-vaanga",
-  "caption": "🏠 ₹1.05 Crore 3BHK Independent House in Thudiyalur, Coimbatore — would you visit this property?\n\nNorth facing sontha veedu, kaathu velicham nalla varum! 🏡\n\n📍 Thoppampatti, Thudiyalur, Coimbatore\n🏠 3BHK Independent House\n📐 2000 sqft land\n🧭 North facing\n🚗 Covered car parking\n💰 ₹1.05 Crore\n\n📞 Site visit: 9629627467\n\n#CoimbatoreProperty #ThudiyalurProperty #CoimbatoreRealEstate",
-  "yt_title": "3BHK North Facing House ₹1.05 Cr | Thudiyalur Coimbatore #Shorts",
-  "yt_description": "3BHK independent house in Thoppampatti, near Thudiyalur, Coimbatore.\n2000 sqft land • North facing • Covered car parking\nPrice: ₹1.05 Crore\n\nSite visit / details: 9629627467\n\n#Shorts #Coimbatore #Thudiyalur #HouseForSale #IndependentHouse",
-  "hook": {
-    "type": "vastu-light",
-    "angle": "north-facing-airy-home",
-    "format": "feature-want-question"
-  },
-  "property": {
-    "location": "Thoppampatti, Thudiyalur, Coimbatore",
-    "bhk": "3",
-    "type": "Independent House",
-    "land": "2000 sqft",
-    "facing": "North",
-    "price": "1.05 Crore",
-    "source": "https://www.youtube.com/watch?v=mywqpogQyH0"
-  },
-  "batch": "20261214",
-  "voice_text": "North facing vaasal, kaathu velicham nalla varra, sontha moonu BHK thani veedu venumaa? Konjam kavaninga... Coimbatore, Thudiyalur pakkathula, Thoppampatti la thaan intha veedu irukku. Inside tour paakalaam... Rendu thousand square feet land, moonu bedroom, covered car parking, North facing. Family ku romba comfortable aana veedu. Price one crore five lakhs. Site visit ku nine six two nine, six two seven, four six seven ku call pannunga.",
+  "slow_factor": 2.71,
+  "voice_seconds": 26.32,
+  "video_seconds": 27.17,
   "turns": [
-    {
-      "at_text": "Konjam kavaninga",
-      "text": "THOPPAMPATTI • THUDIYALUR"
-    },
-    {
-      "at_text": "Inside tour paakalaam",
-      "text": "3 BHK • 2000 SQFT LAND"
-    }
+   {
+    "t": 6.25,
+    "text": "THOPPAMPATTI • THUDIYALUR"
+   },
+   {
+    "t": 11.09,
+    "text": "3 BHK • 2000 SQFT LAND"
+   }
   ],
-  "music_index": 28,
-  "job_id": "20261214-02",
-  "status": "preview_ready",
-  "rendered_revision": 1,
-  "rendered_at": "2026-12-14T21:40:03+05:30",
-  "branch": "autopost/20261214",
-  "r2_clip": "autopost/20261214-02/clip.mp4",
-  "r2_final": "autopost/20261214-02/final-r1.mp4",
-  "r2_final_nobgm": "autopost/20261214-02/final-r1-nobgm.mp4",
-  "r2_story": null,
-  "render": {
-    "channel": "veedu-vaanga",
-    "slow_factor": 2.71,
-    "voice_seconds": 26.32,
-    "video_seconds": 27.17,
-    "turns": [
-      {
-        "t": 6.25,
-        "text": "THOPPAMPATTI • THUDIYALUR"
-      },
-      {
-        "t": 11.09,
-        "text": "3 BHK • 2000 SQFT LAND"
-      }
-    ],
-    "nobgm_file": "final-nobgm.mp4"
-  },
-  "trending_audio": {
-    "audio_id": "976299230340697",
-    "title": "Someday (Instrumental)",
-    "artist": "Cy Curnin",
-    "query": "instrumental",
-    "lufs": -13.9,
-    "mode": "baked",
-    "music_lufs": -18.0,
-    "volume": 1
-  },
-  "error": null,
-  "created_at": "2026-12-14T21:40:03+05:30"
+  "nobgm_file": "final-nobgm.mp4"
+ },
+ "trending_audio": {
+  "audio_id": "976299230340697",
+  "title": "Someday (Instrumental)",
+  "artist": "Cy Curnin",
+  "query": "instrumental",
+  "lufs": -13.9,
+  "mode": "baked",
+  "music_lufs": -18.0,
+  "volume": 1
+ },
+ "error": null,
+ "created_at": "2026-12-14T21:40:03+05:30",
+ "approved_at": "2026-12-14T16:11:41Z",
+ "approved_revision": 1
 }
