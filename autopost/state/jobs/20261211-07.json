@@ -31,13 +31,13 @@
   ],
   "music_index": 21,
   "job_id": "20261211-07",
-  "status": "approved",
+  "status": "posted",
   "rendered_revision": 1,
   "rendered_at": "2026-12-11T15:00:01+05:30",
   "branch": "autopost/20261211",
   "r2_clip": "autopost/20261211-07/clip.mp4",
   "r2_final": "autopost/20261211-07/final-r1.mp4",
-  "r2_final_nobgm": "autopost/20261211-07/final-r1-nobgm.mp4",
+  "r2_final_nobgm": "autopost/20261211-07/final-r1-baked.mp4",
   "render": {
     "channel": "smartbuycart7",
     "slow_factor": 2.782,
@@ -58,5 +58,27 @@
   "error": null,
   "created_at": "2026-12-11T15:00:01+05:30",
   "approved_at": "2026-12-12T01:57:23Z",
-  "approved_revision": 1
+  "approved_revision": 1,
+  "posted_at": "2026-12-14T21:45:12+05:30",
+  "slot": "2026-12-14 21:00",
+  "post_results": {
+    "instagram": {
+      "media_id": "17982327935929262",
+      "url": "https://www.instagram.com/reel/Dg723ymhMQH/",
+      "audio": {
+        "audio_id": "302055452405923",
+        "title": "Me Gusta (Instrumental)",
+        "artist": "Giulio Cercato",
+        "query": "instrumental"
+      }
+    },
+    "instagram_story": {
+      "media_id": "18120799850470165"
+    },
+    "youtube": {
+      "video_id": "zqR7uGBVt5E",
+      "url": "https://youtube.com/shorts/zqR7uGBVt5E"
+    }
+  },
+  "post_errors": {}
 }

@@ -74,5 +74,14 @@
     "volume": 6,
     "job_id": "20261212-01",
     "channel": "veedu-vaanga"
+  },
+  {
+    "audio_id": "302055452405923",
+    "title": "Me Gusta (Instrumental)",
+    "artist": "Giulio Cercato",
+    "query": "instrumental",
+    "volume": 1,
+    "job_id": "20261211-07",
+    "channel": "smartbuycart7"
   }
 ]
