@@ -1,0 +1,68 @@
+{
+  "channel": "veeducbe7",
+  "caption": "🏠 ₹95 Lakh 3BHK Independent House in Idigarai, Coimbatore — would you visit this property?\n\nOne crore kulla sontha moonu bedroom thani veedu!\n\n📍 Location: Idigarai, Keeranatham\n🏠 Type: 3BHK Independent House\n📐 Land: 2000 sqft\n🧭 Facing: East\n🚗 Parking: Covered car parking\n💰 Price: ₹95 Lakh\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 7845844721\n\n#CoimbatoreProperty #IdigaraiProperty #CoimbatoreRealEstate",
+  "yt_title": "₹95 Lakh 3BHK Independent House in Idigarai, Coimbatore #Shorts",
+  "yt_description": "3BHK independent house for sale in Idigarai, Keeranatham, Coimbatore.\n2000 sqft land • East facing • Covered car parking\nPrice: ₹95 Lakh\nSite visit: 7845844721\n\n#Shorts #CoimbatoreProperty #IdigaraiProperty #CoimbatoreRealEstate",
+  "hook": {
+    "type": "budget-under-crore",
+    "angle": "3bhk-house-below-1cr",
+    "format": "is-it-possible-question"
+  },
+  "property": {
+    "location": "Idigarai, Keeranatham",
+    "bhk": "3",
+    "price": "95 Lakh",
+    "source": "https://www.youtube.com/watch?v=wopCNQWq-20"
+  },
+  "batch": "20261215",
+  "voice_text": "One crore kulla, moonu bedroom oda sontha thani veedu kidaikkuma? Kidaikkum, paarunga! Nalla news enna na... Coimbatore, Idigarai pakkathula, Keeranatham la thaan intha veedu irukku. Ulla enna irukku na... Rendu thousand square feet land, east facing, moonu bedroom, covered car parking. Price just ninety five lakhs. Innum neraya Coimbatore veedu daily varudhu, follow pannunga. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Nalla news enna na",
+      "text": "IDIGARAI • KEERANATHAM"
+    },
+    {
+      "at_text": "Ulla enna irukku na",
+      "text": "3 BHK • 2000 SQFT • EAST"
+    }
+  ],
+  "music_index": 31,
+  "job_id": "20261215-01",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-15T22:30:41+05:30",
+  "branch": "autopost/20261215",
+  "r2_clip": "autopost/20261215-01/clip.mp4",
+  "r2_final": "autopost/20261215-01/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261215-01/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "veeducbe7",
+    "slow_factor": 2.79,
+    "voice_seconds": 27.12,
+    "video_seconds": 27.97,
+    "turns": [
+      {
+        "t": 5.85,
+        "text": "IDIGARAI • KEERANATHAM"
+      },
+      {
+        "t": 10.81,
+        "text": "3 BHK • 2000 SQFT • EAST"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": {
+    "audio_id": "823145229909724",
+    "title": "Maya Maya (Instrumental)",
+    "artist": "Neha Karode",
+    "query": "tamil instrumental",
+    "lufs": -13.7,
+    "mode": "baked",
+    "music_lufs": -18.0,
+    "volume": 1
+  },
+  "error": null,
+  "created_at": "2026-12-15T22:30:41+05:30"
+}
