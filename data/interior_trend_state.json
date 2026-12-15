@@ -186,7 +186,8 @@
     "OtKSr9cIG5U",
     "utpFGwSMSVY",
     "2ZsRDosSlvU",
-    "EWWsalXbMLI"
+    "EWWsalXbMLI",
+    "wn09mKUQfqk"
   ],
   "history": [
     {
@@ -1123,6 +1124,11 @@
       "video_id": "EWWsalXbMLI",
       "creator": "Ridhi Khosla Jalan",
       "url": "https://www.youtube.com/watch?v=EWWsalXbMLI"
+    },
+    {
+      "video_id": "wn09mKUQfqk",
+      "creator": "Interior Coach",
+      "url": "https://www.youtube.com/watch?v=wn09mKUQfqk"
     }
   ],
   "night_channel_cursor": 1
