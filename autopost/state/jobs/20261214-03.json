@@ -1,64 +1,86 @@
 {
- "channel": "smartbuycart7",
- "caption": "🏠 ₹1.45 Crore 2BHK Independent House in Saravanampatti, Coimbatore — would you visit this property?\n\nInnova, Fortuner kooda nikkura periya car parking oda sontha veedu! 🚗\n\n📍 Saravanampatti, near Sathy Road (400 m from Viswasapuram bus stop)\n🏠 2BHK Independent House (2 master bedrooms, 10x16, attached baths)\n📐 3.75 cent land • 1450 sqft built-up\n🍳 Hall 16x16 • Kitchen + dining 10x16, modular\n🚗 Car parking 26' x 14'\n💧 Own borewell with sump\n💰 ₹1.45 Crore (negotiable)\n\n📞 Site visit: 9003787621\n\n#CoimbatoreProperty #SaravanampattiProperty #CoimbatoreRealEstate",
- "yt_title": "2BHK House 1450 sqft ₹1.45 Cr | Saravanampatti Coimbatore #Shorts",
- "yt_description": "2BHK independent house in Saravanampatti, near Sathy Road, Coimbatore (400 m from Viswasapuram bus stop).\n3.75 cent land • 1450 sqft built-up\nHall 16x16 • Kitchen + dining 10x16 (modular, granite top)\n2 master bedrooms 10x16 with wardrobes and attached bathrooms\nCar parking 26x14 (fits Innova/Fortuner) • Teak main door • Borewell with sump\nPrice: ₹1.45 Crore (negotiable)\n\nSite visit / details: 9003787621\n\n#Shorts #Coimbatore #Saravanampatti #HouseForSale #IndependentHouse",
- "hook": {
-  "type": "big-car-parking",
-  "angle": "suv-fits-parking",
-  "format": "feature-want-question"
- },
- "property": {
-  "location": "Saravanampatti (near Sathy Road, Viswasapuram bus stop), Coimbatore",
-  "bhk": "2",
-  "type": "Independent House",
-  "land": "3.75 cent",
-  "built_up": "1450 sqft",
-  "price": "1.45 Crore (negotiable)",
-  "source": "https://www.youtube.com/watch?v=ZV7VSoYv910"
- },
- "batch": "20261214",
- "voice_text": "Innova, Fortuner kooda easy aa nikkura periya car parking oda sontha veedu venumaa? Itha kelunga... Saravanampatti, Sathy Road pakkathula, Viswasapuram bus stop la irunthu four hundred meters. Special enna na... Three point seven five cent land, fourteen fifty square feet. Hall sixteen by sixteen, rendu master bedroom, attached bathroom oda. Price one crore forty five lakhs, negotiable. Site visit ku nine double zero three, seven eight seven, six two one ku call pannunga.",
- "turns": [
-  {
-   "at_text": "Itha kelunga",
-   "text": "SARAVANAMPATTI • SATHY ROAD"
-  },
-  {
-   "at_text": "Special enna na",
-   "text": "2 BHK • 1450 SQFT • 3.75 CENT"
-  }
- ],
- "music_index": 29,
- "job_id": "20261214-03",
- "status": "approved",
- "rendered_revision": 2,
- "rendered_at": "2026-12-14T22:11:50+05:30",
- "branch": "autopost/20261214",
- "r2_clip": "autopost/20261214-03/clip.mp4",
- "r2_final": "autopost/20261214-03/final-r2.mp4",
- "r2_final_nobgm": "autopost/20261214-03/final-r2-nobgm.mp4",
- "r2_story": null,
- "render": {
   "channel": "smartbuycart7",
-  "slow_factor": 3.109,
-  "voice_seconds": 30.32,
-  "video_seconds": 31.17,
+  "caption": "🏠 ₹1.45 Crore 2BHK Independent House in Saravanampatti, Coimbatore — would you visit this property?\n\nInnova, Fortuner kooda nikkura periya car parking oda sontha veedu! 🚗\n\n📍 Saravanampatti, near Sathy Road (400 m from Viswasapuram bus stop)\n🏠 2BHK Independent House (2 master bedrooms, 10x16, attached baths)\n📐 3.75 cent land • 1450 sqft built-up\n🍳 Hall 16x16 • Kitchen + dining 10x16, modular\n🚗 Car parking 26' x 14'\n💧 Own borewell with sump\n💰 ₹1.45 Crore (negotiable)\n\n📞 Site visit: 9003787621\n\n#CoimbatoreProperty #SaravanampattiProperty #CoimbatoreRealEstate",
+  "yt_title": "2BHK House 1450 sqft ₹1.45 Cr | Saravanampatti Coimbatore #Shorts",
+  "yt_description": "2BHK independent house in Saravanampatti, near Sathy Road, Coimbatore (400 m from Viswasapuram bus stop).\n3.75 cent land • 1450 sqft built-up\nHall 16x16 • Kitchen + dining 10x16 (modular, granite top)\n2 master bedrooms 10x16 with wardrobes and attached bathrooms\nCar parking 26x14 (fits Innova/Fortuner) • Teak main door • Borewell with sump\nPrice: ₹1.45 Crore (negotiable)\n\nSite visit / details: 9003787621\n\n#Shorts #Coimbatore #Saravanampatti #HouseForSale #IndependentHouse",
+  "hook": {
+    "type": "big-car-parking",
+    "angle": "suv-fits-parking",
+    "format": "feature-want-question"
+  },
+  "property": {
+    "location": "Saravanampatti (near Sathy Road, Viswasapuram bus stop), Coimbatore",
+    "bhk": "2",
+    "type": "Independent House",
+    "land": "3.75 cent",
+    "built_up": "1450 sqft",
+    "price": "1.45 Crore (negotiable)",
+    "source": "https://www.youtube.com/watch?v=ZV7VSoYv910"
+  },
+  "batch": "20261214",
+  "voice_text": "Innova, Fortuner kooda easy aa nikkura periya car parking oda sontha veedu venumaa? Itha kelunga... Saravanampatti, Sathy Road pakkathula, Viswasapuram bus stop la irunthu four hundred meters. Special enna na... Three point seven five cent land, fourteen fifty square feet. Hall sixteen by sixteen, rendu master bedroom, attached bathroom oda. Price one crore forty five lakhs, negotiable. Site visit ku nine double zero three, seven eight seven, six two one ku call pannunga.",
   "turns": [
-   {
-    "t": 5.41,
-    "text": "SARAVANAMPATTI • SATHY ROAD"
-   },
-   {
-    "t": 11.53,
-    "text": "2 BHK • 1450 SQFT • 3.75 CENT"
-   }
+    {
+      "at_text": "Itha kelunga",
+      "text": "SARAVANAMPATTI • SATHY ROAD"
+    },
+    {
+      "at_text": "Special enna na",
+      "text": "2 BHK • 1450 SQFT • 3.75 CENT"
+    }
   ],
-  "nobgm_file": "final-nobgm.mp4"
- },
- "trending_audio": null,
- "error": null,
- "created_at": "2026-12-14T22:11:50+05:30",
- "approved_at": "2026-12-14T17:55:57Z",
- "approved_revision": 2
+  "music_index": 29,
+  "job_id": "20261214-03",
+  "status": "posted",
+  "rendered_revision": 2,
+  "rendered_at": "2026-12-14T22:11:50+05:30",
+  "branch": "autopost/20261214",
+  "r2_clip": "autopost/20261214-03/clip.mp4",
+  "r2_final": "autopost/20261214-03/final-r2.mp4",
+  "r2_final_nobgm": "autopost/20261214-03/final-r2-baked.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "smartbuycart7",
+    "slow_factor": 3.109,
+    "voice_seconds": 30.32,
+    "video_seconds": 31.17,
+    "turns": [
+      {
+        "t": 5.41,
+        "text": "SARAVANAMPATTI • SATHY ROAD"
+      },
+      {
+        "t": 11.53,
+        "text": "2 BHK • 1450 SQFT • 3.75 CENT"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": null,
+  "error": null,
+  "created_at": "2026-12-14T22:11:50+05:30",
+  "approved_at": "2026-12-14T17:55:57Z",
+  "approved_revision": 2,
+  "posted_at": "2026-12-16T12:46:23+05:30",
+  "slot": "2026-12-16 12:30",
+  "post_results": {
+    "instagram": {
+      "media_id": "17916014760665457",
+      "url": "https://www.instagram.com/reel/DhACq_DBddX/",
+      "audio": {
+        "audio_id": "823145229909724",
+        "title": "Maya Maya (Instrumental)",
+        "artist": "Neha Karode",
+        "query": "tamil instrumental"
+      }
+    },
+    "instagram_story": {
+      "media_id": "17955257034055606"
+    },
+    "youtube": {
+      "video_id": "kEPVVZP7ImM",
+      "url": "https://youtube.com/shorts/kEPVVZP7ImM"
+    }
+  },
+  "post_errors": {}
 }
