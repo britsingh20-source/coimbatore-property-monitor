@@ -1,74 +1,96 @@
 {
- "channel": "veeducbe7",
- "caption": "🏠 ₹2.95 Crore 5BHK Independent House in Vadavalli, Coimbatore — would you visit this property?\n\nJoint family ku anju bedroom periya veedu ready! 🏡\n\n📍 Vadavalli, Coimbatore (Corporation limit)\n🏠 5BHK Independent House\n📐 5.70 cent land (40x62) • 4400 sqft built-up\n🧭 East facing house\n🚗 Car parking 20' x 20'\n✅ DTCP approved\n🏦 Bank loan available\n💰 ₹2.95 Crore (negotiable)\n\n📞 Site visit: 7845844721\n\n#CoimbatoreProperty #VadavalliProperty #CoimbatoreRealEstate",
- "yt_title": "5BHK Independent House ₹2.95 Cr | Vadavalli Coimbatore #Shorts",
- "yt_description": "5BHK independent house in Vadavalli, Coimbatore (corporation limit).\n5.70 cent land (40x62) • 4400 sqft built-up • East facing\nCar parking 20x20 • DTCP approved • Bank loan available\nPrice: ₹2.95 Crore (negotiable)\n\nSite visit / details: 7845844721\n\n#Shorts #Coimbatore #Vadavalli #HouseForSale #IndependentHouse",
- "hook": {
-  "type": "family-space",
-  "angle": "joint-family-5bhk",
-  "format": "together-want-question"
- },
- "property": {
-  "location": "Vadavalli, Coimbatore",
-  "bhk": "5",
-  "type": "Independent House",
-  "land": "5.70 cent",
-  "built_up": "4400 sqft",
-  "facing": "East",
-  "price": "2.95 Crore",
-  "source": "https://www.youtube.com/watch?v=f43MR6IDE0o"
- },
- "batch": "20261214",
- "voice_text": "Joint family ellarum onna santhoshama irukka, anju bedroom ulla periya sontha veedu venumaa? Enga irukku theriyuma... Coimbatore city la, Vadavalli area la, corporation limit kulla thaan irukku. Veetukulla poalaam... Four thousand four hundred square feet built-up, east facing veedu. Five point seven cent land, forty by sixty two. Twenty by twenty car parking, DTCP approved, bank loan kidaikkum. Price two crore ninety five lakhs, negotiable. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
- "turns": [
-  {
-   "at_text": "Enga irukku theriyuma",
-   "text": "VADAVALLI • CORPORATION LIMIT"
-  },
-  {
-   "at_text": "Veetukulla poalaam",
-   "text": "5 BHK • 4400 SQFT • DTCP"
-  }
- ],
- "music_index": 27,
- "job_id": "20261214-01",
- "status": "approved",
- "rendered_revision": 2,
- "rendered_at": "2026-12-14T08:12:42+05:30",
- "branch": "autopost/20261214",
- "r2_clip": "autopost/20261214-01/clip.mp4",
- "r2_final": "autopost/20261214-01/final-r2.mp4",
- "r2_final_nobgm": "autopost/20261214-01/final-r2-nobgm.mp4",
- "r2_story": null,
- "render": {
   "channel": "veeducbe7",
-  "slow_factor": 3.236,
-  "voice_seconds": 31.6,
-  "video_seconds": 32.45,
+  "caption": "🏠 ₹2.95 Crore 5BHK Independent House in Vadavalli, Coimbatore — would you visit this property?\n\nJoint family ku anju bedroom periya veedu ready! 🏡\n\n📍 Vadavalli, Coimbatore (Corporation limit)\n🏠 5BHK Independent House\n📐 5.70 cent land (40x62) • 4400 sqft built-up\n🧭 East facing house\n🚗 Car parking 20' x 20'\n✅ DTCP approved\n🏦 Bank loan available\n💰 ₹2.95 Crore (negotiable)\n\n📞 Site visit: 7845844721\n\n#CoimbatoreProperty #VadavalliProperty #CoimbatoreRealEstate",
+  "yt_title": "5BHK Independent House ₹2.95 Cr | Vadavalli Coimbatore #Shorts",
+  "yt_description": "5BHK independent house in Vadavalli, Coimbatore (corporation limit).\n5.70 cent land (40x62) • 4400 sqft built-up • East facing\nCar parking 20x20 • DTCP approved • Bank loan available\nPrice: ₹2.95 Crore (negotiable)\n\nSite visit / details: 7845844721\n\n#Shorts #Coimbatore #Vadavalli #HouseForSale #IndependentHouse",
+  "hook": {
+    "type": "family-space",
+    "angle": "joint-family-5bhk",
+    "format": "together-want-question"
+  },
+  "property": {
+    "location": "Vadavalli, Coimbatore",
+    "bhk": "5",
+    "type": "Independent House",
+    "land": "5.70 cent",
+    "built_up": "4400 sqft",
+    "facing": "East",
+    "price": "2.95 Crore",
+    "source": "https://www.youtube.com/watch?v=f43MR6IDE0o"
+  },
+  "batch": "20261214",
+  "voice_text": "Joint family ellarum onna santhoshama irukka, anju bedroom ulla periya sontha veedu venumaa? Enga irukku theriyuma... Coimbatore city la, Vadavalli area la, corporation limit kulla thaan irukku. Veetukulla poalaam... Four thousand four hundred square feet built-up, east facing veedu. Five point seven cent land, forty by sixty two. Twenty by twenty car parking, DTCP approved, bank loan kidaikkum. Price two crore ninety five lakhs, negotiable. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
   "turns": [
-   {
-    "t": 6.29,
-    "text": "VADAVALLI • CORPORATION LIMIT"
-   },
-   {
-    "t": 11.89,
-    "text": "5 BHK • 4400 SQFT • DTCP"
-   }
+    {
+      "at_text": "Enga irukku theriyuma",
+      "text": "VADAVALLI • CORPORATION LIMIT"
+    },
+    {
+      "at_text": "Veetukulla poalaam",
+      "text": "5 BHK • 4400 SQFT • DTCP"
+    }
   ],
-  "nobgm_file": "final-nobgm.mp4"
- },
- "trending_audio": {
-  "audio_id": "302055452405923",
-  "title": "Me Gusta (Instrumental)",
-  "artist": "Giulio Cercato",
-  "query": "instrumental",
-  "lufs": -13.6,
-  "mode": "baked",
-  "music_lufs": -18.0,
-  "volume": 1
- },
- "error": null,
- "created_at": "2026-12-14T07:58:06+05:30",
- "approved_at": "2026-12-14T02:49:18Z",
- "approved_revision": 2
+  "music_index": 27,
+  "job_id": "20261214-01",
+  "status": "posted",
+  "rendered_revision": 2,
+  "rendered_at": "2026-12-14T08:12:42+05:30",
+  "branch": "autopost/20261214",
+  "r2_clip": "autopost/20261214-01/clip.mp4",
+  "r2_final": "autopost/20261214-01/final-r2.mp4",
+  "r2_final_nobgm": "autopost/20261214-01/final-r2-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "veeducbe7",
+    "slow_factor": 3.236,
+    "voice_seconds": 31.6,
+    "video_seconds": 32.45,
+    "turns": [
+      {
+        "t": 6.29,
+        "text": "VADAVALLI • CORPORATION LIMIT"
+      },
+      {
+        "t": 11.89,
+        "text": "5 BHK • 4400 SQFT • DTCP"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": {
+    "audio_id": "302055452405923",
+    "title": "Me Gusta (Instrumental)",
+    "artist": "Giulio Cercato",
+    "query": "instrumental",
+    "lufs": -13.6,
+    "mode": "baked",
+    "music_lufs": -18.0,
+    "volume": 1
+  },
+  "error": null,
+  "created_at": "2026-12-14T07:58:06+05:30",
+  "approved_at": "2026-12-14T02:49:18Z",
+  "approved_revision": 2,
+  "posted_at": "2026-12-16T07:44:13+05:30",
+  "slot": "2026-12-16 07:30",
+  "post_results": {
+    "instagram": {
+      "media_id": "18026197802988167",
+      "url": "https://www.instagram.com/reel/Dg_gOqYvhcC/",
+      "audio": {
+        "audio_id": "302055452405923",
+        "title": "Me Gusta (Instrumental)",
+        "artist": "Giulio Cercato",
+        "query": "instrumental"
+      }
+    },
+    "instagram_story": {
+      "media_id": "18129888868905836"
+    },
+    "youtube": {
+      "video_id": "dL3D5JD3-vI",
+      "url": "https://youtube.com/shorts/dL3D5JD3-vI"
+    }
+  },
+  "post_errors": {}
 }
