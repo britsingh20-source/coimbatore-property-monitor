@@ -19,8 +19,12 @@ jobs:
           s3 = boto3.client("s3", endpoint_url=f"https://{os.environ['R2_ACCOUNT_ID']}.r2.cloudflarestorage.com",
               aws_access_key_id=os.environ["R2_ACCESS_KEY_ID"], aws_secret_access_key=os.environ["R2_SECRET_ACCESS_KEY"], region_name="auto")
           b = os.environ["R2_BUCKET_NAME"]
-          for k in ["autopost/20261211-uvp02/final-r3.mp4","autopost/20261211-uvp02/final-r3-nobgm.mp4","autopost/20261211-uvp02/story-r3.mp4"]:
-              s3.download_file(b, k, "out/" + k.split("/")[-1]); print("ok", k)
+          for pre in ["autopost/20261211-uvp02/", "autopost/inbox/20261211-uvp02/", "autopost/20261211-uvp01/"]:
+              r = s3.list_objects_v2(Bucket=b, Prefix=pre)
+              for o in r.get("Contents", []):
+                  print(o["Key"], o["Size"])
+                  if o["Key"].endswith(".mp4") and "uvp02" in o["Key"]:
+                      s3.download_file(b, o["Key"], "out/" + o["Key"].split("/")[-1])
           PY
           ls -la out
       - uses: actions/upload-artifact@v4
