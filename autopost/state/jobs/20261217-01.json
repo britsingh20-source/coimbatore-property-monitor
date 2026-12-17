@@ -1,64 +1,86 @@
 {
- "channel": "veedu-vaanga",
- "caption": "🏠 ₹95 Lakhs 3BHK Independent House in Thudiyalur, Coimbatore — would you visit this property?\n\n2400 sqft semi furnished periya veedu, ready to move! 🏡\n\n📍 Idikarai, Near Thudiyalur, Coimbatore\n🏠 3BHK Independent House\n📐 2400 sqft built-up\n🧭 North facing site & main door\n🚗 Covered car parking\n💧 Own bore well + drinking water sump\n🛋️ Semi furnished\n🏦 75% bank loan available\n💰 ₹95 Lakhs (Negotiable)\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 9629627467\n\n#CoimbatoreProperty #ThudiyalurProperty #CoimbatoreRealEstate",
- "yt_title": "3BHK North Facing House ₹95 Lakhs | Idikarai Thudiyalur #Shorts",
- "yt_description": "3BHK independent house in Idikarai, near Thudiyalur, Coimbatore.\n2400 sqft built-up • North facing • Covered parking • Bore well + sump • Semi furnished\nPrice: ₹95 Lakhs (Negotiable) • 75% bank loan available\n\nSite visit / details: 9629627467\n\n#Shorts #Coimbatore #Thudiyalur #HouseForSale #IndependentHouse",
- "hook": {
-  "type": "size-spec-statement",
-  "angle": "big-2400sqft-ready-home",
-  "format": "exclamation-statement"
- },
- "property": {
-  "location": "Idikarai, Near Thudiyalur, Coimbatore",
-  "bhk": "3",
-  "type": "Independent House",
-  "built_up": "2400 sqft",
-  "facing": "North",
-  "price": "95 Lakhs (Negotiable)",
-  "source": "https://www.youtube.com/watch?v=jfqrHhwt_8E"
- },
- "batch": "20261217",
- "voice_text": "Rendaayiram naanooru square feet, semi furnished, ready aana periya thani veedu, Coimbatore la! Ippo paarunga... Thudiyalur pakkathula, Idikarai nu amaidhiyaana area la irukku. Mukkiyamaana vishayam... moonu BHK, North facing, covered car parking, bore well, drinking water sump. Price thonnooru anju lakhs, negotiable, seventy five percent bank loan undu. Daily pudhu veedu paakka follow pannunga. Site visit ku nine six two nine, six two seven, four six seven ku call pannunga.",
- "turns": [
-  {
-   "at_text": "Ippo paarunga",
-   "text": "IDIKARAI • THUDIYALUR"
-  },
-  {
-   "at_text": "Mukkiyamaana vishayam",
-   "text": "3 BHK • 2400 SQFT"
-  }
- ],
- "music_index": 32,
- "job_id": "20261217-01",
- "status": "approved",
- "rendered_revision": 1,
- "rendered_at": "2026-12-17T09:59:47+05:30",
- "branch": "autopost/20261217",
- "r2_clip": "autopost/20261217-01/clip.mp4",
- "r2_final": "autopost/20261217-01/final-r1.mp4",
- "r2_final_nobgm": "autopost/20261217-01/final-r1-nobgm.mp4",
- "r2_story": null,
- "render": {
   "channel": "veedu-vaanga",
-  "slow_factor": 3.021,
-  "voice_seconds": 29.44,
-  "video_seconds": 30.29,
+  "caption": "🏠 ₹95 Lakhs 3BHK Independent House in Thudiyalur, Coimbatore — would you visit this property?\n\n2400 sqft semi furnished periya veedu, ready to move! 🏡\n\n📍 Idikarai, Near Thudiyalur, Coimbatore\n🏠 3BHK Independent House\n📐 2400 sqft built-up\n🧭 North facing site & main door\n🚗 Covered car parking\n💧 Own bore well + drinking water sump\n🛋️ Semi furnished\n🏦 75% bank loan available\n💰 ₹95 Lakhs (Negotiable)\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 9629627467\n\n#CoimbatoreProperty #ThudiyalurProperty #CoimbatoreRealEstate",
+  "yt_title": "3BHK North Facing House ₹95 Lakhs | Idikarai Thudiyalur #Shorts",
+  "yt_description": "3BHK independent house in Idikarai, near Thudiyalur, Coimbatore.\n2400 sqft built-up • North facing • Covered parking • Bore well + sump • Semi furnished\nPrice: ₹95 Lakhs (Negotiable) • 75% bank loan available\n\nSite visit / details: 9629627467\n\n#Shorts #Coimbatore #Thudiyalur #HouseForSale #IndependentHouse",
+  "hook": {
+    "type": "size-spec-statement",
+    "angle": "big-2400sqft-ready-home",
+    "format": "exclamation-statement"
+  },
+  "property": {
+    "location": "Idikarai, Near Thudiyalur, Coimbatore",
+    "bhk": "3",
+    "type": "Independent House",
+    "built_up": "2400 sqft",
+    "facing": "North",
+    "price": "95 Lakhs (Negotiable)",
+    "source": "https://www.youtube.com/watch?v=jfqrHhwt_8E"
+  },
+  "batch": "20261217",
+  "voice_text": "Rendaayiram naanooru square feet, semi furnished, ready aana periya thani veedu, Coimbatore la! Ippo paarunga... Thudiyalur pakkathula, Idikarai nu amaidhiyaana area la irukku. Mukkiyamaana vishayam... moonu BHK, North facing, covered car parking, bore well, drinking water sump. Price thonnooru anju lakhs, negotiable, seventy five percent bank loan undu. Daily pudhu veedu paakka follow pannunga. Site visit ku nine six two nine, six two seven, four six seven ku call pannunga.",
   "turns": [
-   {
-    "t": 6.29,
-    "text": "IDIKARAI • THUDIYALUR"
-   },
-   {
-    "t": 11.16,
-    "text": "3 BHK • 2400 SQFT"
-   }
+    {
+      "at_text": "Ippo paarunga",
+      "text": "IDIKARAI • THUDIYALUR"
+    },
+    {
+      "at_text": "Mukkiyamaana vishayam",
+      "text": "3 BHK • 2400 SQFT"
+    }
   ],
-  "nobgm_file": "final-nobgm.mp4"
- },
- "trending_audio": null,
- "error": null,
- "created_at": "2026-12-17T09:59:47+05:30",
- "approved_at": "2026-12-17T04:51:43Z",
- "approved_revision": 1
+  "music_index": 32,
+  "job_id": "20261217-01",
+  "status": "posted",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-17T09:59:47+05:30",
+  "branch": "autopost/20261217",
+  "r2_clip": "autopost/20261217-01/clip.mp4",
+  "r2_final": "autopost/20261217-01/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261217-01/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "veedu-vaanga",
+    "slow_factor": 3.021,
+    "voice_seconds": 29.44,
+    "video_seconds": 30.29,
+    "turns": [
+      {
+        "t": 6.29,
+        "text": "IDIKARAI • THUDIYALUR"
+      },
+      {
+        "t": 11.16,
+        "text": "3 BHK • 2400 SQFT"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": null,
+  "error": null,
+  "created_at": "2026-12-17T09:59:47+05:30",
+  "approved_at": "2026-12-17T04:51:43Z",
+  "approved_revision": 1,
+  "posted_at": "2026-12-17T12:40:00+05:30",
+  "slot": "2026-12-17 12:30",
+  "post_results": {
+    "instagram": {
+      "media_id": "18605974114069018",
+      "url": "https://www.instagram.com/reel/DhCm1zIPB6R/",
+      "audio": {
+        "audio_id": "226065877006928",
+        "title": "Vayam",
+        "artist": "Satish Raghunathan",
+        "query": "tamil instrumental"
+      }
+    },
+    "instagram_story": {
+      "media_id": "17915642295308958"
+    },
+    "youtube": {
+      "video_id": "k1Zmy4wmVKw",
+      "url": "https://youtube.com/shorts/k1Zmy4wmVKw"
+    }
+  },
+  "post_errors": {}
 }
