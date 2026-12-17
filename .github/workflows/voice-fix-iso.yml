@@ -1,0 +1,23 @@
+name: Voice fix - isolator (one run)
+on:
+  push:
+    branches: ["voice-fix/**"]
+    paths: ["voicefix/full_voice.wav"]
+permissions:
+  contents: read
+jobs:
+  isolate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - name: Voice Isolator on real voices (once)
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python voicefix/iso.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: isolated, path: voicefix/isolated.mp3 }
