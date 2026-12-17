@@ -14,6 +14,8 @@
  "disclosure": "",
  "synthetic_media": false,
  "platforms": [
+  "instagram",
+  "instagram_story",
   "youtube"
  ],
  "music_index": null,
