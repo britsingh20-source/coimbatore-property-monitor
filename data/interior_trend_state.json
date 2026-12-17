@@ -195,7 +195,8 @@
     "QVLw5gfqKrw",
     "jSxouPeQ7nA",
     "suZ6OpDLXfs",
-    "3uwHnsOzwho"
+    "3uwHnsOzwho",
+    "jk1CkZ3hxUI"
   ],
   "history": [
     {
@@ -1177,6 +1178,11 @@
       "video_id": "3uwHnsOzwho",
       "creator": "Ridhi Khosla Jalan",
       "url": "https://www.youtube.com/watch?v=3uwHnsOzwho"
+    },
+    {
+      "video_id": "jk1CkZ3hxUI",
+      "creator": "DesignCafe",
+      "url": "https://www.youtube.com/watch?v=jk1CkZ3hxUI"
     }
   ],
   "night_channel_cursor": 1
