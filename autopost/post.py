@@ -225,7 +225,8 @@ def publish(cfg: dict, job: dict, only: list | None = None) -> dict:
                                             (job.get("yt_description") or caption) + ("\n\n" + disclosure if disclosure else ""),
                                             synthetic=job.get("synthetic_media", True)),
         }
-        for name in (only if only is not None else ch.get("platforms", [])):
+        # a job may limit itself to some of the channel's platforms, e.g. {"platforms": ["youtube"]}
+        for name in (only if only is not None else (job.get("platforms") or ch.get("platforms", []))):
             try:
                 results[name] = steps[name]()
                 print(f"{job['job_id']} -> {ch['slug']} {name}: {results[name]}")
@@ -249,7 +250,8 @@ def catch_up_stories(cfg: dict) -> None:
         s = read_json(p, {})
         res = s.get("post_results") or {}
         ch = next((c for c in cfg["channels"] if c["slug"] == s.get("channel")), None)
-        missing = [x for x in ("instagram", "instagram_story") if x in (ch or {}).get("platforms", []) and x not in res]
+        wanted = s.get("platforms") or (ch or {}).get("platforms", [])
+        missing = [x for x in ("instagram", "instagram_story") if x in wanted and x not in res]
         if not ch or not missing or not res or not s.get("r2_final") or s.get("story_tries", 0) >= 3:
             continue
         try:

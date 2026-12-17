@@ -20,7 +20,7 @@ from edit import render  # noqa: E402
 import trending  # noqa: E402
 from common import channel, load_config  # noqa: E402
 
-META_FIELDS = ("channel", "caption", "yt_title", "yt_description", "hook", "property", "batch", "voice_text", "turns", "disclosure", "post_at", "synthetic_media")
+META_FIELDS = ("channel", "caption", "yt_title", "yt_description", "hook", "property", "batch", "voice_text", "turns", "disclosure", "post_at", "synthetic_media", "platforms")
 
 
 def pick_trending(job: dict, state: dict, ch: dict, acfg: dict, taken: set, nobgm: Path, folder: Path):
