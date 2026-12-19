@@ -1,0 +1,60 @@
+name: Channel Prompt Test (Muse)
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: "Existing job ID in data/video_jobs"
+        required: true
+        default: "zclTKyhfHyE"
+      dry_run:
+        description: "Only print the message, do not post"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: channel-prompt-test
+  cancel-in-progress: false
+
+jobs:
+  post-one:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Post one prompt to TELEGRAM_PROMPT_CHANNEL
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_PROMPT_CHANNEL: ${{ vars.TELEGRAM_PROMPT_CHANNEL }}
+          VIDEO_ID: ${{ inputs.video_id }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f "data/video_jobs/${VIDEO_ID}.json"
+          if [[ "${DRY_RUN}" == "true" ]]; then
+            python telegram_channel_prompt.py --video-id "${VIDEO_ID}" --dry-run
+          else
+            python telegram_channel_prompt.py --video-id "${VIDEO_ID}"
+          fi
+      - name: Commit channel duplicate tracker
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "property-monitor-bot"
+          git config user.email "actions@github.com"
+          git add data/telegram_channel_posted.json 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "No channel state change."
+          else
+            git commit -m "Record channel prompt post [automated]"
+            git pull --rebase
+            git push
+          fi
