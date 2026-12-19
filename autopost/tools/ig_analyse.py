@@ -94,6 +94,9 @@ def main() -> None:
             print(ch["slug"], "missing secrets")
             continue
         res = {"slug": ch["slug"], "fetched_at": datetime.now(timezone.utc).isoformat()}
+        pid = os.environ.get(ch.get("meta_page_id_secret", ""), "")
+        if pid:
+            res["page"] = get(pid, token, fields="name,category,category_list,about,fan_count,followers_count,link")
         res["profile"] = get(ig, token, fields="username,name,biography,website,followers_count,follows_count,media_count,"
                              "profile_picture_url")
         media, after = [], None

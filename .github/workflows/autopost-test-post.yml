@@ -74,7 +74,13 @@ jobs:
           VAANGA_META_TOKEN: ${{ secrets.VAANGA_META_TOKEN }}
           UVP_META_TOKEN: ${{ secrets.UVP_META_TOKEN }}
           VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
-        run: python autopost/tools/ig_analyse.py
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          KATHAVU_PAGE_ID: ${{ secrets.KATHAVU_PAGE_ID }}
+          VEEDUCBE7_PAGE_ID: ${{ secrets.VEEDUCBE7_PAGE_ID }}
+          VAANGA_PAGE_ID: ${{ secrets.VAANGA_PAGE_ID }}
+          UVP_PAGE_ID: ${{ secrets.UVP_PAGE_ID }}
+          UVP_IG_USER_ID: ${{ secrets.UVP_IG_USER_ID }}
+        run: python autopost/tools/ig_analyse.py --posts 300 --insights 250
       - name: Instagram trending-audio dry run (no publish)
         if: hashFiles('autopost/test/check_audio.txt') != ''
         env:
