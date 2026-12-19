@@ -3,7 +3,7 @@
  "revision": 1,
  "batch": "20261219",
  "channel": "veeducbe7",
- "voice_text": "Suitcase mattum eduthuttu vaanga, TV unit, modular kitchen, false ceiling ellam ready aa irukku! Enga irukku theriyuma... Coimbatore, Idikarai la thaan intha semi furnished rendu BHK thani veedu irukku. Ulla vaanga... Two point seven five cents land, aayiram square feet built-up. Rendu bedroom, rendukkum attached bathroom. Borewell, rendu thanni sump, oru car parking. Ithu maathiri ready veedu miss pannaama irukka, page-a follow pannunga. Price aruvathi onbathu lakhs. Site visit ku seven eight four five, eight four four, seven two one ku call pannunga.",
+ "voice_text": "Suitcase mattum eduthuttu vaanga, TV unit, modular kitchen, false ceiling ellam ready aa irukku! Enga irukku theriyuma... Coimbatore, Idikarai la thaan intha semi furnished rendu BHK thani veedu irukku. Ulla vaanga... Two point seven five cents, aayiram square feet. Rendu bedroom, rendukkum attached bathroom. Borewell, rendu sump, car parking. Ready veedu miss aagaama irukka follow pannunga. Price aruvathi onbathu lakhs. Seven eight four five, eight four four, seven two one ku call pannunga.",
  "turns": [
   {
    "at_text": "Enga irukku theriyuma",
@@ -24,7 +24,7 @@
  },
  "follow": {
   "placement": "mid",
-  "text": "Ithu maathiri ready veedu miss pannaama irukka, page-a follow pannunga"
+  "text": "Ready veedu miss aagaama irukka follow pannunga"
  },
  "property": {
   "location": "Idikarai, Coimbatore",
