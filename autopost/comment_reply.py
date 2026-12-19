@@ -28,7 +28,7 @@ STATE = STATE_DIR / "comment_replies.json"
 MAX_AGE = timedelta(days=3)       # don't answer old backlog
 MAX_PER_CHANNEL = 25              # per run
 ASK = re.compile(r"\b(area|aera|arae|areya|ariya|atea|price|rate|details?|detail|location|loc|available|availability|"
-                 r"interested|address|cent|sq\.?ft|pp|info|dm)\b|ஏரியா|விலை|இடம்|விவரம்", re.I)
+                 r"interested|address|cents?|sq\.?ft|pp|info|dm|arrea|aerea|evlo|evvalavu|enga|how much)\b|ஏரியா|விலை|இடம்|விவரம்|எங்கே", re.I)
 
 
 def g(method: str, path: str, token: str, **kw) -> dict:
