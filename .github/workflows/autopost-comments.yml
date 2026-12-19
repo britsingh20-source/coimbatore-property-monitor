@@ -1,0 +1,57 @@
+name: Autopost - comment AREA auto reply
+
+# Every ~10 min: answers new "AREA / PRICE / DETAILS" comments on the property reels.
+# Sends details by DM (private reply) when a token with instagram_manage_messages exists (secret IG_DM_TOKEN),
+# and replies under the comment. State: autopost/state/comment_replies.json
+
+on:
+  schedule:
+    - cron: "3,13,23,33,43,53 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only list what it would answer"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopost-comments
+  cancel-in-progress: false
+
+jobs:
+  reply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - run: pip install -q "requests>=2.31"
+      - name: Answer comments
+        env:
+          IG_DM_TOKEN: ${{ secrets.IG_DM_TOKEN }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          UVP_META_TOKEN: ${{ secrets.UVP_META_TOKEN }}
+          KATHAVU_PAGE_ID: ${{ secrets.KATHAVU_PAGE_ID }}
+          KATHAVU_IG_USER_ID: ${{ secrets.KATHAVU_IG_USER_ID }}
+          VEEDUCBE7_PAGE_ID: ${{ secrets.VEEDUCBE7_PAGE_ID }}
+          VEEDUCBE7_IG_USER_ID: ${{ secrets.VEEDUCBE7_IG_USER_ID }}
+          VAANGA_PAGE_ID: ${{ secrets.VAANGA_PAGE_ID }}
+          VAANGA_IG_USER_ID: ${{ secrets.VAANGA_IG_USER_ID }}
+          UVP_PAGE_ID: ${{ secrets.UVP_PAGE_ID }}
+          UVP_IG_USER_ID: ${{ secrets.UVP_IG_USER_ID }}
+        run: python autopost/comment_reply.py ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
+      - name: Save state
+        run: |
+          git config user.name "autopost-bot"; git config user.email "actions@github.com"
+          git add autopost/state/comment_replies.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "autopost: comment replies [automated]"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done
+          exit 1
