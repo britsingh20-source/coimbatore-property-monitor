@@ -150,6 +150,15 @@ def _send_owner_enrichment(job: dict, bot_token: str, chat_id: str) -> None:
         )
 
 
+def _post_public_channel(job: dict, bot_token: str) -> None:
+    """Extra copy for Muse on TELEGRAM_PROMPT_CHANNEL. Never raises."""
+    try:
+        from telegram_channel_prompt import post_to_channel
+        post_to_channel(job, bot_token=bot_token)
+    except Exception as exc:
+        print(f"Public channel post failed for {job.get('video_id') or ''}: {exc}")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--ids-file", type=Path, default=Path("data/new_render_ids.txt"))
@@ -177,6 +186,7 @@ def main() -> None:
         _queue_prompt(args.queue_file, job, message_id)
         print(f"Sent Gemini/Veo prompt to Telegram: {video_id} message_id={message_id}")
         _send_owner_enrichment(job, bot_token, chat_id)
+        _post_public_channel(job, bot_token)
 
 
 if __name__ == "__main__":

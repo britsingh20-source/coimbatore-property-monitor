@@ -125,6 +125,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_PROMPT_CHANNEL: ${{ vars.TELEGRAM_PROMPT_CHANNEL }}
           PUBLIC_IMAGE_MAX_PAGES: "8"
           PUBLIC_IMAGE_MAX_IMAGES: "12"
         shell: bash
@@ -168,7 +169,7 @@ jobs:
           set -euo pipefail
           git config user.name "property-monitor-bot"
           git config user.email "actions@github.com"
-          git add data/telegram_prompt_queue.json || true
+          git add data/telegram_prompt_queue.json data/telegram_channel_posted.json 2>/dev/null || git add data/telegram_prompt_queue.json || true
           if git diff --staged --quiet; then
             echo "No Telegram prompt queue changes."
           else
