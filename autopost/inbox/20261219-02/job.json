@@ -1,0 +1,41 @@
+{
+ "job_id": "20261219-02",
+ "revision": 1,
+ "batch": "20261219",
+ "channel": "kathavu-en",
+ "voice_text": "Eighty percent varaikkum loan, sontha two BHK thani veedu, just forty eight lakhs! Sari, location sollren... Trichy Road, Papampatti Pirivu la irundhu six kilometer, Papampatti la. Ippo ulla paarunga... Rendu bedroom attached bathroom oda, oru common bathroom. Thirty by forty, eleven hundred square feet, North facing, car parking, DTCP approval. Price negotiable. Budget veedu paakka follow pannitu share pannunga. Seven seven zero eight, seven eight one, one three five ku call pannunga.",
+ "turns": [
+  {
+   "at_text": "Sari, location sollren",
+   "text": "PAPAMPATTI • TRICHY ROAD"
+  },
+  {
+   "at_text": "Ippo ulla paarunga",
+   "text": "2BHK • 1100 SQ FT • NORTH"
+  }
+ ],
+ "caption": "🏠 ₹48 Lakhs 2BHK Independent House in Papampatti, Coimbatore — would you visit this property?\n\n80% varaikkum bank loan, budget-la sontha thani veedu! 🏡\n\n📍 Papampatti, 6 km from Papampatti Pirivu, Trichy Road\n🏠 2BHK independent house (2 attached + 1 common bathroom)\n📐 2.75 cents (30x40) • 1100 sq ft built-up\n🧭 North facing\n🚗 1 car parking + extra bike parking\n✅ DTCP & plan approval\n🏦 75–80% bank loan\n💰 ₹48 Lakhs (negotiable)\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 7708781135\n\n#CoimbatoreProperty #PapampattiProperty #CoimbatoreRealEstate",
+ "yt_title": "₹48 Lakhs 2BHK House | Papampatti Trichy Road Coimbatore #Shorts",
+ "yt_description": "2BHK independent house for sale in Papampatti, Coimbatore, 6 km from Papampatti Pirivu, Trichy Road.\n2.75 cents (30x40) • 1100 sq ft • North facing\n2 bedrooms with attached bathrooms + 1 common bathroom\n1 car parking + extra bike parking • DTCP & plan approval\n75–80% bank loan available\nPrice: ₹48 Lakhs (negotiable)\n\nSite visit / details: 7708781135\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Papampatti #HouseForSale #TrichyRoad",
+ "hook": {
+  "type": "loan-budget",
+  "angle": "80-percent-loan-under-50L",
+  "format": "benefit-statement"
+ },
+ "follow": {
+  "placement": "end",
+  "text": "Budget veedu paakka follow pannitu share pannunga"
+ },
+ "property": {
+  "location": "Papampatti, Coimbatore (6 km from Papampatti Pirivu, Trichy Road)",
+  "type": "Independent House",
+  "bhk": "2",
+  "land": "2.75 cents (30x40)",
+  "built_up": "1100 sq ft",
+  "facing": "North",
+  "parking": "1 car + bike",
+  "approval": "DTCP, Plan approval",
+  "price": "48 Lakhs (negotiable)",
+  "source": "https://www.youtube.com/watch?v=DJyWcTzKTbg"
+ }
+}
