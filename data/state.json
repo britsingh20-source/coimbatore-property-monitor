@@ -5,7 +5,7 @@
       "gemini-3.5-flash-lite": {
         "budget_day": "2026-12-18",
         "last_error": "Property video analysis HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
-        "requests": 15
+        "requests": 17
       },
       "gemini-3.6-flash": {
         "blocked_reason": "provider_unavailable",
@@ -2255,9 +2255,11 @@
     },
     "9nLU-oY2rKs": {
       "attempts": 0,
+      "completed_at": "2026-12-19T02:43:11.548950+00:00",
       "first_seen_at": "2026-12-15T16:47:19.703955+00:00",
+      "last_error": "",
       "next_retry_at": "2026-12-15T16:47:19.703955+00:00",
-      "status": "discovered"
+      "status": "video_queued"
     },
     "9nwN_h1BaM0": {
       "attempts": 0,
@@ -14249,9 +14251,11 @@
     },
     "xu9rBDH9J0k": {
       "attempts": 0,
+      "completed_at": "2026-12-19T02:43:16.980527+00:00",
       "first_seen_at": "2026-12-15T16:47:19.703955+00:00",
+      "last_error": "",
       "next_retry_at": "2026-12-15T16:47:19.703955+00:00",
-      "status": "discovered"
+      "status": "video_queued"
     },
     "y07Izy9Qikw": {
       "attempts": 0,
