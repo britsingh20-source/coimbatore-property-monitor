@@ -1,0 +1,71 @@
+{
+  "channel": "smartbuycart7",
+  "caption": "🏠 ₹22 Lakhs/cent 4.35 Cent DTCP Corner Plot in Thudiyalur, Coimbatore — would you visit this property?\n\nMain road pakkathula, bus stand nadandhe poalaam — corner site! 🌳\n\n📍 Amarajothi Nagar, Thudiyalur (500 m from Mettupalayam Main Road)\n🏠 Residential corner plot\n📐 4.35 cents\n🧭 South West corner\n✅ DTCP approved\n🚌 Walkable to Thudiyalur Bus Stand & VG Hospital\n💰 ₹22 Lakhs per cent\n\n👉 Follow for daily Coimbatore homes & plots\n📞 Site visit: 9003787621\n\n#CoimbatoreProperty #ThudiyalurProperty #CoimbatoreRealEstate",
+  "yt_title": "4.35 Cent DTCP Corner Plot | Thudiyalur Coimbatore #Shorts",
+  "yt_description": "4.35 cent South West corner residential plot for sale in Amarajothi Nagar, Thudiyalur, Coimbatore.\n500 m from Mettupalayam Main Road • Walkable to Thudiyalur Bus Stand and VG Hospital\nDTCP approved\nPrice: ₹22 Lakhs per cent\n\nSite visit / details: 9003787621\nFollow for daily Coimbatore homes and plots.\n\n#Shorts #Coimbatore #Thudiyalur #PlotForSale #DTCPApproved",
+  "hook": {
+    "type": "distance-fact-question",
+    "angle": "near-main-road-corner-site",
+    "format": "do-you-know-question"
+  },
+  "property": {
+    "location": "Amarajothi Nagar, Thudiyalur, Coimbatore",
+    "type": "Residential Plot",
+    "land": "4.35 cents",
+    "facing": "South West corner",
+    "approval": "DTCP",
+    "price": "22 Lakhs per cent",
+    "source": "https://www.youtube.com/watch?v=7l0W6ZburiQ"
+  },
+  "batch": "20261219",
+  "voice_text": "Mettupalayam Road la irundhu just anju nooru meter la, oru DTCP corner site theriyuma? Aana kelunga... Thudiyalur, Amarajothi Nagar la. Bus stand um, VG Hospital um nadandhe poalaam. Plus point enna na... Four point three five cents, South West corner site, DTCP approved. Ithu maathiri nalla sites daily paakka, follow button press pannunga. Cent ku twenty two lakhs. Site visit ku nine double zero three, seven eight seven, six two one ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Aana kelunga",
+      "text": "THUDIYALUR • AMARAJOTHI NAGAR"
+    },
+    {
+      "at_text": "Plus point enna na",
+      "text": "4.35 CENT • SW CORNER • DTCP"
+    }
+  ],
+  "music_index": 33,
+  "job_id": "20261219-01",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-19T07:42:23+05:30",
+  "branch": "autopost/20261219",
+  "r2_clip": "autopost/20261219-01/clip.mp4",
+  "r2_final": "autopost/20261219-01/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261219-01/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "smartbuycart7",
+    "slow_factor": 2.845,
+    "voice_seconds": 27.68,
+    "video_seconds": 28.53,
+    "turns": [
+      {
+        "t": 5.81,
+        "text": "THUDIYALUR • AMARAJOTHI NAGAR"
+      },
+      {
+        "t": 11.72,
+        "text": "4.35 CENT • SW CORNER • DTCP"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": {
+    "audio_id": "2467501950253308",
+    "title": "Make This Right (Instrumental)",
+    "artist": "Julia Gartha",
+    "query": "tamil instrumental",
+    "lufs": -16.6,
+    "mode": "baked",
+    "music_lufs": -18.0,
+    "volume": 1
+  },
+  "error": null,
+  "created_at": "2026-12-19T07:42:23+05:30"
+}
