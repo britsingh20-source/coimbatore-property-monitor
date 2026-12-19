@@ -83,3 +83,22 @@ def test_failure_never_raises(tmp_path, monkeypatch):
 def test_no_channel_configured_is_noop(tmp_path, monkeypatch):
     monkeypatch.delenv("TELEGRAM_PROMPT_CHANNEL", raising=False)
     assert tcp.post_to_channel(JOB, "TOKEN", None, tmp_path / "s.json") is None
+
+
+def test_detailed_prompt_has_no_phone_and_one_document_post(tmp_path, monkeypatch):
+    detailed = tcp.build_detailed_prompt(JOB)
+    assert "9003787621" not in detailed and "SITE VISIT" not in detailed
+    assert "VERIFIED PROPERTY INFORMATION" in detailed
+    calls = []
+    monkeypatch.setattr(tcp.requests, "post", lambda url, **kw: calls.append((url, kw)) or _Resp())
+    tcp.post_to_channel(JOB, "TOKEN", "@chan", tmp_path / "s.json")
+    assert len(calls) == 1 and calls[0][0].endswith("/sendDocument")
+    assert calls[0][1]["data"]["caption"].startswith("PROMPT\n")
+
+
+def test_caption_fits_telegram_limit():
+    job = json.loads(json.dumps(JOB))
+    job["verified_facts"] = ", ".join(f"Fact number {i} about the house is verified." for i in range(80))
+    msg, _ = tcp.build_channel_prompt(job)
+    cap = tcp.fit_caption(msg)
+    assert len(cap) <= 1024 and cap.endswith("Channel: AUTO") and "Price: ₹1.20 Crore" in cap

@@ -1,5 +1,7 @@
-"""Post a plain-text, fact-only copy of each property prompt to a public
-Telegram channel (TELEGRAM_PROMPT_CHANNEL) for Muse to read.
+"""Post each property prompt to a public Telegram channel
+(TELEGRAM_PROMPT_CHANNEL) for Muse: one post whose caption is the fact-only
+PROMPT block and whose attachment is the full detailed Gemini/Veo prompt
+(same as the owner's), with all phone numbers removed.
 
 Safety rules:
 - Bot token comes only from the TELEGRAM_BOT_TOKEN environment variable.
@@ -156,6 +158,42 @@ def build_channel_prompt(job: dict) -> tuple[str | None, str]:
     return message, "ok"
 
 
+CAPTION_LIMIT = 1024  # Telegram caption limit for sendDocument
+
+
+def fit_caption(message: str, limit: int = CAPTION_LIMIT) -> str:
+    """Keep the PROMPT block within Telegram's caption limit by dropping
+    whole facts from the end (the full facts stay in the attached prompt)."""
+    if len(message) <= limit:
+        return message
+    lines = message.split("\n")
+    idx = next((i for i, l in enumerate(lines) if l.startswith("Facts: ")), None)
+    if idx is not None:
+        facts = lines[idx][len("Facts: "):].split("; ")
+        while facts:
+            facts.pop()
+            lines[idx] = "Facts: " + "; ".join(facts) if facts else ""
+            candidate = "\n".join(l for l in lines if l)
+            if len(candidate) <= limit:
+                return candidate
+        lines = [l for l in lines if l]
+    candidate = "\n".join(lines)
+    return candidate if len(candidate) <= limit else ""
+
+
+def build_detailed_prompt(job: dict) -> str:
+    """The same detailed Gemini/Veo prompt the owner receives, with every
+    phone number removed (Muse adds each channel's own number later)."""
+    from veo_prompt import CONTACT_NUMBER, build_veo_prompt
+
+    text = build_veo_prompt(job)
+    text = text.replace(f"  |  SITE VISIT: {CONTACT_NUMBER}", "")
+    text = text.replace("Keep the location and contact number visible.", "Keep the location visible.")
+    text = text.replace("no third-party phone numbers", "no phone numbers")
+    text = _PHONE.sub("", text.replace(CONTACT_NUMBER, ""))
+    return text
+
+
 def _dedupe_key(job: dict) -> str:
     prop = job.get("property") or {}
     parts = (_project(job), _price(prop.get("price")), _area_location(job.get("property_location")))
@@ -199,20 +237,34 @@ def post_to_channel(job: dict, bot_token: str | None = None, channel: str | None
             print(f"Channel post skipped for {video_id}: already posted")
             return None
         if dry_run:
-            print(f"[dry-run] Would post to {channel}:\n{message}")
+            print(f"[dry-run] Would post to {channel}:\n--- caption ---\n{fit_caption(message)}"
+                  f"\n--- attached prompt ---\n{build_detailed_prompt(job)}")
             return None
         bot_token = (bot_token if bot_token is not None else os.environ.get("TELEGRAM_BOT_TOKEN", "")).strip()
         if not bot_token:
             print("TELEGRAM_BOT_TOKEN not set; skipping channel post.")
             return None
+        caption = fit_caption(message)
+        detailed = build_detailed_prompt(job)
+        if not caption or not detailed.strip():
+            print(f"Channel post skipped for {video_id}: could not build caption/prompt")
+            return None
+        url_free = re.sub(r"https?://\S+", "", caption + "\n" + detailed)
+        if _has_phone(url_free):
+            print(f"Channel post skipped for {video_id}: phone number detected")
+            return None
+        try:
+            from veo_prompt import telegram_filename
+            filename = telegram_filename(job)
+        except Exception:
+            filename = f"{video_id or 'property'}_prompt.txt"
+        if not filename.lower().endswith(".txt"):
+            filename += ".txt"
         response = requests.post(
-            f"https://api.telegram.org/bot{bot_token}/sendMessage",
-            data={
-                "chat_id": channel,
-                "text": message,
-                "link_preview_options": json.dumps({"is_disabled": True}),
-            },
-            timeout=30,
+            f"https://api.telegram.org/bot{bot_token}/sendDocument",
+            data={"chat_id": channel, "caption": caption},
+            files={"document": (filename, detailed.encode("utf-8"), "text/plain; charset=utf-8")},
+            timeout=60,
         )
         body = response.json() if response.content else {}
         if not response.ok or not body.get("ok"):
