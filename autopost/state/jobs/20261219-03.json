@@ -1,0 +1,72 @@
+{
+  "channel": "veeducbe7",
+  "caption": "🏠 ₹69 Lakhs 2BHK Independent House in Idikarai, Coimbatore — would you visit this property?\n\nSemi furnished, move-in ready sontha thani veedu! 🏡\n\n📍 Idikarai, Coimbatore\n🏠 2BHK independent house, semi furnished (TV unit, pooja cabinet, false ceiling, modular kitchen)\n📐 2.75 cents land • 1000 sq ft built-up\n🛁 2 attached bathrooms + outdoor toilet\n🚗 1 car parking\n💧 Borewell + 2 water sumps\n💰 ₹69 Lakhs\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 7845844721\n\n#CoimbatoreProperty #IdikaraiProperty #CoimbatoreRealEstate",
+  "yt_title": "₹69 Lakhs Semi Furnished 2BHK House | Idikarai Coimbatore #Shorts",
+  "yt_description": "Semi furnished 2BHK independent house for sale in Idikarai, Coimbatore.\n2.75 cents land • 1000 sq ft built-up\n2 bedrooms with attached bathrooms + outdoor toilet\nTV unit, pooja cabinet, false ceiling, modular kitchen\nBorewell + 2 water sumps • 1 car parking\nPrice: ₹69 Lakhs\n\nSite visit / details: 7845844721\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Idikarai #HouseForSale #2BHK",
+  "hook": {
+    "type": "move-in-ready",
+    "angle": "semi-furnished-just-bring-bags",
+    "format": "imperative-invite"
+  },
+  "property": {
+    "location": "Idikarai, Coimbatore",
+    "type": "Independent House",
+    "bhk": "2",
+    "land": "2.75 cents",
+    "built_up": "1000 sq ft",
+    "parking": "1 car",
+    "price": "69 Lakhs",
+    "source": "https://www.youtube.com/watch?v=yfO3z9n_4YE"
+  },
+  "batch": "20261219",
+  "voice_text": "Suitcase mattum eduthuttu vaanga, TV unit, modular kitchen, false ceiling ellam ready aa irukku! Enga irukku theriyuma... Coimbatore, Idikarai la thaan intha semi furnished rendu BHK thani veedu irukku. Ulla vaanga... Two point seven five cents, aayiram square feet. Rendu bedroom, rendukkum attached bathroom. Borewell, rendu sump, car parking. Ready veedu miss aagaama irukka follow pannunga. Price aruvathi onbathu lakhs. Seven eight four five, eight four four, seven two one ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Enga irukku theriyuma",
+      "text": "IDIKARAI • COIMBATORE"
+    },
+    {
+      "at_text": "Ulla vaanga",
+      "text": "2BHK • 1000 SQ FT • 2.75 CENTS"
+    }
+  ],
+  "music_index": 35,
+  "job_id": "20261219-03",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-19T21:29:43+05:30",
+  "branch": "autopost/20261219",
+  "r2_clip": "autopost/20261219-03/clip.mp4",
+  "r2_final": "autopost/20261219-03/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261219-03/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "veeducbe7",
+    "slow_factor": 3.005,
+    "voice_seconds": 29.28,
+    "video_seconds": 30.13,
+    "turns": [
+      {
+        "t": 5.77,
+        "text": "IDIKARAI • COIMBATORE"
+      },
+      {
+        "t": 12.04,
+        "text": "2BHK • 1000 SQ FT • 2.75 CENTS"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": {
+    "audio_id": "634316708789696",
+    "title": "Remembering When (Instrumental)",
+    "artist": "Global Genius",
+    "query": "instrumental",
+    "lufs": -11.5,
+    "mode": "baked",
+    "music_lufs": -18.0,
+    "volume": 1
+  },
+  "error": null,
+  "created_at": "2026-12-19T21:29:43+05:30"
+}
