@@ -706,7 +706,7 @@
       "video_id": "Wk1_a_IgZQY"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 804,
       "r2_key": "social-ready/eChfOB4E7uw.mp4",
       "sent_at": "2026-09-21T01:58:03.265198+00:00",
@@ -954,7 +954,7 @@
       "video_id": "xOPjWiJJ61c"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 549,
       "r2_key": "social-ready/M0iRDEf_DfQ.mp4",
       "sent_at": "2026-09-17T01:29:47.927453+00:00",
@@ -970,7 +970,7 @@
       "video_id": "9BzBTyvKXYE"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 590,
       "r2_key": "social-ready/CLp9Pohl8No.mp4",
       "sent_at": "2026-09-17T13:34:13.479979+00:00",
@@ -986,7 +986,7 @@
       "video_id": "hoxa4vl9o-g"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 600,
       "r2_key": "social-ready/CCAZi6SNB-g.mp4",
       "sent_at": "2026-09-17T14:53:15.603343+00:00",
@@ -1086,7 +1086,7 @@
       "video_id": "Xk9BaWyCghM"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 703,
       "r2_key": "social-ready/hXgwaBvJRjU.mp4",
       "sent_at": "2026-09-19T09:46:01.911573+00:00",
@@ -1096,7 +1096,7 @@
       "video_id": "hXgwaBvJRjU"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 711,
       "r2_key": "social-ready/zclTKyhfHyE.mp4",
       "sent_at": "2026-09-19T13:05:34.247676+00:00",
@@ -1106,7 +1106,7 @@
       "video_id": "zclTKyhfHyE"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 713,
       "r2_key": "social-ready/N8OFO4_0LwY.mp4",
       "sent_at": "2026-09-19T13:06:41.719166+00:00",
@@ -1200,7 +1200,7 @@
       "video_id": "CAOQ6QqzuB8"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 812,
       "r2_key": "social-ready/6aIppls2lBU.mp4",
       "sent_at": "2026-09-21T06:31:24.314451+00:00",
@@ -1246,7 +1246,7 @@
       "video_id": "BxSFOoXOLXE"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 872,
       "r2_key": "social-ready/TJ2hnhs0k88.mp4",
       "sent_at": "2026-09-22T10:04:32.840350+00:00",
@@ -1262,7 +1262,7 @@
       "video_id": "VGow3nawwPM"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 892,
       "r2_key": "social-ready/ouPPfBoU6WU.mp4",
       "sent_at": "2026-09-22T22:18:02.529176+00:00",
@@ -1296,7 +1296,7 @@
       "video_id": "kASVxzODaoU"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 958,
       "r2_key": "social-ready/gIXueoGyB5s.mp4",
       "sent_at": "2026-09-23T23:16:32.897043+00:00",
@@ -1480,7 +1480,7 @@
       "video_id": "lCGeuHSd4jM"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 9,
       "r2_key": "social-ready/TxfvE75rWNg.mp4",
       "sent_at": "2026-10-01T18:40:08.461409+00:00",
@@ -1490,7 +1490,7 @@
       "video_id": "TxfvE75rWNg"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 14,
       "r2_key": "social-ready/K7nJbjEMB9U.mp4",
       "sent_at": "2026-10-01T22:58:27.846161+00:00",
@@ -1500,7 +1500,7 @@
       "video_id": "K7nJbjEMB9U"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 16,
       "r2_key": "social-ready/OaoigaZDwus.mp4",
       "sent_at": "2026-10-01T22:58:38.995193+00:00",
@@ -1882,7 +1882,7 @@
       "video_id": "gUELE_ESgyo"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 454,
       "r2_key": "social-ready/_XlBaYbZqaY.mp4",
       "sent_at": "2026-10-22T22:44:11.185343+00:00",
@@ -2048,7 +2048,7 @@
       "video_id": "voH9LDM3aDE"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 586,
       "r2_key": "social-ready/7erMTCS8VK0.mp4",
       "sent_at": "2026-10-28T13:59:25.328149+00:00",
@@ -2094,7 +2094,7 @@
       "video_id": "G33iOmnTabo"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 642,
       "r2_key": "social-ready/ezmLsAuE0i0.mp4",
       "sent_at": "2026-11-01T16:53:21.201721+00:00",
@@ -2104,7 +2104,7 @@
       "video_id": "ezmLsAuE0i0"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 645,
       "r2_key": "social-ready/LzHwTZFDKfo.mp4",
       "sent_at": "2026-11-02T00:44:12.467004+00:00",
@@ -2133,7 +2133,7 @@
       "telegram_file_unique_id": "AgADDSAAAlRJUVc",
       "uploaded_at": "2026-11-04T02:34:34.548523+00:00",
       "video_id": "ztI2VOGnHyU",
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone"
+      "prompt_delete_error": "Unauthorized"
     },
     {
       "prompt_message_id": 675,
@@ -2166,7 +2166,7 @@
       "video_id": "oNyfrlOT6mw"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 698,
       "r2_key": "social-ready/IEV-WjbHU1o.mp4",
       "sent_at": "2026-11-06T06:45:56.002996+00:00",
@@ -2254,7 +2254,7 @@
       "video_id": "wiRxG9UuOuk"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 794,
       "r2_key": "social-ready/q7a4VD-Cp5Q.mp4",
       "sent_at": "2026-11-08T00:00:27.612235+00:00",
@@ -2282,7 +2282,7 @@
       "video_id": "az4UNCgYpAc"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 811,
       "r2_key": "social-ready/aElEVXbu_Uk.mp4",
       "sent_at": "2026-11-08T10:18:01.250023+00:00",
@@ -2808,7 +2808,7 @@
       "video_id": "WXGlAwWYA1M"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 1209,
       "r2_key": "social-ready/lTm_inciGAM.mp4",
       "sent_at": "2026-11-18T21:26:32.742140+00:00",
@@ -2854,7 +2854,7 @@
       "video_id": "Q0kiE-DhG3A"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 1242,
       "r2_key": "social-ready/qgU5Mxn3byE.mp4",
       "sent_at": "2026-11-19T13:02:27.886546+00:00",
@@ -2870,7 +2870,7 @@
       "video_id": "b_NDRvRQeEU"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 1258,
       "r2_key": "social-ready/8b4qeCb3aOs.mp4",
       "sent_at": "2026-11-19T21:30:36.958055+00:00",
@@ -2898,7 +2898,7 @@
       "video_id": "BxvEp8QrmWo"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 1275,
       "r2_key": "social-ready/q7a2NvooQik.mp4",
       "sent_at": "2026-11-20T11:35:08.808741+00:00",
@@ -2908,7 +2908,7 @@
       "video_id": "q7a2NvooQik"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 1292,
       "r2_key": "social-ready/YQCQAHoJrcE.mp4",
       "sent_at": "2026-11-21T09:46:44.650736+00:00",
@@ -2978,7 +2978,7 @@
       "video_id": "QObu-3ZZuDI"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 1332,
       "r2_key": "social-ready/_bzICupk000.mp4",
       "sent_at": "2026-11-22T11:20:09.475670+00:00",
@@ -3006,7 +3006,7 @@
       "video_id": "R_rw4XOY0fk"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 1355,
       "r2_key": "social-ready/g_uK2o_tBdQ.mp4",
       "sent_at": "2026-11-23T09:01:05.000641+00:00",
@@ -3016,7 +3016,7 @@
       "video_id": "g_uK2o_tBdQ"
     },
     {
-      "prompt_delete_error": "Bad Request: message can't be deleted for everyone",
+      "prompt_delete_error": "Unauthorized",
       "prompt_message_id": 1357,
       "r2_key": "social-ready/mf9mWEbJOf8.mp4",
       "sent_at": "2026-11-23T09:01:16.766319+00:00",
