@@ -103,6 +103,33 @@
       "channel": "@cbepropertyprompts",
       "message_id": 14,
       "posted_at": "2026-12-20T18:59:34.736939+00:00"
+    },
+    {
+      "video_id": "GLJROfVhwcY",
+      "key": "|95lakhs|karamadaicoimbatore",
+      "area": "Karamadai",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 15,
+      "posted_at": "2026-12-20T20:11:00.875025+00:00"
+    },
+    {
+      "video_id": "Xnt1oF3jNVw",
+      "key": "|rs1990lakhspercent|vadavallicoimbatore",
+      "area": "Vadavalli",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 16,
+      "posted_at": "2026-12-20T20:11:02.764626+00:00"
+    },
+    {
+      "video_id": "o9yy9I2w2uA",
+      "key": "|185crore|saravanampatticoimbatore",
+      "area": "Saravanampatti",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 17,
+      "posted_at": "2026-12-20T20:11:05.989286+00:00"
     }
   ]
 }
