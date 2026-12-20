@@ -5,7 +5,12 @@ PROMPT block and whose attachment is the full detailed Gemini/Veo prompt
 
 Safety rules:
 - Bot token comes only from the TELEGRAM_BOT_TOKEN environment variable.
-- Price, Location and Type are compulsory; otherwise the prompt is skipped.
+- Price, Location, Type and the YouTube link are compulsory; otherwise the
+  prompt is skipped.
+- Each prompt carries an `Area:` line (Karamadai / Vadavalli / Saravanampatti /
+  Idigarai, from config/area_zones.json) and `Channel:` set to that area's
+  Instagram channel; properties outside the four zones get Area: Other and
+  Channel: AUTO.
 - Only fields already verified in the job are used; unknown fields are omitted.
 - Phone numbers are never included (Muse adds each channel's own number).
 - One post per property, tracked in data/telegram_channel_posted.json.
@@ -21,6 +26,8 @@ from pathlib import Path
 import re
 
 import requests
+
+from area_zones import classify_job
 
 JOBS = Path("data/video_jobs")
 DEFAULT_STATE = Path("data/telegram_channel_posted.json")
@@ -128,7 +135,12 @@ def build_channel_prompt(job: dict) -> tuple[str | None, str]:
     price = _price(prop.get("price"))
     location = _area_location(job.get("property_location"))
     ptype = _type(prop.get("property_type"))
-    missing = [name for name, value in (("Price", price), ("Location", location), ("Type", ptype)) if not value]
+    youtube = _youtube(job.get("source_url"))
+    missing = [
+        name for name, value in (
+            ("Price", price), ("Location", location), ("Type", ptype), ("YouTube", youtube),
+        ) if not value
+    ]
     if missing:
         return None, "missing compulsory " + ", ".join(missing)
 
@@ -136,6 +148,8 @@ def build_channel_prompt(job: dict) -> tuple[str | None, str]:
     project = _project(job)
     if project:
         lines.append(f"Project: {project}")
+    zone = classify_job(job)
+    lines.append(f"Area: {zone['area']}")
     lines.append(f"Location: {location}")
     lines.append(f"Type: {ptype}")
     land = _clean_field(prop.get("land_area"))
@@ -148,10 +162,8 @@ def build_channel_prompt(job: dict) -> tuple[str | None, str]:
     facts = _facts(job.get("verified_facts"))
     if facts:
         lines.append("Facts: " + "; ".join(facts))
-    youtube = _youtube(job.get("source_url"))
-    if youtube:
-        lines.append(f"YouTube: {youtube}")
-    lines.append("Channel: AUTO")
+    lines.append(f"YouTube: {youtube}")
+    lines.append(f"Channel: {zone['channel']}")
     message = "\n".join(lines)
     if _has_phone(message.replace(youtube, "")):
         return None, "phone number detected in prompt"
@@ -220,7 +232,8 @@ def already_posted(job: dict, state: dict) -> bool:
 
 
 def post_to_channel(job: dict, bot_token: str | None = None, channel: str | None = None,
-                    state_path: Path = DEFAULT_STATE, dry_run: bool = False) -> int | None:
+                    state_path: Path = DEFAULT_STATE, dry_run: bool = False,
+                    source: str = "new") -> int | None:
     """Post one job to the channel. Never raises; returns message_id or None."""
     video_id = str(job.get("video_id") or "").strip()
     try:
@@ -275,6 +288,8 @@ def post_to_channel(job: dict, bot_token: str | None = None, channel: str | None
         state.setdefault("posted", []).append({
             "video_id": video_id,
             "key": _dedupe_key(job),
+            "area": classify_job(job)["area"],
+            "source": source,
             "channel": channel,
             "message_id": message_id,
             "posted_at": datetime.now(timezone.utc).isoformat(),

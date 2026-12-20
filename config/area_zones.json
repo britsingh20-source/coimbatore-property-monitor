@@ -1,0 +1,212 @@
+{
+  "_note": "Four focus areas, one Instagram channel each. A property is placed in a zone by its verified location: locality names are matched first (most specific wins), then the 'road side' aliases. Anything else is Area: Other / Channel: AUTO. A road-side match is ignored when the location also names a place in road_side_exclude (e.g. the Annur-Mettupalayam road).",
+  "zones": [
+    {
+      "area": "Karamadai",
+      "channel": "smartbuycart7",
+      "localities": {
+        "Karamadai": [
+          "karamadai",
+          "karmadai",
+          "karamadi",
+          "kaaramadai",
+          "காரமடை"
+        ],
+        "Bilichi": [
+          "bilichi",
+          "bilichy",
+          "pilichi",
+          "பிளிச்சி"
+        ],
+        "Velliankadu": [
+          "velliankadu",
+          "velliyankadu",
+          "vellianggadu",
+          "வெள்ளியங்காடு"
+        ],
+        "Chinnathadagam": [
+          "chinnathadagam",
+          "chinna thadagam",
+          "சின்னதடாகம்",
+          "சின்ன தடாகம்"
+        ]
+      },
+      "road_side": [
+        "mettupalayam road",
+        "mtp road",
+        "mettupalayam main road",
+        "மேட்டுப்பாளையம் சாலை",
+        "மேட்டுப்பாளையம் ரோடு"
+      ],
+      "road_side_exclude": [
+        "annur",
+        "pogalur",
+        "sirumugai",
+        "அன்னூர்"
+      ],
+      "search_terms": [
+        "Karamadai",
+        "Bilichi",
+        "Velliankadu",
+        "Chinnathadagam",
+        "Mettupalayam Road"
+      ]
+    },
+    {
+      "area": "Vadavalli",
+      "channel": "kathavuen",
+      "localities": {
+        "Vadavalli": [
+          "vadavalli",
+          "vadavali",
+          "vadavally",
+          "wadavalli",
+          "vada valli",
+          "வடவள்ளி"
+        ],
+        "Koundampalayam": [
+          "koundampalayam",
+          "kavundampalayam",
+          "goundampalayam",
+          "gowndampalayam",
+          "கவுண்டம்பாளையம்"
+        ],
+        "Edayarpalayam": [
+          "edayarpalayam",
+          "idayarpalayam",
+          "edaiyarpalayam",
+          "இடையர்பாளையம்"
+        ],
+        "Veerakeralam": [
+          "veerakeralam",
+          "veera keralam",
+          "வீரகேரளம்"
+        ],
+        "Marudhamalai": [
+          "marudhamalai",
+          "maruthamalai",
+          "marudamalai",
+          "மருதமலை"
+        ]
+      },
+      "road_side": [
+        "marudhamalai road",
+        "maruthamalai road",
+        "marudamalai road",
+        "மருதமலை சாலை",
+        "மருதமலை ரோடு"
+      ],
+      "road_side_exclude": [],
+      "search_terms": [
+        "Vadavalli",
+        "Koundampalayam",
+        "Edayarpalayam",
+        "Veerakeralam",
+        "Marudhamalai Road"
+      ]
+    },
+    {
+      "area": "Saravanampatti",
+      "channel": "veeducbe7",
+      "localities": {
+        "Saravanampatti": [
+          "saravanampatti",
+          "saravanampatty",
+          "saranampatti",
+          "saravanam patti",
+          "சரவணம்பட்டி"
+        ],
+        "Kalapatti": [
+          "kalapatti",
+          "kalapathy",
+          "kalapatty",
+          "காளப்பட்டி"
+        ],
+        "Vilankurichi": [
+          "vilankurichi",
+          "vilankurichy",
+          "vilankuruchi",
+          "விளாங்குறிச்சி"
+        ],
+        "Keeranatham": [
+          "keeranatham",
+          "keeranattham",
+          "keeranatham it park",
+          "கீரணத்தம்"
+        ],
+        "Cheran Ma Nagar": [
+          "cheran ma nagar",
+          "cheranmanagar",
+          "cheran managar",
+          "சேரன் மா நகர்"
+        ]
+      },
+      "road_side": [
+        "sathy road",
+        "sathyamangalam road",
+        "sathy main road",
+        "சத்தி சாலை",
+        "சத்தி ரோடு"
+      ],
+      "road_side_exclude": [
+        "ganeshapuram",
+        "annur",
+        "sathyamangalam route",
+        "அன்னூர்"
+      ],
+      "search_terms": [
+        "Saravanampatti",
+        "Kalapatti",
+        "Vilankurichi",
+        "Keeranatham",
+        "Cheran Ma Nagar"
+      ]
+    },
+    {
+      "area": "Idigarai",
+      "channel": "veeduvaanga",
+      "localities": {
+        "Idigarai": [
+          "idigarai",
+          "idigirai",
+          "edigarai",
+          "idikarai",
+          "idigrai",
+          "இடிகரை"
+        ],
+        "Thudiyalur": [
+          "thudiyalur",
+          "thudiyaloor",
+          "துடியலூர்"
+        ],
+        "Vellakinar": [
+          "vellakinar",
+          "vellakkinar",
+          "vellakinaru",
+          "வெள்ளக்கிணர்"
+        ],
+        "GN Mills": [
+          "gn mills",
+          "g n mills",
+          "g.n. mills",
+          "g.n.mills",
+          "ஜி என் மில்ஸ்"
+        ],
+        "Somayampalayam": [
+          "somayampalayam",
+          "somaiyampalayam",
+          "சோமையம்பாளையம்"
+        ]
+      },
+      "road_side": [],
+      "road_side_exclude": [],
+      "search_terms": [
+        "Idigarai",
+        "Thudiyalur",
+        "Vellakinar",
+        "GN Mills",
+        "Somayampalayam"
+      ]
+    }
+  ]
+}

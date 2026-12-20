@@ -1,5 +1,6 @@
 import os
 
+from area_search import search_areas
 from location_matcher import match_location
 from metadata_prefilter import build_analysis_queue
 from property_analyzer import RetryableAnalysisError
@@ -42,6 +43,10 @@ def run() -> None:
     state = load_state()
     recent = monitor_channels()
     recent_ids = {video["video_id"] for video in recent}
+    # Per-area search (Karamadai / Vadavalli / Saravanampatti / Idigarai zones).
+    area_videos = [v for v in search_areas() if v["video_id"] not in recent_ids]
+    recent += area_videos
+    recent_ids |= {video["video_id"] for video in area_videos}
     videos = recent + [
         video for video in legacy_retry_videos()
         if video["video_id"] not in recent_ids

@@ -1,0 +1,76 @@
+name: Area Daily Supply (@cbepropertyprompts)
+
+# Makes sure Karamadai, Vadavalli, Saravanampatti and Idigarai each get at
+# least one prompt on the public channel every day (IST). Areas that already
+# had a new posting today are left alone; the rest get the best recent,
+# never-sent listing from that area. Bright's own Telegram messages are not
+# touched.
+
+on:
+  schedule:
+    - cron: "20 10 * * *"   # 15:50 IST
+    - cron: "20 16 * * *"   # 21:50 IST (catch-up if the first run had a failure)
+  workflow_dispatch:
+    inputs:
+      test_area:
+        description: "Post one test prompt for this area now (even if it already had one today)"
+        type: choice
+        default: "none"
+        options: ["none", "Karamadai", "Vadavalli", "Saravanampatti", "Idigarai", "all four"]
+      dry_run:
+        description: "Only print the prompts, do not post"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: property-automation-state
+  cancel-in-progress: false
+
+jobs:
+  supply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Top up areas on the public channel
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_PROMPT_CHANNEL: ${{ vars.TELEGRAM_PROMPT_CHANNEL }}
+          TEST_AREA: ${{ inputs.test_area || 'none' }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=()
+          [[ "${DRY_RUN}" == "true" ]] && args+=(--dry-run)
+          case "${TEST_AREA}" in
+            none) python area_daily_supply.py "${args[@]}" ;;
+            "all four")
+              for area in Karamadai Vadavalli Saravanampatti Idigarai; do
+                python area_daily_supply.py "${args[@]}" --test-area "$area"
+              done ;;
+            *) python area_daily_supply.py "${args[@]}" --test-area "${TEST_AREA}" ;;
+          esac
+      - name: Commit channel duplicate tracker
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "property-monitor-bot"
+          git config user.email "actions@github.com"
+          git add data/telegram_channel_posted.json 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "No channel state change."
+          else
+            git commit -m "Record area supply channel posts [automated]"
+            git pull --rebase
+            git push
+          fi

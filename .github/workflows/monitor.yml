@@ -29,6 +29,10 @@ on:
       - "location_matcher.py"
       - "config/channels.json"
       - "config/locations.json"
+      - "config/area_zones.json"
+      - "area_zones.py"
+      - "area_search.py"
+      - "telegram_channel_prompt.py"
 
 concurrency:
   group: property-automation-state
@@ -81,7 +85,7 @@ jobs:
           git config user.name "property-monitor-bot"
           git config user.email "actions@github.com"
           before_commit="$(git rev-parse HEAD)"
-          git add data/properties.csv data/state.json data/video_jobs || true
+          git add data/properties.csv data/state.json data/video_jobs data/area_search_state.json 2>/dev/null || git add data/properties.csv data/state.json data/video_jobs || true
           if git diff --staged --quiet; then
             echo "No monitor changes to commit."
           else

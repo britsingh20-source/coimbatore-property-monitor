@@ -23,6 +23,7 @@ def test_exact_format_without_phone():
     assert reason == "ok"
     assert msg.splitlines() == [
         "PROMPT",
+        "Area: Vadavalli",
         "Location: Vadavalli South, Coimbatore",
         "Type: Independent House",
         "Land: 3.5 Cents",
@@ -30,7 +31,7 @@ def test_exact_format_without_phone():
         "Approval: DTCP Approved",
         "Facts: 3 bedrooms with attached bathrooms; Borewell and Siruvani water",
         "YouTube: https://www.youtube.com/watch?v=abc123",
-        "Channel: AUTO",
+        "Channel: kathavuen",
     ]
     assert "9876543210" not in msg
 
@@ -43,6 +44,33 @@ def test_missing_compulsory_fields_skip():
     job = json.loads(json.dumps(JOB))
     job["property_location"] = "Coimbatore"
     assert tcp.build_channel_prompt(job)[0] is None
+    job = json.loads(json.dumps(JOB))
+    job["source_url"] = ""
+    msg, reason = tcp.build_channel_prompt(job)
+    assert msg is None and "YouTube" in reason
+
+
+def test_area_and_channel_per_zone():
+    cases = {
+        "Teachers Colony, Karamadai, Coimbatore": ("Karamadai", "smartbuycart7"),
+        "Bilichi, Coimbatore": ("Karamadai", "smartbuycart7"),
+        "P&T Colony, Kavundampalayam": ("Vadavalli", "kathavuen"),
+        "Keeranatham, Saravanampatti, Coimbatore": ("Saravanampatti", "veeducbe7"),
+        "Cheran Ma Nagar, Coimbatore": ("Saravanampatti", "veeducbe7"),
+        "Thoppampatti, Thudiyalur, Coimbatore": ("Idigarai", "veeduvaanga"),
+        "GN Mills, Coimbatore": ("Idigarai", "veeduvaanga"),
+        "Singanallur, Coimbatore": ("Other", "AUTO"),
+        # Annur-Mettupalayam road is not the Karamadai-side Mettupalayam Road
+        "Pogalur, Annur to Mettupalayam Road, Coimbatore": ("Other", "AUTO"),
+        "Mettupalayam Road, Vellamalai, Coimbatore": ("Karamadai", "smartbuycart7"),
+    }
+    for location, (area, channel) in cases.items():
+        job = json.loads(json.dumps(JOB))
+        job["property_location"] = location
+        msg, reason = tcp.build_channel_prompt(job)
+        assert reason == "ok", location
+        assert f"Area: {area}" in msg.splitlines(), location
+        assert msg.splitlines()[-1] == f"Channel: {channel}", location
 
 
 def test_type_mapping():
@@ -101,4 +129,4 @@ def test_caption_fits_telegram_limit():
     job["verified_facts"] = ", ".join(f"Fact number {i} about the house is verified." for i in range(80))
     msg, _ = tcp.build_channel_prompt(job)
     cap = tcp.fit_caption(msg)
-    assert len(cap) <= 1024 and cap.endswith("Channel: AUTO") and "Price: ₹1.20 Crore" in cap
+    assert len(cap) <= 1024 and cap.endswith("Channel: kathavuen") and "Price: ₹1.20 Crore" in cap
