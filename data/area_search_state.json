@@ -1,0 +1,24 @@
+{
+  "areas": {
+    "Karamadai": {
+      "last_search_at": "2026-12-20T03:02:28.799621+00:00",
+      "last_found": 10,
+      "last_error": ""
+    },
+    "Vadavalli": {
+      "last_search_at": "2026-12-20T03:02:28.799621+00:00",
+      "last_found": 9,
+      "last_error": ""
+    },
+    "Saravanampatti": {
+      "last_search_at": "2026-12-20T03:02:28.799621+00:00",
+      "last_found": 9,
+      "last_error": ""
+    },
+    "Idigarai": {
+      "last_search_at": "2026-12-20T03:02:28.799621+00:00",
+      "last_found": 8,
+      "last_error": ""
+    }
+  }
+}
