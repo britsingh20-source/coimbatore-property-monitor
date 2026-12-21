@@ -193,6 +193,33 @@
       "channel": "@cbepropertyprompts",
       "message_id": 25,
       "posted_at": "2026-12-21T19:32:18.451365+00:00"
+    },
+    {
+      "video_id": "sZ7YPGDdj9E",
+      "key": "|1990lakhspercent|maruthamalairoadcoimbatore",
+      "area": "Vadavalli",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 26,
+      "posted_at": "2026-12-21T19:51:50.284328+00:00"
+    },
+    {
+      "video_id": "ZV7VSoYv910",
+      "key": "|145crorenegotiable|viswasapurambusstopcoimbatore",
+      "area": "Saravanampatti",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 27,
+      "posted_at": "2026-12-21T19:51:52.762927+00:00"
+    },
+    {
+      "video_id": "sUUaMpqzK88",
+      "key": "|69lakhs|idikaraicoimbatore",
+      "area": "Idigarai",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 28,
+      "posted_at": "2026-12-21T19:51:55.026154+00:00"
     }
   ]
 }
