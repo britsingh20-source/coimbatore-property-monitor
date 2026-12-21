@@ -19,7 +19,9 @@ Slots (IST): 07:00 · 10:00 · 13:00 · 18:00 · 20:00 · 21:30. Each channel po
 ## Muse videos (from 21 Dec 2026)
 
 Muse makes the video from the @cbepropertyprompts post. Bright sends it to the Telegram bot with caption
-`VIDEO_ID: <id>` (the id is the start of the prompt file name, `<id>-gemini-veo-prompt.txt`).
+`VIDEO_ID: <id>` (the id is the start of the prompt file name, `<id>-gemini-veo-prompt.txt`). Without an ID,
+`muse_match.py` matches it from Muse's own voice + 3 frames against the newest 60 pending prompts (Gemini, 0.8+ confidence);
+if unsure it stays parked. Workflow **Muse - match a parked video** re-runs that for any R2 key.
 `telegram_r2_ingest.py` parks it in R2 `muse-inbox/<id>.mp4`. The old R2 publisher never touches `muse-inbox/`,
 so it is never posted with Muse's own sound. Only `MANUAL_PUBLISH` videos still go to `social-ready/`.
 

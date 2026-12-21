@@ -326,6 +326,35 @@ def _recover_edited_manual_upload(
     return True
 
 
+def _muse_auto_match(content: bytes, queue: dict, pending_ids: list, unique_id: str, key: str,
+                     update_id: int, now: str, state: dict) -> bool:
+    """Muse video sent without VIDEO_ID: find its prompt from Muse's own voice + frames."""
+    try:
+        from muse_match import match
+        video_id, details = match(content, queue, pending_ids)
+    except Exception as error:  # matching is best-effort; the video stays parked
+        print(f"Muse auto-match failed for {unique_id}: {error}")
+        return False
+    if not video_id:
+        print(f"Muse auto-match not confident for {unique_id}: {details}")
+        return False
+    state["files"][unique_id] = {
+        "status": "uploaded_exact_video_id",
+        "video_id": video_id,
+        "r2_key": key,
+        "size": len(content),
+        "update_id": update_id,
+        "uploaded_at": now,
+        "paired_by": "muse_audio_match",
+        "match": details,
+    }
+    prompt = next((p for p in queue.get("prompts", []) if p.get("video_id") == video_id), None)
+    if prompt is not None:
+        prompt.update({"status": "assigned_to_r2_upload", "r2_key": key,
+                       "telegram_file_unique_id": unique_id, "uploaded_at": now})
+    return True
+
+
 def ingest() -> int:
     token = _required("TELEGRAM_BOT_TOKEN")
     chat_id = _required("TELEGRAM_CHAT_ID")
@@ -757,6 +786,14 @@ def ingest() -> int:
                 "\"add voice to the Muse videos\" - your voice is added, then you approve."
             )
             print(f"Telegram video {unique_id} -> {key}; exact VIDEO_ID {explicit_video_id}")
+        elif key.startswith(MUSE_PREFIX) and _muse_auto_match(response.content, queue, pending_ids, unique_id, key, update_id, now, state):
+            matched = state["files"][unique_id]
+            confirmation = (
+                f"✅ Muse video received and matched automatically\n"
+                f"VIDEO_ID: {matched['video_id']}\nSaved: {key}\n"
+                "It will NOT be posted with Muse's sound. Claude adds your voice and sends you the preview."
+            )
+            print(f"Telegram video {unique_id} -> {key}; Muse auto-match {matched['video_id']}")
         else:
             state["files"][unique_id] = {
                 "status": "uploaded_awaiting_video_id",

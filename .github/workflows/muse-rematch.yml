@@ -1,0 +1,43 @@
+name: Muse - match a parked video to its prompt
+
+# For a Telegram video already in R2 that has no VIDEO_ID. Leave video_id empty to match it
+# from Muse's own voice + frames. Moves it to muse-inbox/ for the Claude voiceover check. Never publishes.
+on:
+  workflow_dispatch:
+    inputs:
+      r2_key: { description: "R2 key, e.g. social-ready/telegram-XXXX.mp4", required: true }
+      video_id: { description: "VIDEO_ID if known (optional)", required: false, default: "" }
+
+permissions:
+  contents: write
+
+concurrency:
+  group: property-automation-state
+  cancel-in-progress: false
+
+jobs:
+  rematch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - run: pip install -q -r requirements.txt
+      - name: Match and move
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python muse_rematch.py --r2-key "${{ inputs.r2_key }}" --video-id "${{ inputs.video_id }}"
+      - name: Commit state
+        run: |
+          git config user.name "property-social-bot"; git config user.email "actions@github.com"
+          git add data/telegram_ingest_state.json data/telegram_prompt_queue.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Muse rematch: ${{ inputs.r2_key }} [automated]"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done
+          exit 1
