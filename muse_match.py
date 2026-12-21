@@ -2,7 +2,7 @@
 
 Muse reads the prompt from @cbepropertyprompts and its own voice speaks the property details,
 so a small audio track (plus three small frames) is enough to tell which prompt it was.
-Only the newest pending prompts are candidates. Returns a VIDEO_ID only when Gemini is confident.
+All pending prompts are candidates (newest first). Returns a VIDEO_ID only when Gemini is confident.
 """
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from pathlib import Path
 
 MODEL = os.environ.get("GEMINI_MUSE_MATCH_MODEL", "gemini-2.5-flash")
 MIN_CONFIDENCE = float(os.environ.get("MUSE_MATCH_MIN_CONFIDENCE", "0.8"))
-MAX_CANDIDATES = int(os.environ.get("MUSE_MATCH_CANDIDATES", "60"))
+MAX_CANDIDATES = int(os.environ.get("MUSE_MATCH_CANDIDATES", "1000"))
 MISSING = {"", "NOT SPECIFIED", "UNKNOWN", "N/A", "NONE", "NULL"}
 
 
@@ -77,6 +77,7 @@ def match(video_bytes: bytes, queue: dict, pending_ids: list[str]) -> tuple[str,
         "This is a short AI-made property video (Coimbatore, Tamil/Thanglish/English voice). "
         "Using what the voice says and what the frames show (on-screen text, plot/house type), pick which ONE "
         "listing below it was made from. Match on location, price, size, type and facing. "
+        "Listings are newest first; if several listings are the same project with the same facts, pick the newest one. "
         "If none clearly fits, return an empty video_id.\n\nListings:\n" + listing +
         '\n\nReply only with JSON: {"video_id": "...", "confidence": 0.0-1.0, "heard": "short summary"}'
     )
