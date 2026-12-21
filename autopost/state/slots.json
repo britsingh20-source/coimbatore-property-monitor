@@ -108,6 +108,8 @@
     "07:30": "empty-queue",
     "ungal-veetu-pillai 11:00": "empty-queue",
     "12:30": "empty-queue",
-    "19:00": "empty-queue"
+    "19:00": "empty-queue",
+    "ungal-veetu-pillai 20:00": "empty-queue",
+    "21:00": "empty-queue"
   }
 }
