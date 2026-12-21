@@ -1,1 +1,11 @@
-{}
+{
+  "17977205409079109": {
+    "channel": "smartbuycart7",
+    "media": "17972199357236617",
+    "dm": false,
+    "dm_error": "(#10) App is missing the `instagram_manage_messages` permission to access Instagram user information.",
+    "public": false,
+    "public_error": "(#100) Missing Permission",
+    "at": "2026-12-21T13:24:31.333398+00:00"
+  }
+}
