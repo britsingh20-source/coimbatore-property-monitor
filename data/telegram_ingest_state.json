@@ -776,13 +776,22 @@
     },
     "AgADjCEAAmSZyFQ": {
       "duplicate_of": "AgADriEAAmSZyFQ",
+      "match": {
+        "confidence": 0.95,
+        "heard": "3 BHK villa near L&T Bypass, Karpagam College, Coimbatore, priced around 1.15 Crore.",
+        "video_id": "a2dmQiUUnEg"
+      },
+      "paired_at": "2026-12-21T03:03:08.600571+00:00",
+      "paired_by": "muse_rematch",
+      "previous_r2_key": "social-ready/telegram-AgADjCEAAmSZyFQ.mp4",
       "quarantine_reason": "older duplicate of user-confirmed latest Telegram upload",
       "quarantined_at": "2026-09-03T04:58:55.690Z",
-      "r2_key": "social-ready/telegram-AgADjCEAAmSZyFQ.mp4",
+      "r2_key": "muse-inbox/a2dmQiUUnEg.mp4",
       "size": 18979535,
-      "status": "quarantined_duplicate_resend",
+      "status": "uploaded_exact_video_id",
       "update_id": 789574074,
-      "uploaded_at": "2026-09-03T04:57:19.923756+00:00"
+      "uploaded_at": "2026-09-03T04:57:19.923756+00:00",
+      "video_id": "a2dmQiUUnEg"
     },
     "AgADkCIAArd1WFQ": {
       "paired_at": "2026-08-24T06:08:27.176Z",
