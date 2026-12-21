@@ -23,6 +23,10 @@ from manual_video_intake import (
 STATE_PATH = Path(os.environ.get("TELEGRAM_INGEST_STATE", "data/telegram_ingest_state.json"))
 QUEUE_PATH = Path(os.environ.get("TELEGRAM_PROMPT_QUEUE", "data/telegram_prompt_queue.json"))
 PREFIX = os.environ.get("R2_SOCIAL_PREFIX", "social-ready/").strip().lstrip("/")
+# Muse-made property videos (Dec 2026): parked here, never auto-published with Muse's own sound.
+# Claude adds Bright's ElevenLabs voice through autopost/ (job.json "clip_r2_key"), then he approves.
+# Only MANUAL_PUBLISH videos still go to social-ready/ for the old direct publisher.
+MUSE_PREFIX = os.environ.get("R2_MUSE_PREFIX", "muse-inbox/").strip().lstrip("/")
 MAX_BYTES = int(os.environ.get("TELEGRAM_MAX_VIDEO_BYTES", str(20 * 1024 * 1024)))
 
 
@@ -458,7 +462,10 @@ def ingest() -> int:
                 token,
                 chat_id,
                 f"✅ Previous video paired exactly\nVIDEO_ID: {standalone_video_id}\n"
-                f"R2: {paired['r2_key']}\nSocial publishing can now continue.",
+                f"R2: {paired['r2_key']}\n"
+                + ("Open Claude to add your voice before posting."
+                   if str(paired.get("r2_key", "")).startswith(MUSE_PREFIX)
+                   else "Social publishing can now continue."),
             )
             print(
                 f"Standalone VIDEO_ID {standalone_video_id} paired to "
@@ -647,7 +654,8 @@ def ingest() -> int:
         safe_unique_id = re.sub(r"[^A-Za-z0-9_-]+", "-", unique_id).strip("-")
         generated_manual_id = manual_video_id(unique_id) if manual_requested else ""
         key_name = generated_manual_id or explicit_video_id or f"telegram-{safe_unique_id}"
-        key = f"{PREFIX.rstrip('/')}/{key_name}.mp4"
+        target_prefix = PREFIX if manual_requested else MUSE_PREFIX
+        key = f"{target_prefix.rstrip('/')}/{key_name}.mp4"
         with tempfile.NamedTemporaryFile(prefix="telegram-property-", suffix=".mp4") as handle:
             handle.write(response.content)
             handle.flush()
@@ -743,9 +751,10 @@ def ingest() -> int:
                 "uploaded_at": now,
             })
             confirmation = (
-                f"✅ Property video received and exactly matched\n"
-                f"VIDEO_ID: {explicit_video_id}\nUploaded to R2: {key}\n"
-                "Social publishing will run automatically without Gemini matching."
+                f"✅ Muse video received and matched\n"
+                f"VIDEO_ID: {explicit_video_id}\nSaved: {key}\n"
+                "It will NOT be posted with Muse's sound. Open Claude and say "
+                "\"add voice to the Muse videos\" - your voice is added, then you approve."
             )
             print(f"Telegram video {unique_id} -> {key}; exact VIDEO_ID {explicit_video_id}")
         else:
@@ -758,8 +767,8 @@ def ingest() -> int:
                 "uploaded_at": now,
             }
             confirmation = (
-                f"✅ Property video received\nUploaded to R2: {key}\n"
-                "No VIDEO_ID was supplied, so this video is safely paused and will not be published.\n"
+                f"✅ Muse video received\nSaved: {key}\n"
+                "No VIDEO_ID was supplied, so it is paused and will not be published.\n"
                 "Send the exact 11-character VIDEO_ID as your next message before sending another video."
             )
             print(f"Telegram video {unique_id} -> {key}; awaiting exact VIDEO_ID")

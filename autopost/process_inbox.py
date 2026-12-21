@@ -94,6 +94,10 @@ def main() -> None:
         clip = folder / "clip.mp4"
         final = folder / "final.mp4"
         try:
+            if not clip.exists() and job.get("clip_r2_key"):
+                # Muse video that came in through Telegram: Muse's own sound is dropped by edit.py
+                s3.download_file(bucket, job["clip_r2_key"], str(clip))
+                print(f"{job_id}: clip fetched from R2 {job['clip_r2_key']}")
             if not clip.exists():
                 raise RuntimeError("clip.mp4 missing")
             if job.get("ready_video"):  # already-edited video (e.g. Ungal Veetu Pillai tours): post as-is

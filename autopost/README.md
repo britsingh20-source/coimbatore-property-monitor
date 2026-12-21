@@ -16,6 +16,18 @@ Slots (IST): 07:00 · 10:00 · 13:00 · 18:00 · 20:00 · 21:30. Each channel po
 6. **Autopost - post approved reels** (every 30 min) posts the oldest approved reel when a slot is due:
    Instagram Reel, Facebook Reel, YouTube Short (marked as AI/synthetic). Done batch branches are deleted.
 
+## Muse videos (from 21 Dec 2026)
+
+Muse makes the video from the @cbepropertyprompts post. Bright sends it to the Telegram bot with caption
+`VIDEO_ID: <id>` (the id is the start of the prompt file name, `<id>-gemini-veo-prompt.txt`).
+`telegram_r2_ingest.py` parks it in R2 `muse-inbox/<id>.mp4`. The old R2 publisher never touches `muse-inbox/`,
+so it is never posted with Muse's own sound. Only `MANUAL_PUBLISH` videos still go to `social-ready/`.
+
+In Claude chat, Claude reads `data/telegram_ingest_state.json` for new `muse-inbox/` files, opens the prompt job
+`data/video_jobs/<id>.json`, writes the voice script as usual, and pushes only `job.json` with
+`"clip_r2_key": "muse-inbox/<id>.mp4"` (no clip.mp4). process_inbox.py downloads the clip; edit.py uses only its
+picture, so Muse's sound is replaced by the voice and BGM.
+
 ## job.json
 
 ```json

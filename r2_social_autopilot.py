@@ -727,6 +727,9 @@ def main() -> None:
     processed_keys: list[str] = []
     for item in objects:
         key = str(item["Key"])
+        if key.startswith("muse-inbox/"):
+            print(f"SKIPPING Muse video {key}: it gets Bright's voice in autopost/ first")
+            continue
         etag = str(item.get("ETag", "")).strip('"')
         record_status = str(
             state.get("objects", {}).get(key, {}).get("status") or ""

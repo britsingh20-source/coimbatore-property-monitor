@@ -158,6 +158,11 @@ jobs:
           r2_key = str(record.get('r2_key') or '')
           if not unique_id or not r2_key:
               raise RuntimeError('Could not resolve the exact R2 object for this Telegram upload')
+          if r2_key.startswith('muse-inbox/'):
+              with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
+                  output.write('muse=true\n')
+              print(f'Muse video parked for voiceover, not published: {r2_key}')
+              raise SystemExit(0)
           with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
               output.write(f'r2_key={r2_key}\n')
           print(f'Publishing only the current Telegram object: {r2_key}')
@@ -165,6 +170,7 @@ jobs:
 
       - name: Scan R2 and publish new property videos
         id: autopilot
+        if: steps.telegram_target.outputs.muse != 'true'
         continue-on-error: true
         env:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
