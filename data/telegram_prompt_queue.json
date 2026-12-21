@@ -3776,10 +3776,8 @@
     },
     {
       "prompt_message_id": 1960,
-      "r2_key": "muse-inbox/a2dmQiUUnEg.mp4",
       "sent_at": "2026-12-12T11:32:23.945101+00:00",
-      "status": "assigned_to_r2_upload",
-      "uploaded_at": "2026-12-21T03:03:08.600571+00:00",
+      "status": "pending_mobile_upload",
       "video_id": "a2dmQiUUnEg"
     },
     {
