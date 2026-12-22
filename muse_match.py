@@ -96,3 +96,50 @@ def match(video_bytes: bytes, queue: dict, pending_ids: list[str]) -> tuple[str,
     if vid in valid and conf >= MIN_CONFIDENCE:
         return vid, result
     return "", result
+
+
+def channel_posted_ids() -> list[str]:
+    path = Path("data/telegram_channel_posted.json")
+    if not path.exists():
+        return []
+    posted = json.loads(path.read_text(encoding="utf-8")).get("posted", [])
+    rows = list(posted.values()) if isinstance(posted, dict) else posted
+    rows.sort(key=lambda r: str(r.get("posted_at") or ""), reverse=True)
+    return [r["video_id"] for r in rows if r.get("video_id")]
+
+
+def match_caption(caption: str, queue: dict, pending_ids: list[str]) -> tuple[str, dict]:
+    """Match a Muse delivery caption (area, price, channel) to its prompt. Text only, cheap.
+
+    Prompts posted to @cbepropertyprompts come first (Muse works from those), then other pending prompts.
+    """
+    seen, ordered = set(), []
+    for vid in channel_posted_ids() + [c[0] for c in candidates(queue, pending_ids)]:
+        if vid not in seen:
+            seen.add(vid)
+            ordered.append(vid)
+    cands = [(vid, _facts(vid)) for vid in ordered[:MAX_CANDIDATES]]
+    cands = [c for c in cands if c[1]]
+    if not cands or not caption.strip():
+        return "", {"reason": "no candidates or empty caption"}
+    from google import genai
+
+    listing = "\n".join(f"{vid}: {facts}" for vid, facts in cands)
+    instruction = (
+        "A video generator (Meta Muse) delivered a Coimbatore property video with this caption:\n"
+        f"<<<{caption.strip()}>>>\n"
+        "Pick which ONE listing below it was made from. Match on area, price, property type and size. "
+        "Listings near the top were posted most recently and are the most likely. If several listings are the "
+        "same property with the same facts, pick the first one. If none clearly fits, return an empty video_id.\n\n"
+        "Listings:\n" + listing +
+        '\n\nReply only with JSON: {"video_id": "...", "confidence": 0.0-1.0, "reason": "short"}'
+    )
+    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    text = (client.models.generate_content(model=MODEL, contents=instruction).text or "").strip()
+    m = re.search(r"\{.*\}", text, flags=re.S)
+    result = json.loads(m.group(0)) if m else {}
+    vid = str(result.get("video_id") or "").strip()
+    conf = float(result.get("confidence") or 0)
+    if vid in {c[0] for c in cands} and conf >= MIN_CONFIDENCE:
+        return vid, result
+    return "", result

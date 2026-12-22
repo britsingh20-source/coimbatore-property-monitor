@@ -76,3 +76,13 @@ bottom badge position: `python autopost/tools/render_overlays.py --bottom-right 
 
 `state/hook_log.json` lists each video's hook type, angle and format per channel. Before writing a script, Claude
 avoids the channel's last 10 hooks, the same hook type on two channels on one day, and the same format twice in a row.
+
+## Muse delivers through the bot (from 22 Dec 2026)
+
+Muse sends muted videos *through* Bright's bot (caption: "<area> <type> Rs<price> | @<channel> | Video ID: <uuid> |
+muted - awaiting visual approval"). A bot never receives its own messages, so `muse_telegram_reader.py` (workflow
+**Muse - pick up videos from Telegram**, every 10 min) reads that one chat as Bright's Telegram account
+(Telethon session kept only in private R2 `secrets/telegram_user_session.txt`, created once by workflow
+**Telegram - log in Muse reader**). It matches the caption to the prompt (`muse_match.match_caption`, channel-posted
+prompts first), saves `muse-inbox/<VIDEO_ID>.mp4`, and records it with `muse_channel_hint` (Muse's channel pick).
+The Claude voiceover check does the rest. Secrets needed: TG_API_ID, TG_API_HASH, TG_PHONE (+ TG_2FA_PASSWORD).

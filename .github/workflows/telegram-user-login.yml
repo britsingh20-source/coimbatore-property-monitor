@@ -1,0 +1,41 @@
+name: Telegram - log in Muse reader (one time)
+
+# Step 1: run with step=request -> Telegram sends a login code to your Telegram app.
+# Step 2: within a few minutes run again with step=complete and that code.
+# Needs secrets TG_API_ID, TG_API_HASH, TG_PHONE (+ TG_2FA_PASSWORD if you use 2-step verification).
+# The session is saved only in the private R2 bucket, never printed.
+on:
+  workflow_dispatch:
+    inputs:
+      step: { description: "request or complete", required: true, type: choice, options: [request, complete] }
+      code: { description: "Login code from Telegram (only for complete)", required: false, default: "" }
+
+permissions:
+  contents: read
+
+jobs:
+  login:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - run: pip install -q boto3 requests telethon
+      - name: Log in
+        env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_PHONE: ${{ secrets.TG_PHONE }}
+          TG_2FA_PASSWORD: ${{ secrets.TG_2FA_PASSWORD }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+          LOGIN_CODE: ${{ inputs.code }}
+        run: |
+          if [ "${{ inputs.step }}" = "request" ]; then
+            python telegram_user_login.py request --phone "$TG_PHONE"
+          else
+            python telegram_user_login.py complete --code "$LOGIN_CODE"
+          fi

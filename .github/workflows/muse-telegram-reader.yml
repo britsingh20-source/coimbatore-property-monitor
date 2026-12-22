@@ -1,0 +1,47 @@
+name: Muse - pick up videos from Telegram
+
+# Muse sends muted property videos through the bot; the bot cannot see its own messages, so this reads the
+# bot chat as Bright's Telegram account and parks new videos in R2 muse-inbox/ for the Claude voiceover check.
+# Never publishes anything.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: property-automation-state
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - run: pip install -q -r requirements.txt telethon
+      - name: Read Muse videos from the bot chat
+        env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          [ -n "$TG_API_ID" ] || { echo "TG_API_ID secret not set yet - skipping"; exit 0; }
+          python muse_telegram_reader.py
+      - name: Commit state
+        run: |
+          git config user.name "property-social-bot"; git config user.email "actions@github.com"
+          git add data/muse_telegram_reader_state.json data/telegram_ingest_state.json data/telegram_prompt_queue.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Muse reader: new Telegram videos [automated]"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done
+          exit 1
