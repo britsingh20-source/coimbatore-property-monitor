@@ -210,7 +210,8 @@
     "KSJrkcdflwU",
     "Y7RQ8AXayfQ",
     "gQ4_rp1_7LE",
-    "c4FR4ud6hk0"
+    "c4FR4ud6hk0",
+    "eshH5APzu6E"
   ],
   "history": [
     {
@@ -1267,6 +1268,11 @@
       "video_id": "c4FR4ud6hk0",
       "creator": "DesignCafe",
       "url": "https://www.youtube.com/watch?v=c4FR4ud6hk0"
+    },
+    {
+      "video_id": "eshH5APzu6E",
+      "creator": "DesignCafe",
+      "url": "https://www.youtube.com/watch?v=eshH5APzu6E"
     }
   ],
   "night_channel_cursor": 1
