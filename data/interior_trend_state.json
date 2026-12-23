@@ -211,7 +211,8 @@
     "Y7RQ8AXayfQ",
     "gQ4_rp1_7LE",
     "c4FR4ud6hk0",
-    "eshH5APzu6E"
+    "eshH5APzu6E",
+    "tJ2WBjn01kg"
   ],
   "history": [
     {
@@ -1273,6 +1274,11 @@
       "video_id": "eshH5APzu6E",
       "creator": "DesignCafe",
       "url": "https://www.youtube.com/watch?v=eshH5APzu6E"
+    },
+    {
+      "video_id": "tJ2WBjn01kg",
+      "creator": "Interior Coach",
+      "url": "https://www.youtube.com/watch?v=tJ2WBjn01kg"
     }
   ],
   "night_channel_cursor": 1
