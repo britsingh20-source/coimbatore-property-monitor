@@ -1,0 +1,93 @@
+{
+  "video_id": "8uMgSPkhLIk",
+  "source_url": "https://www.youtube.com/watch?v=8uMgSPkhLIk",
+  "property_location": "IOB Colony, Vadavalli, Coimbatore",
+  "entrance_contaminated": false,
+  "property": {
+    "property_type": "Independent House",
+    "bhk": "3 BHK",
+    "land_area": "NOT SPECIFIED",
+    "built_up_area": "NOT SPECIFIED",
+    "price": "NOT SPECIFIED",
+    "facing": "NOT SPECIFIED",
+    "road_width": "NOT SPECIFIED",
+    "parking": "Covered car parking",
+    "approval": "NOT SPECIFIED",
+    "floors": "G+1 duplex",
+    "layout_distribution": "Ground floor: Living area, kitchen, bedroom(s). First floor: Bedrooms, living space/hall, balcony, terrace access."
+  },
+  "verified_facts": "3 BHK independent house for sale in IOB Colony, Vadavalli, Coimbatore, Contact number provided: 9962 986 986, Channel: ABI Infrastructure",
+  "content_plan": {
+    "version": "content-director-v1-fallback",
+    "target_duration_seconds": 40,
+    "style": "natural conversational Coimbatore Tamil property presenter",
+    "hook_strategy": "strongest verified fact plus locality",
+    "scenes": [
+      {
+        "name": "location",
+        "voice": "IOB Colony, Vadavalli, Coimbatore சைட்ல 3 BHK Independent House தேடிட்டு இருந்தீங்கனா இந்த ப்ராப்பர்ட்டியை பாருங்க. நல்ல ரெசிடென்ஷியல் லொக்கேஷன்ல இருக்கு.",
+        "broll": [
+          "exterior",
+          "road"
+        ],
+        "avoid_broll": [
+          "bedroom",
+          "kitchen"
+        ],
+        "vfx": "location-pin",
+        "purpose": "hook"
+      },
+      {
+        "name": "verify",
+        "voice": "லொக்கேஷன், அளவு, விலை, டாக்குமெண்ட்ஸ் எல்லாத்தையும் சைட் விசிட்டுக்கு வரும்போது நாம கிளியரா செக் பண்ணிக்கலாம்.",
+        "broll": [
+          "exterior",
+          "living_room",
+          "kitchen",
+          "bedroom"
+        ],
+        "avoid_broll": [
+          "road"
+        ],
+        "vfx": "verify-checklist",
+        "purpose": "trust"
+      },
+      {
+        "name": "cta",
+        "voice": "இந்த ப்ராப்பர்ட்டி பிடிச்சிருந்தா டீட்டெயில்ஸ் மற்றும் சைட் விசிட்டுக்கு கோயம்புத்தூர் வீடு பில்டர்ஸ்க்கு கால் பண்ணுங்க.",
+        "broll": [
+          "exterior",
+          "living_room"
+        ],
+        "avoid_broll": [],
+        "vfx": "cta",
+        "purpose": "cta"
+      }
+    ]
+  },
+  "disclosure": "Representative locality/property visuals; verify the actual property before purchase.",
+  "aspect_ratio": "9:16",
+  "render_engine": "remotion-professional-free",
+  "required_owned_images_folder": "assets/properties/8uMgSPkhLIk/",
+  "optional_owned_audio": "assets/audio/8uMgSPkhLIk.mp3",
+  "scenes": [
+    {
+      "name": "street",
+      "prompt": "Photorealistic contemporary residential property in Vadavalli, Coimbatore, Tamil Nadu. Architecture consistent with: Modern white and brown elevation, covered car parking with checkered tiles, front balcony with glass railing, boundary wall with decorative metal gates.. Hard floor/layout lock: G+1 duplex; Ground floor: Living area, kitchen, bedroom(s). First floor: Bedrooms, living space/hall, balcony, terrace access.. Neighbourhood: Residential area with paved roads and mature trees in Vadavalli, Coimbatore.. Natural tropical daylight, accurate Indian road scale, realistic materials, cinematic property marketing, no logos, no religious or ceremonial imagery or symbols, no visible phone numbers, no misleading text, vertical composition. Smooth establishing gimbal shot from the approach road, ambient city sounds."
+    },
+    {
+      "name": "exterior",
+      "prompt": "Photorealistic contemporary residential property in Vadavalli, Coimbatore, Tamil Nadu. Architecture consistent with: Modern white and brown elevation, covered car parking with checkered tiles, front balcony with glass railing, boundary wall with decorative metal gates.. Hard floor/layout lock: G+1 duplex; Ground floor: Living area, kitchen, bedroom(s). First floor: Bedrooms, living space/hall, balcony, terrace access.. Neighbourhood: Residential area with paved roads and mature trees in Vadavalli, Coimbatore.. Natural tropical daylight, accurate Indian road scale, realistic materials, cinematic property marketing, no logos, no religious or ceremonial imagery or symbols, no visible phone numbers, no misleading text, vertical composition. Slow premium reveal of the front elevation and parking, realistic shadows."
+    },
+    {
+      "name": "living",
+      "prompt": "Photorealistic contemporary residential property in Vadavalli, Coimbatore, Tamil Nadu. Architecture consistent with: Modern white and brown elevation, covered car parking with checkered tiles, front balcony with glass railing, boundary wall with decorative metal gates.. Hard floor/layout lock: G+1 duplex; Ground floor: Living area, kitchen, bedroom(s). First floor: Bedrooms, living space/hall, balcony, terrace access.. Neighbourhood: Residential area with paved roads and mature trees in Vadavalli, Coimbatore.. Natural tropical daylight, accurate Indian road scale, realistic materials, cinematic property marketing, no logos, no religious or ceremonial imagery or symbols, no visible phone numbers, no misleading text, vertical composition. Interior walkthrough only when a living room is verified in the source."
+    },
+    {
+      "name": "kitchen",
+      "prompt": "Photorealistic contemporary residential property in Vadavalli, Coimbatore, Tamil Nadu. Architecture consistent with: Modern white and brown elevation, covered car parking with checkered tiles, front balcony with glass railing, boundary wall with decorative metal gates.. Hard floor/layout lock: G+1 duplex; Ground floor: Living area, kitchen, bedroom(s). First floor: Bedrooms, living space/hall, balcony, terrace access.. Neighbourhood: Residential area with paved roads and mature trees in Vadavalli, Coimbatore.. Natural tropical daylight, accurate Indian road scale, realistic materials, cinematic property marketing, no logos, no religious or ceremonial imagery or symbols, no visible phone numbers, no misleading text, vertical composition. Kitchen walkthrough only when a kitchen is verified in the source."
+    }
+  ],
+  "status": "needs_review",
+  "approval_mode": "automatic_fact_gate_v1"
+}
