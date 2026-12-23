@@ -427,6 +427,24 @@
       "channel": "@cbepropertyprompts",
       "message_id": 55,
       "posted_at": "2026-12-23T21:24:21.019411+00:00"
+    },
+    {
+      "video_id": "8E7wcriAh4Q",
+      "key": "|120cr|vadavallicoimbatore",
+      "area": "Vadavalli",
+      "source": "new",
+      "channel": "@cbepropertyprompts",
+      "message_id": 56,
+      "posted_at": "2026-12-23T23:33:22.372461+00:00"
+    },
+    {
+      "video_id": "DdkaH004vak",
+      "key": "|115cr|saravanampatticoimbatore",
+      "area": "Saravanampatti",
+      "source": "new",
+      "channel": "@cbepropertyprompts",
+      "message_id": 57,
+      "posted_at": "2026-12-23T23:38:46.999748+00:00"
     }
   ]
 }
