@@ -400,6 +400,33 @@
       "channel": "@cbepropertyprompts",
       "message_id": 52,
       "posted_at": "2026-12-23T20:03:42.582658+00:00"
+    },
+    {
+      "video_id": "mBar6PD9JX0",
+      "key": "|95lakhsnegotiable|karamadaicoimbatore",
+      "area": "Karamadai",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 53,
+      "posted_at": "2026-12-23T21:24:15.418142+00:00"
+    },
+    {
+      "video_id": "UVCk1YZUWBo",
+      "key": "|25lakhspercent|villankurichisrigardencoimbatore",
+      "area": "Saravanampatti",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 54,
+      "posted_at": "2026-12-23T21:24:18.240155+00:00"
+    },
+    {
+      "video_id": "wqUCmRw_oNs",
+      "key": "|115crore|thudiyalurtosathyroadcoimbatore",
+      "area": "Idigarai",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 55,
+      "posted_at": "2026-12-23T21:24:21.019411+00:00"
     }
   ]
 }
