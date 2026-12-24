@@ -4088,8 +4088,10 @@
     },
     {
       "prompt_message_id": 2216,
+      "r2_key": "muse-inbox/sUUaMpqzK88.mp4",
       "sent_at": "2026-12-19T17:04:48.133749+00:00",
-      "status": "pending_mobile_upload",
+      "status": "assigned_to_r2_upload",
+      "uploaded_at": "2026-12-24T03:28:29.136936+00:00",
       "video_id": "sUUaMpqzK88"
     },
     {
@@ -4106,20 +4108,26 @@
     },
     {
       "prompt_message_id": 2229,
+      "r2_key": "muse-inbox/TftN0IB61xY.mp4",
       "sent_at": "2026-12-20T01:28:44.426425+00:00",
-      "status": "pending_mobile_upload",
+      "status": "assigned_to_r2_upload",
+      "uploaded_at": "2026-12-24T03:30:02.980480+00:00",
       "video_id": "TftN0IB61xY"
     },
     {
       "prompt_message_id": 2232,
+      "r2_key": "muse-inbox/2tQE2UF-Ge4.mp4",
       "sent_at": "2026-12-20T03:02:42.346007+00:00",
-      "status": "pending_mobile_upload",
+      "status": "assigned_to_r2_upload",
+      "uploaded_at": "2026-12-24T03:29:49.022137+00:00",
       "video_id": "2tQE2UF-Ge4"
     },
     {
       "prompt_message_id": 2235,
+      "r2_key": "muse-inbox/jVHEJh7zy2Q.mp4",
       "sent_at": "2026-12-20T07:08:05.680936+00:00",
-      "status": "pending_mobile_upload",
+      "status": "assigned_to_r2_upload",
+      "uploaded_at": "2026-12-24T03:28:50.737594+00:00",
       "video_id": "jVHEJh7zy2Q"
     },
     {
@@ -4130,8 +4138,10 @@
     },
     {
       "prompt_message_id": 2241,
+      "r2_key": "muse-inbox/8vfSiiyAWmE.mp4",
       "sent_at": "2026-12-20T08:06:25.552113+00:00",
-      "status": "pending_mobile_upload",
+      "status": "assigned_to_r2_upload",
+      "uploaded_at": "2026-12-24T03:28:08.666671+00:00",
       "video_id": "8vfSiiyAWmE"
     },
     {
@@ -4148,8 +4158,10 @@
     },
     {
       "prompt_message_id": 2251,
+      "r2_key": "muse-inbox/vs-0XArM0vg.mp4",
       "sent_at": "2026-12-20T13:49:49.767433+00:00",
-      "status": "pending_mobile_upload",
+      "status": "assigned_to_r2_upload",
+      "uploaded_at": "2026-12-24T03:27:16.535053+00:00",
       "video_id": "vs-0XArM0vg"
     },
     {
@@ -4166,26 +4178,34 @@
     },
     {
       "prompt_message_id": 2265,
+      "r2_key": "muse-inbox/XlHUquUhJ_g.mp4",
       "sent_at": "2026-12-20T18:53:59.524961+00:00",
-      "status": "pending_mobile_upload",
+      "status": "assigned_to_r2_upload",
+      "uploaded_at": "2026-12-24T03:23:09.766037+00:00",
       "video_id": "XlHUquUhJ_g"
     },
     {
       "prompt_message_id": 2267,
+      "r2_key": "muse-inbox/u6Bn6IX4Rpo.mp4",
       "sent_at": "2026-12-20T18:54:11.157503+00:00",
-      "status": "pending_mobile_upload",
+      "status": "assigned_to_r2_upload",
+      "uploaded_at": "2026-12-24T03:26:51.147798+00:00",
       "video_id": "u6Bn6IX4Rpo"
     },
     {
       "prompt_message_id": 2271,
+      "r2_key": "muse-inbox/DCRIR_JJkXM.mp4",
       "sent_at": "2026-12-20T22:53:35.271479+00:00",
-      "status": "pending_mobile_upload",
+      "status": "assigned_to_r2_upload",
+      "uploaded_at": "2026-12-24T03:24:30.232554+00:00",
       "video_id": "DCRIR_JJkXM"
     },
     {
       "prompt_message_id": 2273,
+      "r2_key": "muse-inbox/VWjvPxaiCoc.mp4",
       "sent_at": "2026-12-20T22:53:47.578919+00:00",
-      "status": "pending_mobile_upload",
+      "status": "assigned_to_r2_upload",
+      "uploaded_at": "2026-12-24T03:22:23.735028+00:00",
       "video_id": "VWjvPxaiCoc"
     },
     {
@@ -4195,172 +4215,178 @@
       "video_id": "ZHqlefDf1f4"
     },
     {
-      "video_id": "164pDhFWnp0",
+      "prompt_message_id": 2296,
+      "r2_key": "muse-inbox/164pDhFWnp0.mp4",
       "sent_at": "2026-12-21T05:34:42.638323+00:00",
-      "status": "pending_mobile_upload",
-      "prompt_message_id": 2296
+      "status": "assigned_to_r2_upload",
+      "uploaded_at": "2026-12-24T03:21:29.444124+00:00",
+      "video_id": "164pDhFWnp0"
     },
     {
-      "video_id": "9L6ywMuYPVA",
+      "prompt_message_id": 2298,
+      "r2_key": "muse-inbox/9L6ywMuYPVA.mp4",
       "sent_at": "2026-12-21T05:34:58.010514+00:00",
-      "status": "pending_mobile_upload",
-      "prompt_message_id": 2298
+      "status": "assigned_to_r2_upload",
+      "uploaded_at": "2026-12-24T03:20:48.520061+00:00",
+      "video_id": "9L6ywMuYPVA"
     },
     {
-      "video_id": "1YOqw81IzqQ",
+      "prompt_message_id": 2305,
       "sent_at": "2026-12-21T09:45:25.919009+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2305
+      "video_id": "1YOqw81IzqQ"
     },
     {
-      "video_id": "ATFF7NjTctI",
+      "prompt_message_id": 2307,
       "sent_at": "2026-12-21T09:45:39.299897+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2307
+      "video_id": "ATFF7NjTctI"
     },
     {
-      "video_id": "GiLEvCE7OQU",
+      "prompt_message_id": 2312,
       "sent_at": "2026-12-21T19:32:07.004379+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2312
+      "video_id": "GiLEvCE7OQU"
     },
     {
-      "video_id": "DzFVSZpmjtY",
+      "prompt_message_id": 2320,
       "sent_at": "2026-12-22T01:54:02.733499+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2320
+      "video_id": "DzFVSZpmjtY"
     },
     {
-      "video_id": "fPh7m62CO6o",
+      "prompt_message_id": 2322,
       "sent_at": "2026-12-22T01:54:14.998893+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2322
+      "video_id": "fPh7m62CO6o"
     },
     {
-      "video_id": "eZIyuaf70oc",
+      "prompt_message_id": 2326,
+      "r2_key": "muse-inbox/eZIyuaf70oc.mp4",
       "sent_at": "2026-12-22T03:55:17.180189+00:00",
-      "status": "pending_mobile_upload",
-      "prompt_message_id": 2326
+      "status": "assigned_to_r2_upload",
+      "uploaded_at": "2026-12-24T03:27:46.871140+00:00",
+      "video_id": "eZIyuaf70oc"
     },
     {
-      "video_id": "90P4FcAHVIQ",
+      "prompt_message_id": 2334,
       "sent_at": "2026-12-22T11:32:54.599805+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2334
+      "video_id": "90P4FcAHVIQ"
     },
     {
-      "video_id": "jl7YstHyeMU",
+      "prompt_message_id": 2336,
       "sent_at": "2026-12-22T11:33:06.952282+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2336
+      "video_id": "jl7YstHyeMU"
     },
     {
-      "video_id": "NPuc5-y8980",
+      "prompt_message_id": 2342,
       "sent_at": "2026-12-22T17:17:05.900824+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2342
+      "video_id": "NPuc5-y8980"
     },
     {
-      "video_id": "R90jIakIMkw",
+      "prompt_message_id": 2344,
       "sent_at": "2026-12-22T17:17:18.675276+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2344
+      "video_id": "R90jIakIMkw"
     },
     {
-      "video_id": "2CyMXzG8JfY",
+      "prompt_message_id": 2350,
       "sent_at": "2026-12-22T19:17:33.093477+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2350
+      "video_id": "2CyMXzG8JfY"
     },
     {
-      "video_id": "vaZWUaJhHhw",
+      "prompt_message_id": 2352,
       "sent_at": "2026-12-22T19:18:04.139010+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2352
+      "video_id": "vaZWUaJhHhw"
     },
     {
-      "video_id": "vbK-yNDZyws",
+      "prompt_message_id": 2358,
       "sent_at": "2026-12-22T22:30:25.011352+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2358
+      "video_id": "vbK-yNDZyws"
     },
     {
-      "video_id": "BP5ckjkEkWY",
+      "prompt_message_id": 2361,
       "sent_at": "2026-12-22T23:52:45.012497+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2361
+      "video_id": "BP5ckjkEkWY"
     },
     {
-      "video_id": "aPDy4wDk9W0",
+      "prompt_message_id": 2363,
       "sent_at": "2026-12-22T23:53:01.982967+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2363
+      "video_id": "aPDy4wDk9W0"
     },
     {
-      "video_id": "8ZJ-BZJJRRg",
+      "prompt_message_id": 2367,
       "sent_at": "2026-12-23T02:57:33.810578+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2367
+      "video_id": "8ZJ-BZJJRRg"
     },
     {
-      "video_id": "xiKkDHn32KA",
+      "prompt_message_id": 2370,
       "sent_at": "2026-12-23T05:57:54.530048+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2370
+      "video_id": "xiKkDHn32KA"
     },
     {
-      "video_id": "FiC-IKBk-8U",
+      "prompt_message_id": 2375,
       "sent_at": "2026-12-23T10:58:26.875330+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2375
+      "video_id": "FiC-IKBk-8U"
     },
     {
-      "video_id": "jrTd73DwCt4",
+      "prompt_message_id": 2377,
       "sent_at": "2026-12-23T10:58:37.975877+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2377
+      "video_id": "jrTd73DwCt4"
     },
     {
-      "video_id": "J_7ekWmWh_U",
+      "prompt_message_id": 2390,
       "sent_at": "2026-12-23T18:15:54.150583+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2390
+      "video_id": "J_7ekWmWh_U"
     },
     {
-      "video_id": "QHIaEWWMCcM",
+      "prompt_message_id": 2392,
       "sent_at": "2026-12-23T18:16:07.961384+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2392
+      "video_id": "QHIaEWWMCcM"
     },
     {
-      "video_id": "lTPcwx7Es0E",
+      "prompt_message_id": 2398,
       "sent_at": "2026-12-23T19:58:06.707751+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2398
+      "video_id": "lTPcwx7Es0E"
     },
     {
-      "video_id": "zfU85PW74zQ",
+      "prompt_message_id": 2400,
       "sent_at": "2026-12-23T19:58:17.497165+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2400
+      "video_id": "zfU85PW74zQ"
     },
     {
-      "video_id": "8E7wcriAh4Q",
+      "prompt_message_id": 2404,
       "sent_at": "2026-12-23T23:33:11.581824+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2404
+      "video_id": "8E7wcriAh4Q"
     },
     {
-      "video_id": "DdkaH004vak",
+      "prompt_message_id": 2406,
       "sent_at": "2026-12-23T23:33:23.200903+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2406
+      "video_id": "DdkaH004vak"
     },
     {
-      "video_id": "ZEStkYKI6CI",
+      "prompt_message_id": 2410,
       "sent_at": "2026-12-24T00:19:25.619845+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2410
+      "video_id": "ZEStkYKI6CI"
     }
   ]
 }

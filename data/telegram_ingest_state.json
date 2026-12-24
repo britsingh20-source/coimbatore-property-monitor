@@ -1071,6 +1071,294 @@
       "update_id": 789574136,
       "uploaded_at": "2026-09-20T01:57:44.730702+00:00",
       "video_id": "N8OFO4_0LwY"
+    },
+    "muse-tg-2383": {
+      "match": {
+        "confidence": 1.0,
+        "reason": "Matches area (Koundampalayam), property type (Villa), size (3 BHK), and price (₹1.85 Cr).",
+        "video_id": "TftN0IB61xY"
+      },
+      "muse_caption": "Koundampalayam villa ₹1.85Cr | @kathavuen | Video ID: e30cbd7c-6759-5ad7-99b3-e517e11c314b | muted - awaiting audio approval",
+      "muse_channel_hint": "kathavuen",
+      "muse_ref": "e30cbd7c-6759-5ad7-99b3-e517e11c314b",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/TftN0IB61xY.mp4",
+      "size": 6581942,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T03:12:11+00:00",
+      "telegram_message_id": 2383,
+      "uploaded_at": "2026-12-24T03:30:02.980480+00:00",
+      "video_id": "TftN0IB61xY"
+    },
+    "muse-tg-2384": {
+      "match": {
+        "confidence": 0.95,
+        "reason": "The caption mentions Karamadai farm land at ₹2.50L/cent, which matches the listing for Karamadai residential/farm land priced at 2.50 Lakhs per cent.",
+        "video_id": "2tQE2UF-Ge4"
+      },
+      "muse_caption": "Karamadai farm land ₹2.50L/cent | @smartbuycart7 | Video ID: b2497d26-c0a7-5ee2-b8b5-727342a7f049 | muted - awaiting audio approval",
+      "muse_channel_hint": "smartbuycart7",
+      "muse_ref": "b2497d26-c0a7-5ee2-b8b5-727342a7f049",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/2tQE2UF-Ge4.mp4",
+      "size": 34186319,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T03:13:37+00:00",
+      "telegram_message_id": 2384,
+      "uploaded_at": "2026-12-24T03:29:49.022137+00:00",
+      "video_id": "2tQE2UF-Ge4"
+    },
+    "muse-tg-2385": {
+      "match": {
+        "confidence": 1.0,
+        "reason": "Matches Papampatti location, 2 BHK, and ₹60L price.",
+        "video_id": "jVHEJh7zy2Q"
+      },
+      "muse_caption": "Papampatti 2BHK ₹60L | @veeducbe7 | Video ID: ab001550-7014-5ca5-828f-103ed8540bce | muted - awaiting audio approval",
+      "muse_channel_hint": "veeducbe7",
+      "muse_ref": "ab001550-7014-5ca5-828f-103ed8540bce",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/jVHEJh7zy2Q.mp4",
+      "size": 11713667,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T03:14:35+00:00",
+      "telegram_message_id": 2385,
+      "uploaded_at": "2026-12-24T03:28:50.737594+00:00",
+      "video_id": "jVHEJh7zy2Q"
+    },
+    "muse-tg-2386": {
+      "match": {
+        "confidence": 1.0,
+        "reason": "Matches Idikarai location, 2 BHK, and ₹69 Lakhs price perfectly.",
+        "video_id": "sUUaMpqzK88"
+      },
+      "muse_caption": "Idigarai 2BHK ₹69L | @veeduvaanga | Video ID: b14e435c-d58b-50c9-896e-5769c86d921b | muted - awaiting audio approval",
+      "muse_channel_hint": "veeduvaanga",
+      "muse_ref": "b14e435c-d58b-50c9-896e-5769c86d921b",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/sUUaMpqzK88.mp4",
+      "size": 10648040,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T03:15:38+00:00",
+      "telegram_message_id": 2386,
+      "uploaded_at": "2026-12-24T03:28:29.136936+00:00",
+      "video_id": "sUUaMpqzK88"
+    },
+    "muse-tg-2387": {
+      "match": {
+        "confidence": 1.0,
+        "reason": "The listing matches Manickampalayam / Thudiyalur area, Independent House property type, 2 BHK, and price of ₹60 Lakhs.",
+        "video_id": "8vfSiiyAWmE"
+      },
+      "muse_caption": "Manickampalayam house ₹60L | @veeduvaanga | Video ID: 8eb95611-298c-50c0-82d0-3a6f7f6a7e33 | muted - awaiting audio approval",
+      "muse_channel_hint": "veeduvaanga",
+      "muse_ref": "8eb95611-298c-50c0-82d0-3a6f7f6a7e33",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/8vfSiiyAWmE.mp4",
+      "size": 10774646,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T03:16:34+00:00",
+      "telegram_message_id": 2387,
+      "uploaded_at": "2026-12-24T03:28:08.666671+00:00",
+      "video_id": "8vfSiiyAWmE"
+    },
+    "muse-tg-2388": {
+      "match": {
+        "confidence": 0.95,
+        "reason": "Matches Vaiyampalayam 2BHK ₹52L property details exactly.",
+        "video_id": "eZIyuaf70oc"
+      },
+      "muse_caption": "Vaiyampalayam 2BHK ₹52L | @veeducbe7 | Video ID: 63ec9035-b750-54a9-bc1a-17e87db73446 | muted - awaiting audio approval",
+      "muse_channel_hint": "veeducbe7",
+      "muse_ref": "63ec9035-b750-54a9-bc1a-17e87db73446",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/eZIyuaf70oc.mp4",
+      "size": 17545966,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T03:17:45+00:00",
+      "telegram_message_id": 2388,
+      "uploaded_at": "2026-12-24T03:27:46.871140+00:00",
+      "video_id": "eZIyuaf70oc"
+    },
+    "muse-tg-2389": {
+      "match": {
+        "confidence": 1.0,
+        "reason": "Exact match for Maniyaranpalayam, 2BHK, and ₹65L price.",
+        "video_id": "vs-0XArM0vg"
+      },
+      "muse_caption": "Maniyaranpalayam 2BHK ₹65L | @veeduvaanga | Video ID: 4cec3732-607f-51ed-943b-511345546348 | muted - awaiting audio approval",
+      "muse_channel_hint": "veeduvaanga",
+      "muse_ref": "4cec3732-607f-51ed-943b-511345546348",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/vs-0XArM0vg.mp4",
+      "size": 12353945,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T03:18:46+00:00",
+      "telegram_message_id": 2389,
+      "uploaded_at": "2026-12-24T03:27:16.535053+00:00",
+      "video_id": "vs-0XArM0vg"
+    },
+    "muse-tg-2390": {
+      "match": {
+        "confidence": 0.95,
+        "reason": "The caption mentions an Idigarai villa for ₹95L, which matches listing u6Bn6IX4Rpo (Thudiyalur / Idikarai, Villa, 3 BHK, 2.75 cents, 2400 sq.ft, ₹95 Lakhs).",
+        "video_id": "u6Bn6IX4Rpo"
+      },
+      "muse_caption": "Idigarai villa ₹95L | @veeduvaanga | Video ID: 41cd31f9-589c-5ef1-ad75-16fd0f75a5a0 | muted - awaiting audio approval",
+      "muse_channel_hint": "veeduvaanga",
+      "muse_ref": "41cd31f9-589c-5ef1-ad75-16fd0f75a5a0",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/u6Bn6IX4Rpo.mp4",
+      "size": 13806566,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T03:21:21+00:00",
+      "telegram_message_id": 2390,
+      "uploaded_at": "2026-12-24T03:26:51.147798+00:00",
+      "video_id": "u6Bn6IX4Rpo"
+    },
+    "muse-tg-2391": {
+      "match": {
+        "confidence": 1.0,
+        "reason": "Matches Karamadai, Independent House, 3 BHK, 95 Lakhs, and ~3.5 cents land area.",
+        "video_id": "mBar6PD9JX0"
+      },
+      "muse_caption": "Karamadai house ₹95L | @smartbuycart7 | Video ID: 0bbb5dd1-c5c8-5f49-820d-c17b377d9be8 | muted - awaiting audio approval",
+      "muse_channel_hint": "smartbuycart7",
+      "muse_ref": "0bbb5dd1-c5c8-5f49-820d-c17b377d9be8",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/mBar6PD9JX0.mp4",
+      "size": 21022469,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T03:22:38+00:00",
+      "telegram_message_id": 2391,
+      "uploaded_at": "2026-12-24T03:26:25.860212+00:00",
+      "video_id": "mBar6PD9JX0"
+    },
+    "muse-tg-2392": {
+      "match": {
+        "confidence": 1.0,
+        "reason": "The listing matches the Vadavalli plot at ₹19.90 Lakhs per cent with DTCP approval.",
+        "video_id": "sZ7YPGDdj9E"
+      },
+      "muse_caption": "Vadavalli plot ₹19.90L/cent | @kathavuen | Video ID: e22e2eaa-46b3-581f-9203-deb8ba5bcae5 | muted - awaiting audio approval",
+      "muse_channel_hint": "kathavuen",
+      "muse_ref": "e22e2eaa-46b3-581f-9203-deb8ba5bcae5",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/sZ7YPGDdj9E.mp4",
+      "size": 42954870,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T03:24:03+00:00",
+      "telegram_message_id": 2392,
+      "uploaded_at": "2026-12-24T03:25:47.376410+00:00",
+      "video_id": "sZ7YPGDdj9E"
+    },
+    "muse-tg-2393": {
+      "match": {
+        "confidence": 1.0,
+        "reason": "The listing matches the caption 'Saravanampatti Keeranatham plot ₹20L/cent (post 18)' with area (Saravanampatti Keeranatham), property type (Residential Plot), and price (20 Lakhs per cent for 30 cents).",
+        "video_id": "DCRIR_JJkXM"
+      },
+      "muse_caption": "Saravanampatti Keeranatham plot ₹20L/cent (post 18) | @veeducbe7 | Video ID: b38fb595-b52d-5833-9b71-78359eda36e3 | muted - awaiting audio approval",
+      "muse_channel_hint": "veeducbe7",
+      "muse_ref": "b38fb595-b52d-5833-9b71-78359eda36e3",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/DCRIR_JJkXM.mp4",
+      "size": 47602842,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T03:25:38+00:00",
+      "telegram_message_id": 2393,
+      "uploaded_at": "2026-12-24T03:24:30.232554+00:00",
+      "video_id": "DCRIR_JJkXM"
+    },
+    "muse-tg-2394": {
+      "match": {
+        "confidence": 0.95,
+        "reason": "Matches the property type (vacant land), price (₹65,000 per cent), and size/location context from the caption.",
+        "video_id": "XlHUquUhJ_g"
+      },
+      "muse_caption": "Kerala farm land ₹65,000/cent | @smartbuycart7 | Video ID: c39571c2-c668-5862-bf48-57354b6dd567 | muted - awaiting audio approval",
+      "muse_channel_hint": "smartbuycart7",
+      "muse_ref": "c39571c2-c668-5862-bf48-57354b6dd567",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/XlHUquUhJ_g.mp4",
+      "size": 26578998,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T03:27:06+00:00",
+      "telegram_message_id": 2394,
+      "uploaded_at": "2026-12-24T03:23:09.766037+00:00",
+      "video_id": "XlHUquUhJ_g"
+    },
+    "muse-tg-2395": {
+      "match": {
+        "confidence": 1.0,
+        "reason": "Matches Mettupalayam/Karamadai plot at ₹7L/cent",
+        "video_id": "VWjvPxaiCoc"
+      },
+      "muse_caption": "Mettupalayam/Karamadai plot ₹7L/cent (post 19) | @smartbuycart7 | Video ID: e28d7816-42ea-527c-a9b9-5d7cffae3e9f | muted - awaiting audio approval",
+      "muse_channel_hint": "smartbuycart7",
+      "muse_ref": "e28d7816-42ea-527c-a9b9-5d7cffae3e9f",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/VWjvPxaiCoc.mp4",
+      "size": 30782317,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T03:27:17+00:00",
+      "telegram_message_id": 2395,
+      "uploaded_at": "2026-12-24T03:22:23.735028+00:00",
+      "video_id": "VWjvPxaiCoc"
+    },
+    "muse-tg-2401": {
+      "match": {
+        "confidence": 1.0,
+        "reason": "Matches Saravanampatti area, double-portion house property type, and Rs. 1.80 Cr price.",
+        "video_id": "164pDhFWnp0"
+      },
+      "muse_caption": "Saravanampatti double-portion house Rs1.80Cr | @veeducbe7 | Video ID: 91bcd211-1670-52e4-96da-bea39d03874e | muted - awaiting visual approval",
+      "muse_channel_hint": "veeducbe7",
+      "muse_ref": "91bcd211-1670-52e4-96da-bea39d03874e",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/164pDhFWnp0.mp4",
+      "size": 10644172,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T05:46:51+00:00",
+      "telegram_message_id": 2401,
+      "uploaded_at": "2026-12-24T03:21:29.444124+00:00",
+      "video_id": "164pDhFWnp0"
+    },
+    "muse-tg-2402": {
+      "match": {
+        "confidence": 1.0,
+        "reason": "Matches Saravanampatti area, double-portion house property type, and Rs. 1.80 Cr price.",
+        "video_id": "164pDhFWnp0"
+      },
+      "muse_caption": "Saravanampatti double-portion house Rs1.80Cr | @veeducbe7 | Video ID: 91bcd211-1670-52e4-96da-bea39d03874e | muted - awaiting visual approval",
+      "muse_channel_hint": "veeducbe7",
+      "muse_ref": "91bcd211-1670-52e4-96da-bea39d03874e",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/164pDhFWnp0.mp4",
+      "size": 10644172,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T05:55:32+00:00",
+      "telegram_message_id": 2402,
+      "uploaded_at": "2026-12-24T03:21:08.632048+00:00",
+      "video_id": "164pDhFWnp0"
+    },
+    "muse-tg-2403": {
+      "match": {
+        "confidence": 1.0,
+        "reason": "The caption mentions Karamadai house Rs97L, which exactly matches listing 9L6ywMuYPVA: Karamadai, Coimbatore | property_type: Independent House | bhk: 3 BHK | land_area: 3.50 cent | price: 97 Lakhs | facing: East.",
+        "video_id": "9L6ywMuYPVA"
+      },
+      "muse_caption": "Karamadai house Rs97L | @smartbuycart7 | Video ID: 39903d2a-3b4d-5b81-9300-607d326ee236 | muted - awaiting visual approval",
+      "muse_channel_hint": "smartbuycart7",
+      "muse_ref": "39903d2a-3b4d-5b81-9300-607d326ee236",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/9L6ywMuYPVA.mp4",
+      "size": 6539397,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-21T05:55:46+00:00",
+      "telegram_message_id": 2403,
+      "uploaded_at": "2026-12-24T03:20:48.520061+00:00",
+      "video_id": "9L6ywMuYPVA"
     }
   },
   "last_update_id": 789574152
