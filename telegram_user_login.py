@@ -10,7 +10,10 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
+import logging
 import os
+
+logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(message)s")
 
 import boto3
 
@@ -44,7 +47,7 @@ async def main() -> None:
     if a.step == "request":
         if not a.phone:
             raise SystemExit("Give the phone number with country code, e.g. +919xxxxxxxxx")
-        client = TelegramClient(StringSession(), api_id, api_hash)
+        client = TelegramClient(StringSession(), api_id, api_hash, flood_sleep_threshold=0, connection_retries=3, timeout=20)
         await client.connect()
         sent = await client.send_code_request(a.phone)
         pending = {"phone": a.phone, "hash": sent.phone_code_hash, "session": client.session.save()}
@@ -53,8 +56,10 @@ async def main() -> None:
         print("Login code sent to your Telegram app. Now run the workflow again with step=complete and the code.")
         return
     pending = json.loads(r2.get_object(Bucket=bucket, Key=PENDING_KEY)["Body"].read())
-    client = TelegramClient(StringSession(pending["session"]), api_id, api_hash)
+    client = TelegramClient(StringSession(pending["session"]), api_id, api_hash, flood_sleep_threshold=0, connection_retries=3, timeout=20)
+    print("Connecting to Telegram...", flush=True)
     await client.connect()
+    print(f"Connected. Signing in with a {len(a.code.strip())}-digit code...", flush=True)
     try:
         await client.sign_in(phone=pending["phone"], code=a.code.strip(), phone_code_hash=pending["hash"])
     except SessionPasswordNeededError:
@@ -70,4 +75,4 @@ async def main() -> None:
 
 
 if __name__ == "__main__":
-    asyncio.run(main())
+    asyncio.run(asyncio.wait_for(main(), timeout=180))
