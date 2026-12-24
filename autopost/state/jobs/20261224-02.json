@@ -1,0 +1,65 @@
+{
+  "channel": "veedu-vaanga",
+  "caption": "🏠 ₹95 Lakhs 3BHK Duplex Villa in Idikarai, Coimbatore — would you visit this property?\n\nMoonu bedroom-um master bedroom, attached bathroom oda! 🏡\n\n📍 Idikarai, near Thudiyalur, Coimbatore\n🏠 3BHK G+1 duplex villa (all master bedrooms)\n📐 2.75 cents land • 2400 sq.ft built-up\n🧭 North facing\n🚗 Covered car parking\n🛏️ Ground: hall, kitchen, dining, 1 master bedroom • First: 2 master bedrooms, dressing rooms, balcony\n💰 ₹95 Lakhs (negotiable)\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 9629627467\n\n#CoimbatoreProperty #IdikaraiProperty #CoimbatoreRealEstate",
+  "yt_title": "₹95L 3BHK Duplex Villa | Idikarai, Thudiyalur Coimbatore #Shorts",
+  "yt_description": "3BHK G+1 duplex villa in Idikarai, near Thudiyalur, Coimbatore.\nAll 3 bedrooms are master bedrooms with attached bathrooms; first floor has dressing rooms and a balcony.\n2.75 cents land • 2400 sq.ft built-up • North facing • Covered car parking\nPrice: ₹95 Lakhs (negotiable)\n\nSite visit / details: 9629627467\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Idikarai #VillaForSale #Thudiyalur",
+  "hook": {
+    "type": "all-master-bedrooms",
+    "angle": "luxury-duplex-every-room-attached",
+    "format": "feature-want-question"
+  },
+  "property": {
+    "location": "Idikarai, near Thudiyalur, Coimbatore",
+    "type": "Villa (G+1 duplex)",
+    "bhk": "3",
+    "land": "2.75 cents",
+    "built_up": "2400 sq.ft",
+    "facing": "North",
+    "parking": "Covered car parking",
+    "approval": "",
+    "price": "95 Lakhs (negotiable)",
+    "source": "https://www.youtube.com/watch?v=u6Bn6IX4Rpo"
+  },
+  "batch": "20261224",
+  "voice_text": "Moonu bedroom-um master bedroom, attached bathroom oda, sontha duplex villa venumaa? Itha kelunga... Thudiyalur pakkathula Idikarai la, two point seven five cent la North facing villa. Veetukulla poalaam... Keezha hall, kitchen, oru master bedroom. Mela rendu master bedroom, dressing room, balcony. Rendaayiram naanooru square feet, car parking. Thonnooru anju lakhs, negotiable. Villa update ku page-a follow pannunga, nine six two nine, six two seven, four six seven ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Itha kelunga",
+      "text": "IDIKARAI • NORTH FACING"
+    },
+    {
+      "at_text": "Veetukulla poalaam",
+      "text": "3 MASTER BEDROOMS • ₹95L"
+    }
+  ],
+  "music_index": 37,
+  "job_id": "20261224-02",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-24T17:28:33+05:30",
+  "branch": "autopost/20261224",
+  "r2_clip": "autopost/20261224-02/clip.mp4",
+  "r2_final": "autopost/20261224-02/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261224-02/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "veedu-vaanga",
+    "slow_factor": 1.5,
+    "voice_seconds": 29.28,
+    "video_seconds": 30.13,
+    "turns": [
+      {
+        "t": 5.61,
+        "text": "IDIKARAI • NORTH FACING"
+      },
+      {
+        "t": 11.81,
+        "text": "3 MASTER BEDROOMS • ₹95L"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": null,
+  "error": null,
+  "created_at": "2026-12-24T17:28:33+05:30"
+}
