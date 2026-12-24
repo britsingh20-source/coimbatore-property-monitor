@@ -93,7 +93,8 @@ def turn_times(turns: list, text: str, alignment: dict, voice_start: float) -> l
     return result
 
 
-def build_filter(slow: float, total: float, cfg_edit: dict, overlay_idx: int, turns: list, tmp: Path) -> str:
+def build_filter(slow: float, total: float, cfg_edit: dict, overlay_idx: int, turns: list, tmp: Path,
+                 covers: list | None = None) -> str:
     fps = int(cfg_edit.get("fps", 30))
     mode = cfg_edit.get("interpolation", "mci")
     if mode == "rife":  # input 0 is already the AI slow-motion video at the final speed and fps
@@ -108,6 +109,8 @@ def build_filter(slow: float, total: float, cfg_edit: dict, overlay_idx: int, tu
     chain = [
         head if mode == "rife" else f"[0:v]setpts={slow:.4f}*PTS,{smooth}",
         "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1",
+        # job "cover_boxes": [[x, y, w, h], ...] in the 1080x1920 frame, e.g. a wrong phone number burnt into a Muse clip
+        *[f"delogo=x={int(b[0])}:y={int(b[1])}:w={int(b[2])}:h={int(b[3])}" for b in (covers or [])],
         *([f"zoompan=z='1+{zoom_terms}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps={fps}"]
           if cfg_edit.get("zoom_punch", False) else []),
         f"tpad=stop_mode=clone:stop_duration={total:.2f},trim=duration={total:.2f}[v0]",
@@ -165,7 +168,7 @@ def render(job: dict, clip: Path, out: Path, voice_file: Path | None = None) -> 
         if music:
             pick = music[int(job.get("music_index", 0)) % len(music)]
             inputs += ["-stream_loop", "-1", "-i", str(pick)]
-        vgraph = build_filter(slow, total, ed, 3, turns, tmp)
+        vgraph = build_filter(slow, total, ed, 3, turns, tmp, job.get("cover_boxes"))
 
         veq = ed.get("voice_eq", "")
         veq = f",{veq}" if veq else ""
@@ -207,6 +210,42 @@ def render(job: dict, clip: Path, out: Path, voice_file: Path | None = None) -> 
             subprocess.run(cmd2, check=True)
     return {"channel": ch["slug"], "slow_factor": round(slow, 3), "voice_seconds": round(voice_len, 2),
             "video_seconds": round(total, 2), "turns": turns, "nobgm_file": nobgm.name if nobgm else None}
+
+
+def revisual(job: dict, clip: Path, out: Path, old_final: Path, old_nobgm: Path | None, old_render: dict) -> dict:
+    """Re-render only the picture (e.g. after adding cover_boxes) and keep the audio of an earlier revision,
+    so the ElevenLabs voice is not generated again (Bright: generate the voice once)."""
+    cfg = load_config()
+    ch = channel(cfg, job["channel"])
+    ed = cfg["edit"]
+    overlay = ROOT / "assets/overlays" / f"{ch['slug']}.png"
+    total = probe_duration(old_final)
+    clip_len = probe_duration(clip)
+    slow = float(old_render.get("slow_factor") or max(float(ed["min_slow"]), min(float(ed["max_slow"]), total / clip_len)))
+    turns = old_render.get("turns", [])
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        src = clip
+        if ed.get("interpolation") == "rife":
+            src = tmp / "smooth.mp4"
+            subprocess.run([sys.executable, str(ROOT / "smooth.py"), "--clip", str(clip), "--slow", f"{slow:.4f}",
+                            "--fps", str(ed.get("fps", 30)), "--duration", f"{min(total, clip_len * slow):.2f}",
+                            "--threads", str(os.cpu_count() or 4), "--out", str(src)], check=True)
+        vgraph = build_filter(slow, total, ed, 1, turns, tmp, job.get("cover_boxes"))
+        subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(src), "-loop", "1",
+                        "-i", str(overlay), "-i", str(old_final), "-filter_complex", vgraph,
+                        "-map", "[vout]", "-map", "2:a", "-t", f"{total:.2f}",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(ed.get("fps", 30)),
+                        "-c:a", "copy", "-movflags", "+faststart", str(out)], check=True)
+        nobgm = None
+        if old_nobgm and old_nobgm.exists():
+            nobgm = out.with_name(out.stem + "-nobgm.mp4")
+            subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(out), "-i", str(old_nobgm),
+                            "-map", "0:v", "-map", "1:a", "-t", f"{total:.2f}", "-c", "copy",
+                            "-movflags", "+faststart", str(nobgm)], check=True)
+    return {"channel": ch["slug"], "slow_factor": round(slow, 3), "voice_seconds": old_render.get("voice_seconds"),
+            "video_seconds": round(total, 2), "turns": turns, "nobgm_file": nobgm.name if nobgm else None,
+            "audio_from_revision": int(job["reuse_audio_revision"])}
 
 
 def main() -> None:

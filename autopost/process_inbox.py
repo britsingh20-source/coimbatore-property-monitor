@@ -16,7 +16,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import now_ist, probe_duration, r2_bucket, r2_client, read_json, write_json  # noqa: E402
-from edit import render  # noqa: E402
+from edit import render, revisual  # noqa: E402
 import trending  # noqa: E402
 from common import channel, load_config  # noqa: E402
 
@@ -113,7 +113,21 @@ def main() -> None:
                 job["music_index"] = mstate["next"]
                 mstate["next"] += 1
                 write_json(music_state, mstate)
-            if not job.get("ready_video"):
+            if not job.get("ready_video") and job.get("reuse_audio_revision") and state.get("render"):
+                # picture-only fix: keep the earlier revision's audio, so the voice is not generated again
+                ar = int(job["reuse_audio_revision"])
+                old_final = folder / "old_final.mp4"
+                s3.download_file(bucket, f"autopost/{job_id}/final-r{ar}.mp4", str(old_final))
+                old_nb = folder / "old_nobgm.mp4"
+                try:
+                    s3.download_file(bucket, f"autopost/{job_id}/final-r{ar}-nobgm.mp4", str(old_nb))
+                except Exception:
+                    old_nb = None
+                info = revisual(job, clip, final, old_final, old_nb, state["render"])
+                old_final.unlink(missing_ok=True)
+                if old_nb:
+                    old_nb.unlink(missing_ok=True)
+            elif not job.get("ready_video"):
                 info = render(job, clip, final)
             raw_key = f"autopost/{job_id}/clip.mp4"
             final_key = f"autopost/{job_id}/final-r{revision}.mp4"
