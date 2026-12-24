@@ -1,0 +1,65 @@
+{
+  "channel": "kathavu-en",
+  "caption": "🏠 ₹19.90 Lakhs/cent DTCP Plots in Vadavalli, Coimbatore — would you visit this property?\n\nMaruthamalai paathukitte, gated community la unga sontha plot! 🏡\n\n📍 Vadavalli, Maruthamalai Road, near Mowthi Hospital\n🏠 New gated community plots (limited sites)\n📐 2 cents to 3.5 cents\n🛣️ 30 ft road, compound wall, arch & drainage in progress\n🧭 North & East facing options for early bookers\n✅ DTCP approved\n💰 ₹19.90 Lakhs per cent\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 7708781135\n\n#CoimbatoreProperty #VadavalliProperty #CoimbatoreRealEstate",
+  "yt_title": "₹19.90L/cent DTCP Plots | Vadavalli Maruthamalai Road #Shorts",
+  "yt_description": "New gated community plots in Vadavalli, Maruthamalai Road, near Mowthi Hospital, Coimbatore.\n2 cents to 3.5 cents • limited sites • DTCP approved\n30 ft road, compound wall, arch and drainage work in progress\nNorth & East facing options for early bookers\nPrice: ₹19.90 Lakhs per cent\n\nSite visit / details: 7708781135\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Vadavalli #PlotForSale #DTCP",
+  "hook": {
+    "type": "gated-community-dream",
+    "angle": "build-your-dream-home-near-maruthamalai",
+    "format": "aspirational-exclamation"
+  },
+  "property": {
+    "location": "Vadavalli, Maruthamalai Road, near Mowthi Hospital, Coimbatore",
+    "type": "Residential Plot (gated community)",
+    "bhk": "",
+    "land": "2 to 3.5 cents",
+    "built_up": "",
+    "facing": "North & East options",
+    "parking": "",
+    "approval": "DTCP",
+    "price": "19.90 Lakhs per cent",
+    "source": "https://www.youtube.com/watch?v=sZ7YPGDdj9E"
+  },
+  "batch": "20261224",
+  "voice_text": "Maruthamalai paathukitte, gated community la unga sontha plot, kanavu veedu kattalaam! Location sollattuma... Vadavalli, Maruthamalai Road, Mowthi Hospital pakkathula, pudhu gated project. Innoru vishayam... Rendu muthal moonu arai cent varai, limited sites. Thirty feet road, compound wall varuthu, DTCP approved. Early booking ku North, East facing. Vadavalli launch first theriya, follow pannunga. Cent ku nineteen lakhs ninety thousand. Seven seven zero eight, seven eight one, one three five ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Location sollattuma",
+      "text": "VADAVALLI • MARUTHAMALAI RD"
+    },
+    {
+      "at_text": "Innoru vishayam",
+      "text": "2–3.5 CENTS • DTCP"
+    }
+  ],
+  "music_index": 36,
+  "job_id": "20261224-01",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-24T09:21:50+05:30",
+  "branch": "autopost/20261224",
+  "r2_clip": "autopost/20261224-01/clip.mp4",
+  "r2_final": "autopost/20261224-01/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261224-01/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "kathavu-en",
+    "slow_factor": 1.5,
+    "voice_seconds": 30.48,
+    "video_seconds": 31.33,
+    "turns": [
+      {
+        "t": 5.57,
+        "text": "VADAVALLI • MARUTHAMALAI RD"
+      },
+      {
+        "t": 11.73,
+        "text": "2–3.5 CENTS • DTCP"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": null,
+  "error": null,
+  "created_at": "2026-12-24T09:21:50+05:30"
+}
