@@ -1221,8 +1221,8 @@
       "telegram_date": "2026-12-21T03:21:21+00:00",
       "telegram_message_id": 2390,
       "uploaded_at": "2026-12-24T03:26:51.147798+00:00",
-      "video_id": "u6Bn6IX4Rpo",
-      "used_job_id": "20261224-02"
+      "used_job_id": "20261224-02",
+      "video_id": "u6Bn6IX4Rpo"
     },
     "muse-tg-2391": {
       "match": {
@@ -1315,8 +1315,8 @@
       "telegram_date": "2026-12-21T03:27:17+00:00",
       "telegram_message_id": 2395,
       "uploaded_at": "2026-12-24T03:22:23.735028+00:00",
-      "video_id": "VWjvPxaiCoc",
-      "used_job_id": "20261224-03"
+      "used_job_id": "20261224-03",
+      "video_id": "VWjvPxaiCoc"
     },
     "muse-tg-2401": {
       "match": {
@@ -1425,6 +1425,42 @@
       "telegram_message_id": 2517,
       "uploaded_at": "2026-12-24T08:33:52.908496+00:00",
       "video_id": "I-vHatbDmII"
+    },
+    "muse-tg-2531": {
+      "match": {
+        "confidence": 0.95,
+        "reason": "The caption specifies a Karamadai house priced at ₹97 Lakhs. Listing 9L6ywMuYPVA matches Karamadai, Independent House, 3 BHK, 3.50 cent, and price ₹97 Lakhs.",
+        "video_id": "9L6ywMuYPVA"
+      },
+      "muse_caption": "SAMPLE final Claude style | Karamadai house ₹97 Lakhs | @smartbuycart7 | Video ID: 39903d2a-3b4d-5b81-9300-607d326ee236 | awaiting confirmation - not posted",
+      "muse_channel_hint": "smartbuycart7",
+      "muse_ref": "39903d2a-3b4d-5b81-9300-607d326ee236",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/9L6ywMuYPVA.mp4",
+      "size": 8930582,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-24T11:07:06+00:00",
+      "telegram_message_id": 2531,
+      "uploaded_at": "2026-12-24T21:12:54.756244+00:00",
+      "video_id": "9L6ywMuYPVA"
+    },
+    "muse-tg-2534": {
+      "match": {
+        "confidence": 0.95,
+        "reason": "The listing 9L6ywMuYPVA matches the area (Karamadai), property type (Independent House), size (3.50 cent), and price (97 Lakhs) mentioned in the video caption.",
+        "video_id": "9L6ywMuYPVA"
+      },
+      "muse_caption": "SAMPLE final Bright voice | Karamadai house ₹97 Lakhs | @smartbuycart7 | Video ID: 39903d2a-3b4d-5b81-9300-607d326ee236 | awaiting confirmation - not posted",
+      "muse_channel_hint": "smartbuycart7",
+      "muse_ref": "39903d2a-3b4d-5b81-9300-607d326ee236",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/9L6ywMuYPVA.mp4",
+      "size": 8930481,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-24T11:19:00+00:00",
+      "telegram_message_id": 2534,
+      "uploaded_at": "2026-12-24T21:12:26.865180+00:00",
+      "video_id": "9L6ywMuYPVA"
     }
   },
   "last_update_id": 789574152
