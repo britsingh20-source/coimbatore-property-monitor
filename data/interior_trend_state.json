@@ -217,7 +217,8 @@
     "YfPFzJp0qic",
     "YLogmN4Ocw4",
     "D4Hky7qnXTo",
-    "5Hhwzh6R03E"
+    "5Hhwzh6R03E",
+    "deUh99NHfWU"
   ],
   "history": [
     {
@@ -1309,6 +1310,11 @@
       "video_id": "5Hhwzh6R03E",
       "creator": "Interior Coach",
       "url": "https://www.youtube.com/watch?v=5Hhwzh6R03E"
+    },
+    {
+      "video_id": "deUh99NHfWU",
+      "creator": "Interior Coach",
+      "url": "https://www.youtube.com/watch?v=deUh99NHfWU"
     }
   ],
   "night_channel_cursor": 1
