@@ -68,12 +68,22 @@ async def run() -> int:
         if not await client.is_user_authorized():
             raise SystemExit("Telegram user session is no longer valid. Run the login workflow again.")
         bot = None
-        async for dialog in client.iter_dialogs(limit=500):  # a fresh session must see the chat in dialogs first
-            if dialog.entity and getattr(dialog.entity, "id", None) == bot_id:
-                bot = dialog.entity
-                break
+        bots = []
+        name_hint = os.environ.get("MUSE_BOT_NAME", "coimbatore property").lower()
+        async for dialog in client.iter_dialogs(limit=1000):  # a fresh session must see the chat in dialogs first
+            ent = dialog.entity
+            if getattr(ent, "bot", False):
+                bots.append(ent)
+                print(f"bot chat: {ent.id} @{ent.username} {dialog.name!r}")
+            if getattr(ent, "id", None) == bot_id:
+                bot = ent
+        if bot is None:
+            named = [b for b in bots if name_hint in (f"{b.first_name or ''} {b.username or ''}").lower()]
+            if len(named) == 1:
+                bot = named[0]
         if bot is None:
             raise SystemExit(f"Bot chat {bot_id} not found in this account's chats")
+        bot_id = bot.id
         async for msg in client.iter_messages(bot, limit=LOOKBACK):
             key = str(msg.id)
             if key in reader["done"] or msg.sender_id != bot_id or not (msg.video or msg.document):
