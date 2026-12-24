@@ -34,7 +34,7 @@
   ],
   "music_index": 37,
   "job_id": "20261224-02",
-  "status": "preview_ready",
+  "status": "approved",
   "rendered_revision": 1,
   "rendered_at": "2026-12-24T17:28:33+05:30",
   "branch": "autopost/20261224",
@@ -61,5 +61,9 @@
   },
   "trending_audio": null,
   "error": null,
-  "created_at": "2026-12-24T17:28:33+05:30"
+  "created_at": "2026-12-24T17:28:33+05:30",
+  "approved_at": "2026-12-24T11:59:21Z",
+  "approved_revision": 1,
+  "auto_approved": true,
+  "clip_r2_key": "muse-inbox/u6Bn6IX4Rpo.mp4"
 }
