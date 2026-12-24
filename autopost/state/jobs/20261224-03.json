@@ -1,0 +1,73 @@
+{
+  "channel": "smartbuycart7",
+  "caption": "🏠 ₹7 Lakhs/cent DTCP Corner Plot in Karamadai, Coimbatore — would you visit this property?\n\nRendu pakkamum velicham varra corner site la unga kanavu veedu! 🌅\n\n📍 Sikkarampalayam, near Salzer Company, Karamadai – Annur Road, Mettupalayam side\n🏠 Residential plot (corner site, 5th site from main road)\n📐 4.39 cents (35 x 55 ft)\n🧭 East-North corner\n🛣️ 40 ft road\n✅ DTCP approved\n💰 ₹7 Lakhs per cent\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 9003787621\n\n#CoimbatoreProperty #KaramadaiProperty #CoimbatoreRealEstate",
+  "yt_title": "₹7L/cent DTCP Corner Plot | Karamadai, Coimbatore #Shorts",
+  "yt_description": "DTCP approved corner plot at Sikkarampalayam, near Salzer Company, Karamadai – Annur Road, Mettupalayam side, Coimbatore.\n4.39 cents (35 x 55 ft) • East-North corner • 40 ft road • 5th site from main road\nPrice: ₹7 Lakhs per cent\n\nSite visit / details: 9003787621\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Karamadai #PlotForSale #DTCP",
+  "hook": {
+    "type": "corner-site-sunlight",
+    "angle": "build-dream-home-on-two-side-open-plot",
+    "format": "aspirational-imperative"
+  },
+  "property": {
+    "location": "Sikkarampalayam, Karamadai, Annur Road, Mettupalayam, Coimbatore",
+    "type": "Residential Plot",
+    "bhk": "",
+    "land": "4.39 cents (35 x 55 ft)",
+    "facing": "East North corner",
+    "road": "40 ft",
+    "approval": "DTCP",
+    "price": "7 Lakhs per cent",
+    "source": "https://www.youtube.com/watch?v=VWjvPxaiCoc"
+  },
+  "batch": "20261224",
+  "voice_text": "Kaalai sooriya velicham rendu pakkamum varra corner site la, unga kanavu veedu kattunga! Ippo location kelunga... Karamadai pakkam, Sikkarampalayam la, Salzer company kitta. Highlight enna theriyuma... DTCP approved, East North corner, forty feet road. Thirty five by fifty five, four point three nine cent. Karamadai plot update ku follow pannunga. Cent ku just ezhu lakhs! Nine double zero three, seven eight seven, six two one ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Ippo location kelunga",
+      "text": "SIKKARAMPALAYAM • KARAMADAI"
+    },
+    {
+      "at_text": "Highlight enna theriyuma",
+      "text": "DTCP CORNER • ₹7L/CENT"
+    }
+  ],
+  "music_index": 38,
+  "job_id": "20261224-03",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-24T19:27:49+05:30",
+  "branch": "autopost/20261224-03",
+  "r2_clip": "autopost/20261224-03/clip.mp4",
+  "r2_final": "autopost/20261224-03/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261224-03/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "smartbuycart7",
+    "slow_factor": 1.5,
+    "voice_seconds": 27.04,
+    "video_seconds": 27.89,
+    "turns": [
+      {
+        "t": 5.41,
+        "text": "SIKKARAMPALAYAM • KARAMADAI"
+      },
+      {
+        "t": 10.81,
+        "text": "DTCP CORNER • ₹7L/CENT"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": {
+    "audio_id": "263212660001549",
+    "title": "It's All Good (Instrumental)",
+    "artist": "Global Genius",
+    "query": "tamil instrumental",
+    "lufs": -14.6,
+    "mode": "baked",
+    "music_lufs": -18.0,
+    "volume": 1
+  },
+  "error": null,
+  "created_at": "2026-12-24T19:27:49+05:30"
+}
