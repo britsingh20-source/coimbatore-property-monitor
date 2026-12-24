@@ -1,0 +1,8 @@
+{
+  "_help": "Bright's rule (24 Dec 2026): each channel posts only its own area. A Muse video whose area is not listed here is skipped (status skipped_off_area), never posted. Areas are matched loosely (spelling variants like Idikarai/Idigarai count).",
+  "smartbuycart7": {"focus": "Karamadai", "also": ["Karamadai", "Sikkarampalayam", "Mettupalayam/Karamadai side"]},
+  "kathavu-en": {"focus": "Vadavalli", "also": ["Vadavalli", "Maruthamalai Road", "Koundampalayam"]},
+  "veeducbe7": {"focus": "Saravanampatti", "also": ["Saravanampatti", "Keeranatham", "Papampatti", "Vaiyampalayam (Saravanampatti IT Park side)"]},
+  "veeduvaanga": {"focus": "Idigarai", "also": ["Idigarai", "Idikarai", "Manickampalayam", "Maniyaranpalayam"]},
+  "skip": ["Kerala and anything outside Coimbatore", "any area not listed above"]
+}
