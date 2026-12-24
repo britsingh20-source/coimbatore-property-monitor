@@ -60,12 +60,20 @@ async def main() -> None:
     print("Connecting to Telegram...", flush=True)
     await client.connect()
     print(f"Connected. Signing in with a {len(a.code.strip())}-digit code...", flush=True)
-    try:
-        await client.sign_in(phone=pending["phone"], code=a.code.strip(), phone_code_hash=pending["hash"])
-    except SessionPasswordNeededError:
-        password = os.environ.get("TG_2FA_PASSWORD", "")
+    password = os.environ.get("TG_2FA_PASSWORD", "")
+    needs_password = bool(pending.get("needs_password"))
+    if not needs_password:
+        try:
+            await client.sign_in(phone=pending["phone"], code=a.code.strip(), phone_code_hash=pending["hash"])
+        except SessionPasswordNeededError:
+            needs_password = True
+    if needs_password:
         if not password:
-            raise SystemExit("This account has 2-step verification. Add GitHub secret TG_2FA_PASSWORD and redo both steps.")
+            pending.update({"needs_password": True, "session": client.session.save()})
+            r2.put_object(Bucket=bucket, Key=PENDING_KEY, Body=json.dumps(pending).encode())
+            await client.disconnect()
+            raise SystemExit("Code accepted. This account has 2-step verification: add GitHub secret "
+                             "TG_2FA_PASSWORD, then run step=complete again (no new code needed).")
         await client.sign_in(password=password)
     me = await client.get_me()
     r2.put_object(Bucket=bucket, Key=SESSION_KEY, Body=client.session.save().encode())
