@@ -33,7 +33,7 @@
   ],
   "music_index": 38,
   "job_id": "20261224-03",
-  "status": "approved",
+  "status": "posted",
   "rendered_revision": 1,
   "rendered_at": "2026-12-24T19:27:49+05:30",
   "branch": "autopost/20261224-03",
@@ -73,5 +73,27 @@
   "approved_at": "2026-12-24T13:59:08Z",
   "approved_revision": 1,
   "auto_approved": true,
-  "clip_r2_key": "muse-inbox/VWjvPxaiCoc.mp4"
+  "clip_r2_key": "muse-inbox/VWjvPxaiCoc.mp4",
+  "posted_at": "2026-12-24T21:16:38+05:30",
+  "slot": "2026-12-24 21:00",
+  "post_results": {
+    "instagram": {
+      "media_id": "18152431639578125",
+      "url": "https://www.instagram.com/reel/DhVjc0Jwwi8/",
+      "audio": {
+        "audio_id": "263212660001549",
+        "title": "It's All Good (Instrumental)",
+        "artist": "Global Genius",
+        "query": "tamil instrumental"
+      }
+    },
+    "instagram_story": {
+      "media_id": "18120404711580871"
+    },
+    "youtube": {
+      "video_id": "dhW07NhrN34",
+      "url": "https://youtube.com/shorts/dhW07NhrN34"
+    }
+  },
+  "post_errors": {}
 }
