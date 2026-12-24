@@ -70,13 +70,16 @@ async def run() -> int:
         bot = None
         bots = []
         name_hint = os.environ.get("MUSE_BOT_NAME", "coimbatore property").lower()
+        total = 0
         async for dialog in client.iter_dialogs(limit=1000):  # a fresh session must see the chat in dialogs first
+            total += 1
             ent = dialog.entity
             if getattr(ent, "bot", False):
                 bots.append(ent)
                 print(f"bot chat: {ent.id} @{ent.username} {dialog.name!r}")
             if getattr(ent, "id", None) == bot_id:
                 bot = ent
+        print(f"dialogs scanned: {total}, bot chats found: {len(bots)}")
         if bot is None:
             named = [b for b in bots if name_hint in (f"{b.first_name or ''} {b.username or ''}").lower()]
             if len(named) == 1:
