@@ -5,7 +5,7 @@
       "gemini-3.5-flash-lite": {
         "budget_day": "2026-12-24",
         "last_error": "Property video analysis HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
-        "requests": 4
+        "requests": 6
       },
       "gemini-3.6-flash": {
         "blocked_reason": "provider_unavailable",
@@ -440,6 +440,12 @@
       "attempts": 0,
       "first_seen_at": "2026-10-31T13:38:40.816744+00:00",
       "next_retry_at": "2026-10-31T13:38:40.816744+00:00",
+      "status": "discovered"
+    },
+    "0rFwo_011Cg": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
       "status": "discovered"
     },
     "0rsVWysodSw": {
@@ -1231,6 +1237,12 @@
       "next_retry_at": "2026-09-25T14:45:59.497296+00:00",
       "status": "video_queued"
     },
+    "48dApgbYqpY": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
+    },
     "494pzNoTyoU": {
       "attempts": 0,
       "first_seen_at": "2026-11-20T10:34:22.100653+00:00",
@@ -1383,6 +1395,12 @@
       "next_retry_at": "2026-12-11T15:00:15.034423+00:00",
       "status": "video_queued"
     },
+    "4kjS6u1Tlj8": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
+    },
     "4mjf9OKk12g": {
       "attempts": 0,
       "completed_at": "2026-09-05T13:54:19.967544+00:00",
@@ -1403,6 +1421,12 @@
       "next_retry_at": "2026-11-28T14:33:44.348299+00:00",
       "status": "discovered"
     },
+    "4rKOy6viobQ": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
+    },
     "4ufm177z1bU": {
       "attempts": 0,
       "completed_at": "2026-11-14T21:28:22.427746+00:00",
@@ -1410,6 +1434,12 @@
       "last_error": "",
       "next_retry_at": "2026-11-12T11:01:53.557874+00:00",
       "status": "video_queued"
+    },
+    "4v6-2UIkg3Y": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
     },
     "4y-hm8sVl0E": {
       "attempts": 0,
@@ -2385,6 +2415,18 @@
       "last_error": "",
       "next_retry_at": "2026-08-29T14:31:57.406739+00:00",
       "status": "video_queued"
+    },
+    "9284aaKUdQs": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
+    },
+    "92lmR00HXeU": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
     },
     "932THiLD1CY": {
       "attempts": 0,
@@ -3454,6 +3496,12 @@
       "next_retry_at": "2026-11-05T10:50:52.561422+00:00",
       "status": "discovered"
     },
+    "Cyx4BMufGTo": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
+    },
     "D0TupFuu0j0": {
       "attempts": 0,
       "first_seen_at": "2026-09-26T13:10:17.458198+00:00",
@@ -4146,6 +4194,12 @@
       "next_retry_at": "2026-12-23T18:15:05.817348+00:00",
       "status": "video_queued"
     },
+    "FU_wkjTAIW4": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
+    },
     "FWt3ufaUYK0": {
       "attempts": 0,
       "completed_at": "2026-10-27T05:41:01.813306+00:00",
@@ -4652,6 +4706,12 @@
       "last_error": "",
       "next_retry_at": "2026-10-23T20:40:35.106427+00:00",
       "status": "video_queued"
+    },
+    "HfltM5RUGHE": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
     },
     "HgH8sZ4wTS8": {
       "attempts": 0,
@@ -7064,9 +7124,11 @@
     },
     "R7RGkUL-ong": {
       "attempts": 0,
+      "completed_at": "2026-12-24T17:57:11.151479+00:00",
       "first_seen_at": "2026-12-24T15:41:45.629914+00:00",
+      "last_error": "",
       "next_retry_at": "2026-12-24T15:41:45.629914+00:00",
-      "status": "discovered"
+      "status": "video_queued"
     },
     "R90jIakIMkw": {
       "attempts": 0,
@@ -8402,6 +8464,12 @@
       "next_retry_at": "2026-11-18T21:26:00.329980+00:00",
       "status": "video_queued"
     },
+    "WYQg1UruVE0": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
+    },
     "WZWP1EeWQ1I": {
       "attempts": 0,
       "completed_at": "2026-11-26T05:00:26.013809+00:00",
@@ -9072,6 +9140,12 @@
       "next_retry_at": "2026-10-27T11:02:38.296505+00:00",
       "status": "video_queued"
     },
+    "ZCLjQNLO3ow": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
+    },
     "ZCjhcXdnLj0": {
       "attempts": 0,
       "first_seen_at": "2026-09-07T16:30:38.413179+00:00",
@@ -9240,6 +9314,12 @@
       "attempts": 0,
       "first_seen_at": "2026-11-24T16:29:38.582822+00:00",
       "next_retry_at": "2026-11-24T16:29:38.582822+00:00",
+      "status": "discovered"
+    },
+    "_-nAMj3UcPE": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
       "status": "discovered"
     },
     "_1r1Wcr_Liw": {
@@ -9481,6 +9561,12 @@
       "attempts": 0,
       "first_seen_at": "2026-12-11T00:07:31.284377+00:00",
       "next_retry_at": "2026-12-11T00:07:31.284377+00:00",
+      "status": "discovered"
+    },
+    "a04BkHIaOXs": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
       "status": "discovered"
     },
     "a14sqPYWSmE": {
@@ -10390,9 +10476,11 @@
     },
     "dAapL_DEtJg": {
       "attempts": 0,
+      "completed_at": "2026-12-24T17:57:24.525900+00:00",
       "first_seen_at": "2026-12-24T15:41:45.629914+00:00",
+      "last_error": "",
       "next_retry_at": "2026-12-24T15:41:45.629914+00:00",
-      "status": "discovered"
+      "status": "video_queued"
     },
     "dBMJKqyQAl4": {
       "attempts": 0,
@@ -10534,6 +10622,12 @@
       "attempts": 0,
       "first_seen_at": "2026-10-04T08:50:44.375682+00:00",
       "next_retry_at": "2026-10-04T08:50:44.375682+00:00",
+      "status": "discovered"
+    },
+    "dhW07NhrN34": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
       "status": "discovered"
     },
     "dhem2OP4E2U": {
@@ -10994,6 +11088,12 @@
       "next_retry_at": "2026-08-16T07:47:39.242539+00:00",
       "status": "video_queued"
     },
+    "filmw3eAqa8": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
+    },
     "fkYZTbJC2gk": {
       "attempts": 0,
       "completed_at": "2026-11-26T03:12:06.264458+00:00",
@@ -11272,6 +11372,12 @@
       "last_error": "Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-3.6-flash (limit: 20 requests per day on Free Tier). Please retry in 1h18m50s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}",
       "next_retry_at": "2026-10-28T07:41:09.147997+00:00",
       "status": "retry_pending"
+    },
+    "g_NcwMnDvIw": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
     },
     "g_S0bLWurYE": {
       "attempts": 3,
@@ -12125,6 +12231,12 @@
       "next_retry_at": "2026-10-29T09:55:39.071369+00:00",
       "status": "discovered"
     },
+    "jcFkyoBxj2s": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
+    },
     "jdO7vT9yds0": {
       "attempts": 0,
       "completed_at": "2026-08-28T18:49:53.230772+00:00",
@@ -12305,6 +12417,12 @@
       "attempts": 0,
       "first_seen_at": "2026-12-11T15:00:15.034423+00:00",
       "next_retry_at": "2026-12-11T15:00:15.034423+00:00",
+      "status": "discovered"
+    },
+    "kNQUfE0XA0U": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
       "status": "discovered"
     },
     "kN_-aS1ymXU": {
@@ -13826,6 +13944,12 @@
       "next_retry_at": "2026-11-20T02:39:15.077120+00:00",
       "status": "discovered"
     },
+    "qLLHhgKWSKg": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
+    },
     "qM1RfSNGzUQ": {
       "attempts": 0,
       "first_seen_at": "2026-12-24T07:24:59.372242+00:00",
@@ -14095,6 +14219,12 @@
       "next_retry_at": "2026-08-15T08:47:35.947176+00:00",
       "status": "video_queued"
     },
+    "rCAPlbaFd2g": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
+    },
     "rHXKMvMdSHs": {
       "attempts": 0,
       "first_seen_at": "2026-12-23T05:57:39.423747+00:00",
@@ -14285,6 +14415,12 @@
       "last_error": "",
       "next_retry_at": "2026-08-13T08:45:56.037883+00:00",
       "status": "video_queued"
+    },
+    "rtW3vijCf_s": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
     },
     "rueMlNblM1k": {
       "attempts": 0,
@@ -14816,6 +14952,12 @@
       "last_error": "",
       "next_retry_at": "2026-08-23T10:51:58.738096+00:00",
       "status": "video_queued"
+    },
+    "txM-y9-U_SM": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
     },
     "ty-Y9pbDhiQ": {
       "attempts": 1,
@@ -15983,6 +16125,12 @@
       "last_error": "",
       "next_retry_at": "2026-08-21T13:13:53.281357+00:00",
       "status": "archived_non_target"
+    },
+    "z3_GozRexgI": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-24T17:57:00.738649+00:00",
+      "next_retry_at": "2026-12-24T17:57:00.738649+00:00",
+      "status": "discovered"
     },
     "z7dhH4plPKg": {
       "attempts": 0,
