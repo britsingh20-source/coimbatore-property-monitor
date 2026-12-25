@@ -32,18 +32,18 @@
   "music_index": 42,
   "job_id": "20261225-04",
   "status": "preview_ready",
-  "rendered_revision": 1,
-  "rendered_at": "2026-12-25T17:37:20+05:30",
+  "rendered_revision": 2,
+  "rendered_at": "2026-12-25T17:47:14+05:30",
   "branch": "autopost/20261225-04",
   "r2_clip": "autopost/20261225-04/clip.mp4",
-  "r2_final": "autopost/20261225-04/final-r1.mp4",
-  "r2_final_nobgm": "autopost/20261225-04/final-r1-nobgm.mp4",
+  "r2_final": "autopost/20261225-04/final-r2.mp4",
+  "r2_final_nobgm": "autopost/20261225-04/final-r2-nobgm.mp4",
   "r2_story": null,
   "render": {
     "channel": "kathavu-en",
     "slow_factor": 1.5,
     "voice_seconds": 33.52,
-    "video_seconds": 34.37,
+    "video_seconds": 34.4,
     "turns": [
       {
         "t": 5.89,
@@ -54,7 +54,8 @@
         "text": "3BHK VILLA • ₹1.85 CR"
       }
     ],
-    "nobgm_file": "final-nobgm.mp4"
+    "nobgm_file": "final-nobgm.mp4",
+    "audio_from_revision": 1
   },
   "trending_audio": null,
   "error": null,
