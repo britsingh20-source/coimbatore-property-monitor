@@ -4481,6 +4481,12 @@
       "sent_at": "2026-12-25T08:59:00.489355+00:00",
       "status": "pending_mobile_upload",
       "video_id": "vYCgHiexESE"
+    },
+    {
+      "video_id": "r-39DnudVZs",
+      "sent_at": "2026-12-25T16:33:46.670300+00:00",
+      "status": "pending_mobile_upload",
+      "prompt_message_id": 2488
     }
   ]
 }
