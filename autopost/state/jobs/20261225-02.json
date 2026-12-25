@@ -31,7 +31,7 @@
   ],
   "music_index": 40,
   "job_id": "20261225-02",
-  "status": "approved",
+  "status": "posted",
   "rendered_revision": 1,
   "rendered_at": "2026-12-25T11:30:19+05:30",
   "branch": "autopost/20261225-02",
@@ -71,5 +71,27 @@
   "approved_at": "2026-12-25T06:01:06Z",
   "approved_revision": 1,
   "auto_approved": true,
-  "clip_r2_key": "muse-inbox/xaIiKrGjTLk.mp4"
+  "clip_r2_key": "muse-inbox/xaIiKrGjTLk.mp4",
+  "posted_at": "2026-12-25T12:46:29+05:30",
+  "slot": "2026-12-25 12:30",
+  "post_results": {
+    "instagram": {
+      "media_id": "18138620734844555",
+      "url": "https://www.instagram.com/reel/DhXN1zrJ81I/",
+      "audio": {
+        "audio_id": "1510426590204744",
+        "title": "Affection (Instrumental)",
+        "artist": "Giulio Cercato",
+        "query": "tamil bgm"
+      }
+    },
+    "instagram_story": {
+      "media_id": "18092394770556166"
+    },
+    "youtube": {
+      "video_id": "FvGoA_Boh9A",
+      "url": "https://youtube.com/shorts/FvGoA_Boh9A"
+    }
+  },
+  "post_errors": {}
 }
