@@ -1,61 +1,65 @@
 {
+ "channel": "veeducbe7",
+ "caption": "🏠 ₹1.80 Cr Double Portion Independent House in Saravanampatti, Coimbatore — would you visit this property?\n\nOru veedu, rendu family — unga sontha double portion! 🏡\n\n📍 Near Amman Kovil bus stop, Saravanampatti (Sathy Road)\n🏠 G+1 double portion independent house, 2 bedrooms on each floor\n📐 3.20 cents / 2,800 sq.ft land\n🛏️ Each floor: living area, modular kitchen cum dining, bedrooms with attached bathrooms\n🧭 North facing, North-West corner site • 30 ft road\n🚗 Car parking (11x17) • Borewell & underground sump\n💰 ₹1.80 Crore\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 7845844721\n\n#CoimbatoreProperty #SaravanampattiProperty #CoimbatoreRealEstate",
+ "yt_title": "Double Portion House ₹1.80 Cr | Saravanampatti Coimbatore #Shorts",
+ "yt_description": "G+1 double portion independent house near Amman Kovil bus stop, Saravanampatti, Coimbatore (Sathy Road).\n3.20 cents / 2,800 sq.ft land • North facing North-West corner site • 30 ft road\nEach floor: living area, modular kitchen cum dining, bedrooms with attached bathrooms; first floor covered balcony. Car parking, borewell, underground sump.\nPrice: ₹1.80 Crore\n\nSite visit / details: 7845844721\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Saravanampatti #HouseForSale",
+ "hook": {
+  "type": "two-families-one-home",
+  "angle": "double-portion-own-home",
+  "format": "aspirational-statement"
+ },
+ "property": {
+  "location": "Amman Kovil Bus Stop, Saravanampatti, Coimbatore",
+  "type": "Independent House (double portion, G+1)",
+  "bhk": "2+2",
+  "land": "3.20 cents / 2800 sqft",
+  "price": "1.80 Cr",
+  "source": "https://www.youtube.com/watch?v=164pDhFWnp0"
+ },
+ "batch": "20261225",
+ "voice_text": "Oru veedu vaangi, rendu family vaazhalaam, Saravanampatti la sontha double portion! Nalla news enna na... Amman Kovil bus stop pakkathula, North facing corner site. Ulla enna irukku na... keezha hall, modular kitchen, rendu bedroom attached bathroom oda. Mela-yum athe maathiri, balcony oda. Car parking, borewell, sump undu. Double portion veedu daily paakka follow pannunga. Moonu point irubadhu cent, oru crore enbadhu lakhs! Ippove seven eight four five, eight four four, seven two one ku call pannunga.",
+ "turns": [
+  {
+   "at_text": "Nalla news enna na",
+   "text": "SARAVANAMPATTI • CORNER"
+  },
+  {
+   "at_text": "Ulla enna irukku na",
+   "text": "DOUBLE PORTION • ₹1.80 CR"
+  }
+ ],
+ "music_index": 41,
+ "job_id": "20261225-03",
+ "status": "approved",
+ "rendered_revision": 1,
+ "rendered_at": "2026-12-25T17:29:36+05:30",
+ "branch": "autopost/20261225-03",
+ "r2_clip": "autopost/20261225-03/clip.mp4",
+ "r2_final": "autopost/20261225-03/final-r1.mp4",
+ "r2_final_nobgm": "autopost/20261225-03/final-r1-nobgm.mp4",
+ "r2_story": null,
+ "render": {
   "channel": "veeducbe7",
-  "caption": "🏠 ₹1.80 Cr Double Portion Independent House in Saravanampatti, Coimbatore — would you visit this property?\n\nOru veedu, rendu family — unga sontha double portion! 🏡\n\n📍 Near Amman Kovil bus stop, Saravanampatti (Sathy Road)\n🏠 G+1 double portion independent house, 2 bedrooms on each floor\n📐 3.20 cents / 2,800 sq.ft land\n🛏️ Each floor: living area, modular kitchen cum dining, bedrooms with attached bathrooms\n🧭 North facing, North-West corner site • 30 ft road\n🚗 Car parking (11x17) • Borewell & underground sump\n💰 ₹1.80 Crore\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 7845844721\n\n#CoimbatoreProperty #SaravanampattiProperty #CoimbatoreRealEstate",
-  "yt_title": "Double Portion House ₹1.80 Cr | Saravanampatti Coimbatore #Shorts",
-  "yt_description": "G+1 double portion independent house near Amman Kovil bus stop, Saravanampatti, Coimbatore (Sathy Road).\n3.20 cents / 2,800 sq.ft land • North facing North-West corner site • 30 ft road\nEach floor: living area, modular kitchen cum dining, bedrooms with attached bathrooms; first floor covered balcony. Car parking, borewell, underground sump.\nPrice: ₹1.80 Crore\n\nSite visit / details: 7845844721\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Saravanampatti #HouseForSale",
-  "hook": {
-    "type": "two-families-one-home",
-    "angle": "double-portion-own-home",
-    "format": "aspirational-statement"
-  },
-  "property": {
-    "location": "Amman Kovil Bus Stop, Saravanampatti, Coimbatore",
-    "type": "Independent House (double portion, G+1)",
-    "bhk": "2+2",
-    "land": "3.20 cents / 2800 sqft",
-    "price": "1.80 Cr",
-    "source": "https://www.youtube.com/watch?v=164pDhFWnp0"
-  },
-  "batch": "20261225",
-  "voice_text": "Oru veedu vaangi, rendu family vaazhalaam, Saravanampatti la sontha double portion! Nalla news enna na... Amman Kovil bus stop pakkathula, North facing corner site. Ulla enna irukku na... keezha hall, modular kitchen, rendu bedroom attached bathroom oda. Mela-yum athe maathiri, balcony oda. Car parking, borewell, sump undu. Double portion veedu daily paakka follow pannunga. Moonu point irubadhu cent, oru crore enbadhu lakhs! Ippove seven eight four five, eight four four, seven two one ku call pannunga.",
+  "slow_factor": 1.5,
+  "voice_seconds": 30.4,
+  "video_seconds": 31.25,
   "turns": [
-    {
-      "at_text": "Nalla news enna na",
-      "text": "SARAVANAMPATTI • CORNER"
-    },
-    {
-      "at_text": "Ulla enna irukku na",
-      "text": "DOUBLE PORTION • ₹1.80 CR"
-    }
+   {
+    "t": 5.37,
+    "text": "SARAVANAMPATTI • CORNER"
+   },
+   {
+    "t": 10.04,
+    "text": "DOUBLE PORTION • ₹1.80 CR"
+   }
   ],
-  "music_index": 41,
-  "job_id": "20261225-03",
-  "status": "preview_ready",
-  "rendered_revision": 1,
-  "rendered_at": "2026-12-25T17:29:36+05:30",
-  "branch": "autopost/20261225-03",
-  "r2_clip": "autopost/20261225-03/clip.mp4",
-  "r2_final": "autopost/20261225-03/final-r1.mp4",
-  "r2_final_nobgm": "autopost/20261225-03/final-r1-nobgm.mp4",
-  "r2_story": null,
-  "render": {
-    "channel": "veeducbe7",
-    "slow_factor": 1.5,
-    "voice_seconds": 30.4,
-    "video_seconds": 31.25,
-    "turns": [
-      {
-        "t": 5.37,
-        "text": "SARAVANAMPATTI • CORNER"
-      },
-      {
-        "t": 10.04,
-        "text": "DOUBLE PORTION • ₹1.80 CR"
-      }
-    ],
-    "nobgm_file": "final-nobgm.mp4"
-  },
-  "trending_audio": null,
-  "error": null,
-  "created_at": "2026-12-25T17:29:36+05:30"
+  "nobgm_file": "final-nobgm.mp4"
+ },
+ "trending_audio": null,
+ "error": null,
+ "created_at": "2026-12-25T17:29:36+05:30",
+ "approved_at": "2026-12-25T12:00:18Z",
+ "approved_revision": 1,
+ "auto_approved": true,
+ "clip_r2_key": "muse-inbox/164pDhFWnp0.mp4"
 }
