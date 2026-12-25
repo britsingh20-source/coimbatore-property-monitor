@@ -1,0 +1,71 @@
+{
+  "channel": "smartbuycart7",
+  "caption": "🏠 ₹97 Lakhs 3BHK Independent House in Karamadai, Coimbatore — would you visit this property?\n\nSkylight balcony la kaalai coffee, unga sontha duplex veedu! ☕\n\n📍 Karamadai, Coimbatore\n🏠 3BHK G+1 duplex independent house\n📐 3.90 cents land • 2,250 sq.ft built-up\n🛏️ Hall 16x16 • Kitchen & dining • Pooja room • 3 bedrooms with attached bathrooms\n🧭 East facing entrance\n🚗 Covered car parking\n✅ DTCP approved\n🏦 Bank loan available\n💰 ₹97 Lakhs (negotiable)\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 9003787621\n\n#CoimbatoreProperty #KaramadaiProperty #CoimbatoreRealEstate",
+  "yt_title": "3BHK Duplex House ₹97L | Karamadai Coimbatore #Shorts",
+  "yt_description": "3BHK G+1 duplex independent house in Karamadai, Coimbatore.\n3.90 cents land • 2,250 sq.ft built-up • East facing entrance • DTCP approved\nHall 16x16, modular kitchen, pooja room, 3 bedrooms with attached bathrooms, covered car parking, borewell.\nPrice: ₹97 Lakhs (negotiable) • Bank loan available\n\nSite visit / details: 9003787621\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Karamadai #HouseForSale",
+  "hook": {
+    "type": "morning-balcony-lifestyle",
+    "angle": "skylight-balcony-own-duplex",
+    "format": "lifestyle-picture"
+  },
+  "property": {
+    "location": "Karamadai, Coimbatore",
+    "type": "Independent House (G+1 duplex)",
+    "bhk": "3",
+    "land": "3.90 cents",
+    "built_up": "2,250 sq.ft",
+    "price": "97 Lakhs (Negotiable)",
+    "source": "https://www.youtube.com/watch?v=xaIiKrGjTLk"
+  },
+  "batch": "20261225",
+  "voice_text": "Kaalaiyila skylight balcony la coffee kudikkira sontha duplex veedu, Coimbatore la! Idam enga na... Karamadai la, moonu point thonnooru cent, East facing, DTCP approved veedu. Inside tour paakalaam... Pathinaaru by pathinaaru hall, modular kitchen, pooja room, moonu bedroom-um attached bathroom oda. Car parking, borewell undu. Budget veedu miss aagaama irukka follow pannunga. Thonnooru ezhu lakhs, negotiable, loan undu! Nine double zero three, seven eight seven, six two one ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Idam enga na",
+      "text": "KARAMADAI • DTCP"
+    },
+    {
+      "at_text": "Inside tour paakalaam",
+      "text": "3BHK DUPLEX • ₹97L"
+    }
+  ],
+  "music_index": 40,
+  "job_id": "20261225-02",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-25T11:30:19+05:30",
+  "branch": "autopost/20261225-02",
+  "r2_clip": "autopost/20261225-02/clip.mp4",
+  "r2_final": "autopost/20261225-02/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261225-02/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "smartbuycart7",
+    "slow_factor": 1.5,
+    "voice_seconds": 28.96,
+    "video_seconds": 29.81,
+    "turns": [
+      {
+        "t": 5.37,
+        "text": "KARAMADAI • DTCP"
+      },
+      {
+        "t": 11.41,
+        "text": "3BHK DUPLEX • ₹97L"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": {
+    "audio_id": "1510426590204744",
+    "title": "Affection (Instrumental)",
+    "artist": "Giulio Cercato",
+    "query": "tamil bgm",
+    "lufs": -13.8,
+    "mode": "baked",
+    "music_lufs": -18.0,
+    "volume": 1
+  },
+  "error": null,
+  "created_at": "2026-12-25T11:30:19+05:30"
+}
