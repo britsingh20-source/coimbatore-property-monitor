@@ -1,0 +1,64 @@
+{
+  "channel": "veedu-vaanga",
+  "caption": "🏠 ₹69 Lakhs 2BHK Independent House in Idikarai, Coimbatore — would you visit this property?\n\nSeventy lakhs kulla, sofa set gift oda unga sontha veedu! 🛋️\n\n📍 Idikarai, Coimbatore\n🏠 2BHK single-storey independent house\n📐 2.9 cents land • 1,100 sq.ft built-up\n🛏️ Living hall • Modular kitchen cum dining • 2 bedrooms with attached toilets • Common toilet • Open terrace\n🧭 North facing\n🚗 1 covered car parking • Borewell & sump\n🎁 5-seater sofa set included as gift\n💰 ₹69 Lakhs\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 9629627467\n\n#CoimbatoreProperty #IdikaraiProperty #CoimbatoreRealEstate",
+  "yt_title": "2BHK House ₹69 Lakhs | Idikarai Coimbatore #Shorts",
+  "yt_description": "2BHK single-storey independent house in Idikarai, Coimbatore.\n2.9 cents land • 1,100 sq.ft built-up • North facing\nLiving hall, modular kitchen cum dining, 2 bedrooms with attached toilets, common toilet, open terrace. 1 covered car parking, borewell & sump. 5-seater sofa set included as a gift.\nPrice: ₹69 Lakhs\n\nSite visit / details: 9629627467\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Idikarai #HouseForSale",
+  "hook": {
+    "type": "gift-with-budget-home",
+    "angle": "under-70-lakhs-own-house",
+    "format": "budget-surprise-statement"
+  },
+  "property": {
+    "location": "Idikarai, Coimbatore",
+    "type": "Independent House (single-storey)",
+    "bhk": "2",
+    "land": "2.9 cents",
+    "built_up": "1100 sqft",
+    "facing": "North",
+    "parking": "1 covered",
+    "price": "69 Lakhs",
+    "source": "https://www.youtube.com/watch?v=sUUaMpqzK88"
+  },
+  "batch": "20261225",
+  "voice_text": "Seventy lakhs kulla, sofa set gift oda, unga sontha veedu ready-aa kaathirukku! Sari, location sollren... Idikarai la, North facing, rendu point onbathu cent la single floor veedu. Ippo ulla paarunga... hall, modular kitchen, rendu bedroom attached bathroom oda. Aayirathu nooru square feet, car parking, borewell, sump. Aruvathu onbathu lakhs thaan! Budget veedu miss aagaama irukka follow pannunga, nine six two nine, six two seven, four six seven ku ippove call pannunga.",
+  "turns": [
+    {
+      "at_text": "Sari, location sollren",
+      "text": "IDIKARAI • NORTH FACING"
+    },
+    {
+      "at_text": "Ippo ulla paarunga",
+      "text": "2BHK HOUSE • ₹69 LAKHS"
+    }
+  ],
+  "music_index": 43,
+  "job_id": "20261225-05",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-25T19:24:59+05:30",
+  "branch": "autopost/20261225-05",
+  "r2_clip": "autopost/20261225-05/clip.mp4",
+  "r2_final": "autopost/20261225-05/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261225-05/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "veedu-vaanga",
+    "slow_factor": 1.5,
+    "voice_seconds": 30.48,
+    "video_seconds": 31.33,
+    "turns": [
+      {
+        "t": 5.53,
+        "text": "IDIKARAI • NORTH FACING"
+      },
+      {
+        "t": 11.93,
+        "text": "2BHK HOUSE • ₹69 LAKHS"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": null,
+  "error": null,
+  "created_at": "2026-12-25T19:24:59+05:30"
+}
