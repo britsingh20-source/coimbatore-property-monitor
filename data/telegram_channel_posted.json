@@ -589,6 +589,42 @@
       "channel": "@cbepropertyprompts",
       "message_id": 79,
       "posted_at": "2026-12-25T17:57:47.375636+00:00"
+    },
+    {
+      "video_id": "pk_n47O68CU",
+      "key": "|78lakhsnegotiable|mettupalayamroadcoimbatore",
+      "area": "Karamadai",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 80,
+      "posted_at": "2026-12-25T21:23:00.975610+00:00"
+    },
+    {
+      "video_id": "gI_xda-IvOE",
+      "key": "|175crore|vadavallicoimbatore",
+      "area": "Vadavalli",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 81,
+      "posted_at": "2026-12-25T21:23:02.898952+00:00"
+    },
+    {
+      "video_id": "apgsDD-gPBc",
+      "key": "|52lakhs|nearsaravanampatticoimbatore",
+      "area": "Saravanampatti",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 82,
+      "posted_at": "2026-12-25T21:23:04.891520+00:00"
+    },
+    {
+      "video_id": "aFtdBHceErk",
+      "key": "|69lakhs|thudiyalurcoimbatore",
+      "area": "Idigarai",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 83,
+      "posted_at": "2026-12-25T21:23:06.859416+00:00"
     }
   ]
 }
