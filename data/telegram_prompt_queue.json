@@ -4483,16 +4483,16 @@
       "video_id": "vYCgHiexESE"
     },
     {
-      "video_id": "r-39DnudVZs",
+      "prompt_message_id": 2488,
       "sent_at": "2026-12-25T16:33:46.670300+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2488
+      "video_id": "r-39DnudVZs"
     },
     {
-      "video_id": "wRGW1iKIThM",
+      "prompt_message_id": 2493,
       "sent_at": "2026-12-25T17:57:33.820958+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2493
+      "video_id": "wRGW1iKIThM"
     }
   ]
 }
