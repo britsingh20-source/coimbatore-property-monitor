@@ -1,0 +1,62 @@
+{
+  "channel": "kathavu-en",
+  "caption": "🏠 ₹1.85 Cr 3BHK Villa in Koundampalayam, Coimbatore — would you visit this property?\n\nTerrace la evening breeze, unga sontha fully furnished villa! 🌇\n\n📍 Koundampalayam, Coimbatore\n🏠 3BHK G+1 fully furnished villa with open terrace & utility room\n📐 4.25 cents land (40x46) • 2,500 sq.ft built-up\n🛏️ Living hall • Dining • Modular kitchen • Pooja room • Master bedroom (ground) • 2 bedrooms + 2 balconies (first floor)\n🧭 North facing main door\n🚗 Double car parking • Individual bore • 3-phase EB\n✅ DTCP approved\n🏦 80% bank loan available\n💰 ₹1.85 Crore (negotiable)\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 7708781135\n\n#CoimbatoreProperty #KoundampalayamProperty #CoimbatoreRealEstate",
+  "yt_title": "3BHK Furnished Villa ₹1.85 Cr | Koundampalayam Coimbatore #Shorts",
+  "yt_description": "3BHK G+1 fully furnished villa in Koundampalayam, Coimbatore.\n4.25 cents land (40x46) • 2,500 sq.ft built-up • North facing • DTCP approved\nLiving hall, dining, modular kitchen, pooja room, ground floor master bedroom; first floor 2 bedrooms with 2 balconies; open terrace with utility room. Double car parking, individual bore, 3-phase EB.\nPrice: ₹1.85 Crore (negotiable) • 80% bank loan available\n\nSite visit / details: 7708781135\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Koundampalayam #VillaForSale",
+  "hook": {
+    "type": "terrace-evening-lifestyle",
+    "angle": "fully-furnished-own-villa",
+    "format": "sensory-picture"
+  },
+  "property": {
+    "location": "Koundampalayam, Coimbatore",
+    "type": "Villa (G+1, fully furnished)",
+    "bhk": "3",
+    "land": "4.25 cents",
+    "built_up": "2500 sqft",
+    "price": "1.85 Cr (negotiable)",
+    "source": "https://www.youtube.com/watch?v=TftN0IB61xY"
+  },
+  "batch": "20261225",
+  "voice_text": "Terrace la evening breeze, keezha pooja room, unga sontha fully furnished villa! Location enna na... Koundampalayam, North facing, DTCP approved, naalu point irubathanju cent. Adutha highlight... hall, dining, modular kitchen, keezha master bedroom. Mela rendu bedroom, rendu balcony. Rendaayiram anju nooru square feet, double car parking. Ready veedu daily varudhu, follow pannunga. Oru crore enbathanju lakhs, negotiable, eighty percent loan! Seven seven zero eight, seven eight one, one three five-ku ippove pesunga.",
+  "turns": [
+    {
+      "at_text": "Location enna na",
+      "text": "KOUNDAMPALAYAM • DTCP"
+    },
+    {
+      "at_text": "Adutha highlight",
+      "text": "3BHK VILLA • ₹1.85 CR"
+    }
+  ],
+  "music_index": 42,
+  "job_id": "20261225-04",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-25T17:37:20+05:30",
+  "branch": "autopost/20261225-04",
+  "r2_clip": "autopost/20261225-04/clip.mp4",
+  "r2_final": "autopost/20261225-04/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261225-04/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "kathavu-en",
+    "slow_factor": 1.5,
+    "voice_seconds": 33.52,
+    "video_seconds": 34.37,
+    "turns": [
+      {
+        "t": 5.89,
+        "text": "KOUNDAMPALAYAM • DTCP"
+      },
+      {
+        "t": 12.45,
+        "text": "3BHK VILLA • ₹1.85 CR"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": null,
+  "error": null,
+  "created_at": "2026-12-25T17:37:20+05:30"
+}
