@@ -1,0 +1,61 @@
+{
+  "channel": "veeducbe7",
+  "caption": "🏠 ₹20 Lakhs/cent 30 Cents Plot in Saravanampatti, Coimbatore — would you visit this property?\n\nIT Park pakkathula periya land, unga kanavu project-ukku perfect! 🌇\n\n📍 Keeranatham, Saravanampatti (behind Apollo Pharmacy, near IT Park Road)\n🏠 Residential plot, direct owner\n📐 30 cents (112 x 116 ft)\n💰 ₹20 Lakhs per cent (negotiable)\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 7845844721\n\n#CoimbatoreProperty #SaravanampattiProperty #CoimbatoreRealEstate",
+  "yt_title": "30 Cents Plot ₹20L/cent | Saravanampatti Keeranatham #Shorts",
+  "yt_description": "30 cents residential land at Keeranatham, Saravanampatti, behind Apollo Pharmacy, near IT Park Road, Coimbatore.\n112 x 116 ft • Direct owner sale\nPrice: ₹20 Lakhs per cent (negotiable)\n\nSite visit / details: 7845844721\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Saravanampatti #PlotForSale",
+  "hook": {
+    "type": "big-land-near-it-park",
+    "angle": "large-plot-dream-project",
+    "format": "aspirational-opportunity"
+  },
+  "property": {
+    "location": "Keeranatham, Saravanampatti, near IT Park Road, Coimbatore",
+    "type": "Residential Plot",
+    "bhk": "",
+    "land": "30 cents (112 x 116)",
+    "price": "20 Lakhs per cent (negotiable)",
+    "source": "https://www.youtube.com/watch?v=DCRIR_JJkXM"
+  },
+  "batch": "20261225",
+  "voice_text": "IT Park pakkathula, muppathu cent periya land, unga kanavu project-ukku perfect chance! Konjam kavaninga... Saravanampatti Keeranatham la, Apollo Pharmacy pinnaadi, nalla residential area. Special enna na... one twelve by one sixteen size, cent ku iruvadhu lakhs, negotiable! Broker illa, direct owner. Saravanampatti property update ku follow pannunga. Seven eight four five, eight four four, seven two one ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Konjam kavaninga",
+      "text": "KEERANATHAM • SARAVANAMPATTI"
+    },
+    {
+      "at_text": "Special enna na",
+      "text": "30 CENTS • ₹20L/CENT"
+    }
+  ],
+  "music_index": 39,
+  "job_id": "20261225-01",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-25T06:22:39+05:30",
+  "branch": "autopost/20261225-01",
+  "r2_clip": "autopost/20261225-01/clip.mp4",
+  "r2_final": "autopost/20261225-01/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261225-01/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "veeducbe7",
+    "slow_factor": 1.5,
+    "voice_seconds": 26.24,
+    "video_seconds": 27.09,
+    "turns": [
+      {
+        "t": 6.21,
+        "text": "KEERANATHAM • SARAVANAMPATTI"
+      },
+      {
+        "t": 12.21,
+        "text": "30 CENTS • ₹20L/CENT"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": null,
+  "error": null,
+  "created_at": "2026-12-25T06:22:39+05:30"
+}
