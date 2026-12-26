@@ -1,0 +1,148 @@
+{
+  "video_id": "x58_irvPknA",
+  "source_url": "https://www.youtube.com/watch?v=x58_irvPknA",
+  "property_location": "Podhanur to Chettipalayam Road, Thai Avenue, Coimbatore",
+  "entrance_contaminated": true,
+  "property": {
+    "property_type": "Independent House",
+    "bhk": "2 BHK",
+    "land_area": "640 sqft",
+    "built_up_area": "1360 sqft",
+    "price": "₹78 Lakhs",
+    "facing": "East",
+    "road_width": "NOT SPECIFIED",
+    "parking": "Car parking available",
+    "approval": "DTCP Approved",
+    "floors": "G+1 duplex with open terrace utility",
+    "layout_distribution": "Ground floor contains living area, kitchen, and TV unit space under the staircase; bedrooms and upper level details are located on the first floor."
+  },
+  "verified_facts": "Building age is 3 years, Monthly rental income is ₹20,000, Bank loan available, Located in Thai Avenue on Podhanur to Chettipalayam Road",
+  "content_plan": {
+    "version": "content-director-v1-fallback",
+    "target_duration_seconds": 40,
+    "style": "natural conversational Coimbatore Tamil property presenter",
+    "hook_strategy": "strongest verified fact plus locality",
+    "scenes": [
+      {
+        "name": "location",
+        "voice": "Podhanur to Chettipalayam Road, Thai Avenue, Coimbatore சைட்ல 2 BHK Independent House தேடிட்டு இருந்தீங்கனா இந்த ப்ராப்பர்ட்டியை பாருங்க. நல்ல ரெசிடென்ஷியல் லொக்கேஷன்ல இருக்கு.",
+        "broll": [
+          "exterior",
+          "road"
+        ],
+        "avoid_broll": [
+          "bedroom",
+          "kitchen"
+        ],
+        "vfx": "location-pin",
+        "purpose": "hook"
+      },
+      {
+        "name": "price",
+        "voice": "இதோட கேட்குற விலை ₹78 Lakhs.",
+        "broll": [
+          "exterior",
+          "living_room"
+        ],
+        "avoid_broll": [],
+        "vfx": "price-reveal",
+        "purpose": "fact"
+      },
+      {
+        "name": "land",
+        "voice": "மொத்தம் 640 sqft லேண்ட் கிடைக்குது.",
+        "broll": [
+          "land",
+          "exterior"
+        ],
+        "avoid_broll": [],
+        "vfx": "plot-boundary",
+        "purpose": "fact"
+      },
+      {
+        "name": "builtUp",
+        "voice": "பில்ட் அப் பாத்தீங்கனா 1360 sqft இருக்கு.",
+        "broll": [
+          "living_room",
+          "kitchen",
+          "bedroom"
+        ],
+        "avoid_broll": [],
+        "vfx": "builtup-lines",
+        "purpose": "fact"
+      },
+      {
+        "name": "facing",
+        "voice": "வீடு East ஃபேசிங்.",
+        "broll": [
+          "exterior",
+          "land"
+        ],
+        "avoid_broll": [],
+        "vfx": "compass",
+        "purpose": "fact"
+      },
+      {
+        "name": "approval",
+        "voice": "அப்ரூவல் பாத்தீங்கனா DTCP Approved இருக்கு.",
+        "broll": [
+          "exterior"
+        ],
+        "avoid_broll": [],
+        "vfx": "approval-seal",
+        "purpose": "fact"
+      },
+      {
+        "name": "verify",
+        "voice": "லொக்கேஷன், அளவு, விலை, டாக்குமெண்ட்ஸ் எல்லாத்தையும் சைட் விசிட்டுக்கு வரும்போது நாம கிளியரா செக் பண்ணிக்கலாம்.",
+        "broll": [
+          "exterior",
+          "living_room",
+          "kitchen",
+          "bedroom"
+        ],
+        "avoid_broll": [
+          "road"
+        ],
+        "vfx": "verify-checklist",
+        "purpose": "trust"
+      },
+      {
+        "name": "cta",
+        "voice": "இந்த ப்ராப்பர்ட்டி பிடிச்சிருந்தா டீட்டெயில்ஸ் மற்றும் சைட் விசிட்டுக்கு கோயம்புத்தூர் வீடு பில்டர்ஸ்க்கு கால் பண்ணுங்க.",
+        "broll": [
+          "exterior",
+          "living_room"
+        ],
+        "avoid_broll": [],
+        "vfx": "cta",
+        "purpose": "cta"
+      }
+    ]
+  },
+  "disclosure": "Representative locality/property visuals; verify the actual property before purchase.",
+  "aspect_ratio": "9:16",
+  "render_engine": "remotion-professional-free",
+  "required_owned_images_folder": "assets/properties/x58_irvPknA/",
+  "optional_owned_audio": "assets/audio/x58_irvPknA.mp3",
+  "scenes": [
+    {
+      "name": "street",
+      "prompt": "Photorealistic contemporary residential property in Podhanur to Chettipalayam Road, Thai Avenue, Coimbatore, Coimbatore, Tamil Nadu. Architecture consistent with: Multi-storey independent house with wooden-finish paneling elements on the facade, individual compound gate, and tiled parking portico area.. Hard floor/layout lock: G+1 duplex with open terrace utility; Ground floor contains living area, kitchen, and TV unit space under the staircase; bedrooms and upper level details are located on the first floor.. Neighbourhood: Residential gated community layout near main road with independent houses and green surroundings.. Natural tropical daylight, accurate Indian road scale, realistic materials, cinematic property marketing, no logos, no religious or ceremonial imagery or symbols, no visible phone numbers, no misleading text, vertical composition. Use gate and parking-structure angles only; keep the main entrance door, doorframe, lintel and threshold outside the frame. Smooth establishing gimbal shot from the approach road, ambient city sounds."
+    },
+    {
+      "name": "exterior",
+      "prompt": "Photorealistic contemporary residential property in Podhanur to Chettipalayam Road, Thai Avenue, Coimbatore, Coimbatore, Tamil Nadu. Architecture consistent with: Multi-storey independent house with wooden-finish paneling elements on the facade, individual compound gate, and tiled parking portico area.. Hard floor/layout lock: G+1 duplex with open terrace utility; Ground floor contains living area, kitchen, and TV unit space under the staircase; bedrooms and upper level details are located on the first floor.. Neighbourhood: Residential gated community layout near main road with independent houses and green surroundings.. Natural tropical daylight, accurate Indian road scale, realistic materials, cinematic property marketing, no logos, no religious or ceremonial imagery or symbols, no visible phone numbers, no misleading text, vertical composition. Use gate and parking-structure angles only; keep the main entrance door, doorframe, lintel and threshold outside the frame. Slow premium reveal of the front elevation and parking, realistic shadows."
+    },
+    {
+      "name": "living",
+      "prompt": "Photorealistic contemporary residential property in Podhanur to Chettipalayam Road, Thai Avenue, Coimbatore, Coimbatore, Tamil Nadu. Architecture consistent with: Multi-storey independent house with wooden-finish paneling elements on the facade, individual compound gate, and tiled parking portico area.. Hard floor/layout lock: G+1 duplex with open terrace utility; Ground floor contains living area, kitchen, and TV unit space under the staircase; bedrooms and upper level details are located on the first floor.. Neighbourhood: Residential gated community layout near main road with independent houses and green surroundings.. Natural tropical daylight, accurate Indian road scale, realistic materials, cinematic property marketing, no logos, no religious or ceremonial imagery or symbols, no visible phone numbers, no misleading text, vertical composition. Use gate and parking-structure angles only; keep the main entrance door, doorframe, lintel and threshold outside the frame. Interior walkthrough only when a living room is verified in the source."
+    },
+    {
+      "name": "kitchen",
+      "prompt": "Photorealistic contemporary residential property in Podhanur to Chettipalayam Road, Thai Avenue, Coimbatore, Coimbatore, Tamil Nadu. Architecture consistent with: Multi-storey independent house with wooden-finish paneling elements on the facade, individual compound gate, and tiled parking portico area.. Hard floor/layout lock: G+1 duplex with open terrace utility; Ground floor contains living area, kitchen, and TV unit space under the staircase; bedrooms and upper level details are located on the first floor.. Neighbourhood: Residential gated community layout near main road with independent houses and green surroundings.. Natural tropical daylight, accurate Indian road scale, realistic materials, cinematic property marketing, no logos, no religious or ceremonial imagery or symbols, no visible phone numbers, no misleading text, vertical composition. Use gate and parking-structure angles only; keep the main entrance door, doorframe, lintel and threshold outside the frame. Kitchen walkthrough only when a kitchen is verified in the source."
+    }
+  ],
+  "status": "auto_approved",
+  "approval_mode": "automatic_fact_gate_v1"
+}
