@@ -32,7 +32,7 @@
   ],
   "music_index": 44,
   "job_id": "20261226-01",
-  "status": "approved",
+  "status": "posted",
   "rendered_revision": 1,
   "rendered_at": "2026-12-26T11:27:07+05:30",
   "branch": "autopost/20261226-01",
@@ -72,5 +72,27 @@
   "approved_at": "2026-12-26T05:58:10Z",
   "approved_revision": 1,
   "auto_approved": true,
-  "clip_r2_key": "muse-inbox/9L6ywMuYPVA.mp4"
+  "clip_r2_key": "muse-inbox/9L6ywMuYPVA.mp4",
+  "posted_at": "2026-12-26T12:45:29+05:30",
+  "slot": "2026-12-26 12:30",
+  "post_results": {
+    "instagram": {
+      "media_id": "18122914256589447",
+      "url": "https://www.instagram.com/reel/DhZyj7Sio35/",
+      "audio": {
+        "audio_id": "968911718634388",
+        "title": "We Are Free (Instrumental)",
+        "artist": "Tony Dark Eyes",
+        "query": "tamil instrumental"
+      }
+    },
+    "instagram_story": {
+      "media_id": "18503433301128464"
+    },
+    "youtube": {
+      "video_id": "P-0XTJETYkg",
+      "url": "https://youtube.com/shorts/P-0XTJETYkg"
+    }
+  },
+  "post_errors": {}
 }
