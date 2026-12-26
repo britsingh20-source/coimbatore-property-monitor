@@ -72,8 +72,8 @@
     }
   },
   "post_errors": {
-    "instagram": "Meta HTTP 400: {\"error\": {\"message\": \"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\", \"code\": 190, \"type\": \"OAuthException\", \"error_subcode\": 460, \"fbtrace_id\": \"AOEvqB85__p-P3E-XgW_P0x\"}}",
-    "instagram_story": "Meta HTTP 400: {\"error\": {\"message\": \"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\", \"code\": 190, \"type\": \"OAuthException\", \"error_subcode\": 460, \"fbtrace_id\": \"AfEDnkWsuuhQv8YxaeIJW_z\"}}"
+    "instagram": "Meta HTTP 400: {\"error\": {\"message\": \"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\", \"code\": 190, \"type\": \"OAuthException\", \"error_subcode\": 460, \"fbtrace_id\": \"A8_v8gOwP3zzZOogYD2lg-G\"}}",
+    "instagram_story": "Meta HTTP 400: {\"error\": {\"message\": \"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\", \"code\": 190, \"type\": \"OAuthException\", \"error_subcode\": 460, \"fbtrace_id\": \"AkyX8JiFsXMxc1i0sucIDT7\"}}"
   },
-  "story_tries": 1
+  "story_tries": 2
 }
