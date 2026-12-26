@@ -1,0 +1,63 @@
+{
+  "channel": "veedu-vaanga",
+  "caption": "🏠 ₹60 Lakhs 2BHK Independent House in Manickampalayam, Coimbatore — would you visit this property?\n\nVaasthu padi kitchen, teak wood vaasal, unga sontha veedu! 🏡\n\n📍 Manickampalayam (near Thudiyalur), Coimbatore\n🏠 2BHK single-storey independent house\n🛋️ 16x16 hall with false ceiling & LED lights\n🍳 8x10 open kitchen (Agni moolai) • chimney • granite top\n🛏️ 2 bedrooms with attached bathrooms\n🧭 East facing • teak wood main door\n🚗 1 car parking\n✅ DTCP approved\n💰 ₹60 Lakhs\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 9629627467\n\n#CoimbatoreProperty #ManickampalayamProperty #CoimbatoreRealEstate",
+  "yt_title": "2BHK House ₹60 Lakhs | Manickampalayam Coimbatore #Shorts",
+  "yt_description": "2BHK single-storey independent house in Manickampalayam, near Thudiyalur, Coimbatore.\nEast facing • DTCP approved • 1 car parking • teak wood main door\n16x16 hall with false ceiling, 8x10 open kitchen (Agni moolai) with chimney and granite top, 2 bedrooms with attached bathrooms.\nPrice: ₹60 Lakhs\n\nSite visit / details: 9629627467\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Manickampalayam #HouseForSale",
+  "hook": {
+    "type": "vastu-ready-home",
+    "angle": "vastu-kitchen-teak-door-own-house",
+    "format": "aspirational-feature-list"
+  },
+  "property": {
+    "location": "Manickampalayam / Thudiyalur, Coimbatore",
+    "type": "Independent House (single-storey)",
+    "bhk": "2",
+    "facing": "East",
+    "parking": "1 car",
+    "approval": "DTCP",
+    "price": "60 Lakhs",
+    "source": "https://www.youtube.com/watch?v=8vfSiiyAWmE"
+  },
+  "batch": "20261226",
+  "voice_text": "Vaasthu padi kitchen, teak wood main door, East facing la unga sontha veedu ready! Area kelunga... Manickampalayam la, Thudiyalur pakkam, DTCP approved single floor veedu, car parking oda. Ulla vaanga... pathinaaru by pathinaaru hall false ceiling oda, Agni moolai la open kitchen chimney oda, rendu bedroom attached bathroom oda. Ithu maathiri budget veedu daily paakka follow pannunga. Price? Aruvathu lakhs thaan! Nine six two nine, six two seven, four six seven ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Area kelunga",
+      "text": "MANICKAMPALAYAM • DTCP APPROVED"
+    },
+    {
+      "at_text": "Ulla vaanga",
+      "text": "2BHK HOUSE • ₹60 LAKHS"
+    }
+  ],
+  "music_index": 45,
+  "job_id": "20261226-02",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-26T17:26:54+05:30",
+  "branch": "autopost/20261226-02",
+  "r2_clip": "autopost/20261226-02/clip.mp4",
+  "r2_final": "autopost/20261226-02/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261226-02/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "veedu-vaanga",
+    "slow_factor": 1.5,
+    "voice_seconds": 30.72,
+    "video_seconds": 31.57,
+    "turns": [
+      {
+        "t": 5.77,
+        "text": "MANICKAMPALAYAM • DTCP APPROVED"
+      },
+      {
+        "t": 12.65,
+        "text": "2BHK HOUSE • ₹60 LAKHS"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": null,
+  "error": null,
+  "created_at": "2026-12-26T17:26:54+05:30"
+}
