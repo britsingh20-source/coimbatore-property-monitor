@@ -1374,7 +1374,8 @@
       "telegram_date": "2026-12-21T05:55:46+00:00",
       "telegram_message_id": 2403,
       "uploaded_at": "2026-12-24T03:20:48.520061+00:00",
-      "video_id": "9L6ywMuYPVA"
+      "video_id": "9L6ywMuYPVA",
+      "used_job_id": "20261226-01"
     },
     "muse-tg-2515": {
       "match": {
@@ -1448,7 +1449,8 @@
       "telegram_date": "2026-12-24T11:07:06+00:00",
       "telegram_message_id": 2531,
       "uploaded_at": "2026-12-24T21:12:54.756244+00:00",
-      "video_id": "9L6ywMuYPVA"
+      "video_id": "9L6ywMuYPVA",
+      "used_job_id": "20261226-01"
     },
     "muse-tg-2534": {
       "match": {
@@ -1466,7 +1468,8 @@
       "telegram_date": "2026-12-24T11:19:00+00:00",
       "telegram_message_id": 2534,
       "uploaded_at": "2026-12-24T21:12:26.865180+00:00",
-      "video_id": "9L6ywMuYPVA"
+      "video_id": "9L6ywMuYPVA",
+      "used_job_id": "20261226-01"
     }
   },
   "last_update_id": 789574152
