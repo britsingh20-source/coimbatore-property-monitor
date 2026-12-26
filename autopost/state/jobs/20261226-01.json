@@ -1,0 +1,72 @@
+{
+  "channel": "smartbuycart7",
+  "caption": "🏠 ₹97 Lakhs 3BHK Independent House in Karamadai, Coimbatore — would you visit this property?\n\nPasanga-ku thani room, ungalukku balcony, family-ku sontha duplex veedu! 🏡\n\n📍 Karamadai, Coimbatore\n🏠 3BHK G+1 duplex independent house\n📐 3.50 cent land\n🛏️ Ground: hall • kitchen • 1 bedroom • bathroom\n🛏️ First floor: family hall • 2 bedrooms with attached bathrooms • balcony/terrace\n🧭 East facing\n🚗 1 covered car parking\n💰 ₹97 Lakhs\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 9003787621\n\n#CoimbatoreProperty #KaramadaiProperty #CoimbatoreRealEstate",
+  "yt_title": "3BHK Duplex House ₹97 Lakhs | Karamadai Coimbatore #Shorts",
+  "yt_description": "3BHK G+1 duplex independent house in Karamadai, Coimbatore.\n3.50 cent land • East facing • 1 covered car parking\nGround floor: hall, kitchen, 1 bedroom, bathroom. First floor: family hall, 2 bedrooms with attached bathrooms, balcony/terrace.\nPrice: ₹97 Lakhs\n\nSite visit / details: 9003787621\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Karamadai #HouseForSale",
+  "hook": {
+    "type": "room-for-everyone",
+    "angle": "family-duplex-own-space",
+    "format": "aspirational-list"
+  },
+  "property": {
+    "location": "Karamadai, Coimbatore",
+    "type": "Independent House (G+1 duplex)",
+    "bhk": "3",
+    "land": "3.50 cent",
+    "facing": "East",
+    "parking": "1 covered",
+    "price": "97 Lakhs",
+    "source": "https://www.youtube.com/watch?v=9L6ywMuYPVA"
+  },
+  "batch": "20261226",
+  "voice_text": "Pasanga-ku thani room, ungalukku oru balcony, unga family-ku sontha duplex veedu! Itho location... Karamadai la, moonu point aimbadhu cent, East facing thani veedu. Ulla oru round poalaam... keezha hall, kitchen, oru bedroom, bathroom. Mela family hall, rendu bedroom attached bathroom oda, balcony, terrace. Car parking undu. Thonnooru ezhu lakhs thaan! Karamadai la innum neraya veedu varudhu, follow pannunga. Nine double zero three, seven eight seven, six two one ku oru call pannunga.",
+  "turns": [
+    {
+      "at_text": "Itho location",
+      "text": "KARAMADAI • EAST FACING"
+    },
+    {
+      "at_text": "Ulla oru round poalaam",
+      "text": "3BHK DUPLEX • ₹97 LAKHS"
+    }
+  ],
+  "music_index": 44,
+  "job_id": "20261226-01",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-26T11:27:07+05:30",
+  "branch": "autopost/20261226-01",
+  "r2_clip": "autopost/20261226-01/clip.mp4",
+  "r2_final": "autopost/20261226-01/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261226-01/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "smartbuycart7",
+    "slow_factor": 1.5,
+    "voice_seconds": 30.32,
+    "video_seconds": 31.17,
+    "turns": [
+      {
+        "t": 5.77,
+        "text": "KARAMADAI • EAST FACING"
+      },
+      {
+        "t": 11.0,
+        "text": "3BHK DUPLEX • ₹97 LAKHS"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": {
+    "audio_id": "968911718634388",
+    "title": "We Are Free (Instrumental)",
+    "artist": "Tony Dark Eyes",
+    "query": "tamil instrumental",
+    "lufs": -12.2,
+    "mode": "baked",
+    "music_lufs": -18.0,
+    "volume": 1
+  },
+  "error": null,
+  "created_at": "2026-12-26T11:27:07+05:30"
+}
