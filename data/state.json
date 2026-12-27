@@ -5,7 +5,7 @@
       "gemini-3.5-flash-lite": {
         "budget_day": "2026-12-26",
         "last_error": "Property video analysis HTTP 503: gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
-        "requests": 12
+        "requests": 14
       },
       "gemini-3.6-flash": {
         "blocked_reason": "provider_unavailable",
@@ -6543,6 +6543,12 @@
       "next_retry_at": "2026-12-23T10:58:11.845202+00:00",
       "status": "discovered"
     },
+    "O8aqvFCtRnA": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-27T00:08:10.847580+00:00",
+      "next_retry_at": "2026-12-27T00:08:10.847580+00:00",
+      "status": "discovered"
+    },
     "O8x8Tzn9hjw": {
       "attempts": 0,
       "first_seen_at": "2026-12-26T16:20:57.819592+00:00",
@@ -6730,9 +6736,11 @@
     },
     "P-0XTJETYkg": {
       "attempts": 0,
+      "completed_at": "2026-12-27T00:08:18.986162+00:00",
       "first_seen_at": "2026-12-26T09:53:27.232853+00:00",
+      "last_error": "",
       "next_retry_at": "2026-12-26T09:53:27.232853+00:00",
-      "status": "discovered"
+      "status": "video_queued"
     },
     "P-JNk5WlOIs": {
       "attempts": 3,
@@ -14873,9 +14881,11 @@
     },
     "repfBB1_P0M": {
       "attempts": 0,
+      "completed_at": "2026-12-27T00:08:15.721668+00:00",
       "first_seen_at": "2026-12-26T09:53:27.232853+00:00",
+      "last_error": "",
       "next_retry_at": "2026-12-26T09:53:27.232853+00:00",
-      "status": "discovered"
+      "status": "video_queued"
     },
     "rg4P-tT8nro": {
       "attempts": 0,
@@ -15291,6 +15301,12 @@
       "attempts": 0,
       "first_seen_at": "2026-09-26T13:10:17.458198+00:00",
       "next_retry_at": "2026-09-26T13:10:17.458198+00:00",
+      "status": "discovered"
+    },
+    "swO_a-O7o_M": {
+      "attempts": 0,
+      "first_seen_at": "2026-12-27T00:08:10.847580+00:00",
+      "next_retry_at": "2026-12-27T00:08:10.847580+00:00",
       "status": "discovered"
     },
     "swzao8YnE4s": {
