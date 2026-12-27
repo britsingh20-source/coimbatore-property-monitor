@@ -1,0 +1,125 @@
+{
+  "video_id": "mI9dSAv71vg",
+  "source_url": "https://www.youtube.com/watch?v=mI9dSAv71vg",
+  "property_location": "Thathagoundanpatti, Alanganallur, Madurai, Tamil Nadu",
+  "entrance_contaminated": false,
+  "property": {
+    "property_type": "Residential Plot",
+    "bhk": "NOT SPECIFIED",
+    "land_area": "3.60 acres (also available in 1-acre or custom cent partitions)",
+    "built_up_area": "NOT SPECIFIED",
+    "price": "65,000 per cent (negotiable)",
+    "facing": "NOT SPECIFIED",
+    "road_width": "30 feet",
+    "parking": "NOT SPECIFIED",
+    "approval": "NOT SPECIFIED",
+    "floors": "NOT SPECIFIED",
+    "layout_distribution": "NOT SPECIFIED"
+  },
+  "verified_facts": "Property located near Alanganallur in Thathagoundanpatti, Madurai., Total available land is 3 acres 60 cents, offered as a whole, 1 acre, or partitioned into cents., Price is stated as Rs. 65,000 per cent and is negotiable., Amenities provided include borewell, electricity connection, and perimeter fencing., Features 30-foot wide mud/dirt roads., Surrounded by mountain views near Vaguthumalai hills and waterfalls.",
+  "content_plan": {
+    "version": "content-director-v1-fallback",
+    "target_duration_seconds": 40,
+    "style": "natural conversational Coimbatore Tamil property presenter",
+    "hook_strategy": "strongest verified fact plus locality",
+    "scenes": [
+      {
+        "name": "location",
+        "voice": "Thathagoundanpatti, Alanganallur, Madurai, Tamil Nadu சைட்ல Residential Plot தேடிட்டு இருந்தீங்கனா இந்த ப்ராப்பர்ட்டியை பாருங்க. நல்ல ரெசிடென்ஷியல் லொக்கேஷன்ல இருக்கு.",
+        "broll": [
+          "exterior",
+          "road"
+        ],
+        "avoid_broll": [
+          "bedroom",
+          "kitchen"
+        ],
+        "vfx": "location-pin",
+        "purpose": "hook"
+      },
+      {
+        "name": "price",
+        "voice": "இதோட கேட்குற விலை 65,000 per cent (negotiable).",
+        "broll": [
+          "exterior",
+          "living_room"
+        ],
+        "avoid_broll": [],
+        "vfx": "price-reveal",
+        "purpose": "fact"
+      },
+      {
+        "name": "land",
+        "voice": "மொத்தம் 3.60 acres (also available in 1-acre or custom cent partitions) லேண்ட் கிடைக்குது.",
+        "broll": [
+          "land",
+          "exterior"
+        ],
+        "avoid_broll": [],
+        "vfx": "plot-boundary",
+        "purpose": "fact"
+      },
+      {
+        "name": "road",
+        "voice": "இதுல முக்கியமான விஷயம், முன்னாடி 30 feet ரோடு வசதி இருக்கு.",
+        "broll": [
+          "road"
+        ],
+        "avoid_broll": [],
+        "vfx": "road-measure",
+        "purpose": "fact"
+      },
+      {
+        "name": "verify",
+        "voice": "லொக்கேஷன், அளவு, விலை, டாக்குமெண்ட்ஸ் எல்லாத்தையும் சைட் விசிட்டுக்கு வரும்போது நாம கிளியரா செக் பண்ணிக்கலாம்.",
+        "broll": [
+          "exterior",
+          "living_room",
+          "kitchen",
+          "bedroom"
+        ],
+        "avoid_broll": [
+          "road"
+        ],
+        "vfx": "verify-checklist",
+        "purpose": "trust"
+      },
+      {
+        "name": "cta",
+        "voice": "இந்த ப்ராப்பர்ட்டி பிடிச்சிருந்தா டீட்டெயில்ஸ் மற்றும் சைட் விசிட்டுக்கு கோயம்புத்தூர் வீடு பில்டர்ஸ்க்கு கால் பண்ணுங்க.",
+        "broll": [
+          "exterior",
+          "living_room"
+        ],
+        "avoid_broll": [],
+        "vfx": "cta",
+        "purpose": "cta"
+      }
+    ]
+  },
+  "disclosure": "Representative locality/property visuals; verify the actual property before purchase.",
+  "aspect_ratio": "9:16",
+  "render_engine": "remotion-professional-free",
+  "required_owned_images_folder": "assets/properties/mI9dSAv71vg/",
+  "optional_owned_audio": "assets/audio/mI9dSAv71vg.mp3",
+  "scenes": [
+    {
+      "name": "approach_road",
+      "prompt": "Photorealistic residential plotted development in Thathagoundanpatti, Alanganallur, Madurai, Tamil Nadu, Coimbatore, Tamil Nadu. Visible land and infrastructure consistent with: Open farm land plots with red soil, planted saplings, wire fencing, borehole points, and wide dirt roads against a backdrop of green hills and mountains.. Neighbourhood: Green and scenic rural location situated near Alanganallur, Madurai, close to Vaguthumalai hills, waterfalls, and a new four-lane highway with nearby farmhouses.. Natural tropical daylight, accurate Indian road scale, realistic terrain and materials, no completed villa showcase, no interiors, no logos, no visible phone numbers, no misleading text, vertical composition. Gimbal approach along the verified local access road."
+    },
+    {
+      "name": "layout_entrance",
+      "prompt": "Photorealistic residential plotted development in Thathagoundanpatti, Alanganallur, Madurai, Tamil Nadu, Coimbatore, Tamil Nadu. Visible land and infrastructure consistent with: Open farm land plots with red soil, planted saplings, wire fencing, borehole points, and wide dirt roads against a backdrop of green hills and mountains.. Neighbourhood: Green and scenic rural location situated near Alanganallur, Madurai, close to Vaguthumalai hills, waterfalls, and a new four-lane highway with nearby farmhouses.. Natural tropical daylight, accurate Indian road scale, realistic terrain and materials, no completed villa showcase, no interiors, no logos, no visible phone numbers, no misleading text, vertical composition. Reveal the actual layout entrance or frontage without redesigning it."
+    },
+    {
+      "name": "plots",
+      "prompt": "Photorealistic residential plotted development in Thathagoundanpatti, Alanganallur, Madurai, Tamil Nadu, Coimbatore, Tamil Nadu. Visible land and infrastructure consistent with: Open farm land plots with red soil, planted saplings, wire fencing, borehole points, and wide dirt roads against a backdrop of green hills and mountains.. Neighbourhood: Green and scenic rural location situated near Alanganallur, Madurai, close to Vaguthumalai hills, waterfalls, and a new four-lane highway with nearby farmhouses.. Natural tropical daylight, accurate Indian road scale, realistic terrain and materials, no completed villa showcase, no interiors, no logos, no visible phone numbers, no misleading text, vertical composition. Show vacant plots, boundary markers and real terrain; do not place houses on the plots."
+    },
+    {
+      "name": "internal_road",
+      "prompt": "Photorealistic residential plotted development in Thathagoundanpatti, Alanganallur, Madurai, Tamil Nadu, Coimbatore, Tamil Nadu. Visible land and infrastructure consistent with: Open farm land plots with red soil, planted saplings, wire fencing, borehole points, and wide dirt roads against a backdrop of green hills and mountains.. Neighbourhood: Green and scenic rural location situated near Alanganallur, Madurai, close to Vaguthumalai hills, waterfalls, and a new four-lane highway with nearby farmhouses.. Natural tropical daylight, accurate Indian road scale, realistic terrain and materials, no completed villa showcase, no interiors, no logos, no visible phone numbers, no misleading text, vertical composition. Show verified internal roads, drainage, utilities and plot edges only."
+    }
+  ],
+  "status": "auto_approved",
+  "approval_mode": "automatic_fact_gate_v1"
+}
