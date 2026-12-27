@@ -1,0 +1,69 @@
+{
+  "channel": "smartbuycart7",
+  "caption": "🏠 ₹2.50 Lakhs/cent Farm Land in Karamadai, Coimbatore — would you visit this property?\n\nWeekend-la family oda relax panna, unga sontha farm land! 🌿\n\n📍 Karamadai, Coimbatore\n🏠 Farm land\n📐 Minimum 20 cents available\n💧 Water facility • EB connection • Open well\n💰 ₹2.50 Lakhs per cent\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 9003787621\n\n#CoimbatoreProperty #KaramadaiProperty #CoimbatoreRealEstate",
+  "yt_title": "Farm Land ₹2.50L/cent | Karamadai Coimbatore #Shorts",
+  "yt_description": "Farm land for sale in Karamadai, Coimbatore.\nMinimum 20 cents available • Water facility • EB connection • Open well\nPrice: ₹2.50 Lakhs per cent\n\nSite visit / details: 9003787621\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Karamadai #FarmLand",
+  "hook": {
+    "type": "weekend-farm-dream",
+    "angle": "own-farm-land-family-relax",
+    "format": "aspirational-dream-statement"
+  },
+  "property": {
+    "location": "Karamadai, Coimbatore",
+    "type": "Farm land",
+    "land": "Minimum 20 cents",
+    "price": "2.50 Lakhs per cent",
+    "source": "https://www.youtube.com/watch?v=2tQE2UF-Ge4"
+  },
+  "batch": "20261227",
+  "voice_text": "Weekend-la family oda relax panna, open well oda unga sontha farm land, kanavu nijamaagum! Ippo paarunga... Karamadai la, amaidhiyaana pachai pasumai nirainja farm land. Ithu mattum illa... minimum irubadhu cent la irundhu kidaikkum. Water facility, EB connection, open well ellame irukku. Farm land update daily paakka follow pannunga. Price? Cent ku just rendu point aimbadhu lakhs thaan! Site visit-ku nine double zero three, seven eight seven, six two one ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Ippo paarunga",
+      "text": "KARAMADAI • FARM LAND"
+    },
+    {
+      "at_text": "Ithu mattum illa",
+      "text": "MIN 20 CENTS • ₹2.50L/CENT"
+    }
+  ],
+  "music_index": 47,
+  "job_id": "20261227-02",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-27T11:25:52+05:30",
+  "branch": "autopost/20261227-02",
+  "r2_clip": "autopost/20261227-02/clip.mp4",
+  "r2_final": "autopost/20261227-02/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261227-02/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "smartbuycart7",
+    "slow_factor": 1.5,
+    "voice_seconds": 29.76,
+    "video_seconds": 30.61,
+    "turns": [
+      {
+        "t": 7.09,
+        "text": "KARAMADAI • FARM LAND"
+      },
+      {
+        "t": 12.05,
+        "text": "MIN 20 CENTS • ₹2.50L/CENT"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": {
+    "audio_id": "649135317201397",
+    "title": "Pyar Ka Kalma (Instrumental)",
+    "artist": "Prateek Gandhi",
+    "query": "tamil instrumental",
+    "lufs": -15.6,
+    "mode": "baked",
+    "music_lufs": -18.0,
+    "volume": 1
+  },
+  "error": null,
+  "created_at": "2026-12-27T11:25:52+05:30"
+}
