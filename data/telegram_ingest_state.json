@@ -1109,8 +1109,8 @@
       "telegram_date": "2026-12-21T03:13:37+00:00",
       "telegram_message_id": 2384,
       "uploaded_at": "2026-12-24T03:29:49.022137+00:00",
-      "video_id": "2tQE2UF-Ge4",
-      "used_job_id": "20261227-02"
+      "used_job_id": "20261227-02",
+      "video_id": "2tQE2UF-Ge4"
     },
     "muse-tg-2385": {
       "match": {
@@ -1473,6 +1473,96 @@
       "uploaded_at": "2026-12-24T21:12:26.865180+00:00",
       "used_job_id": "20261226-01",
       "video_id": "9L6ywMuYPVA"
+    },
+    "muse-tg-2671": {
+      "match": {
+        "confidence": 0.95,
+        "reason": "Matches Karamadai area, 2BHK property type, and ₹50 Lakhs price point.",
+        "video_id": "2CyMXzG8JfY"
+      },
+      "muse_caption": "SAMPLE visual logic muted | Karamadai 2BHK ₹50 Lakhs | @smartbuycart7 | Video ID: 1cfd322f-b46f-5473-a6cf-c985ab40b5a2 | awaiting visual approval - not posted",
+      "muse_channel_hint": "smartbuycart7",
+      "muse_ref": "1cfd322f-b46f-5473-a6cf-c985ab40b5a2",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/2CyMXzG8JfY.mp4",
+      "size": 21295119,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-27T02:58:02+00:00",
+      "telegram_message_id": 2671,
+      "uploaded_at": "2026-12-27T08:45:15.496157+00:00",
+      "video_id": "2CyMXzG8JfY"
+    },
+    "muse-tg-2672": {
+      "match": {
+        "confidence": 1.0,
+        "reason": "Matches area (Karamadai/Mettupalayam Road area - Muthutamil Nagar), price (₹50 Lakhs), property type (Independent House), and size (2 BHK, 2.50 Cent land, 1000 Sqft built-up area).",
+        "video_id": "2CyMXzG8JfY"
+      },
+      "muse_caption": "FIXED full-screen sample | Karamadai 2BHK ₹50 Lakhs | Video ID: 1cfd322f-b46f-5473-a6cf-c985ab40b5a2",
+      "muse_channel_hint": "",
+      "muse_ref": "1cfd322f-b46f-5473-a6cf-c985ab40b5a2",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/2CyMXzG8JfY.mp4",
+      "size": 16129688,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-27T02:59:07+00:00",
+      "telegram_message_id": 2672,
+      "uploaded_at": "2026-12-27T08:44:26.277892+00:00",
+      "video_id": "2CyMXzG8JfY"
+    },
+    "muse-tg-2673": {
+      "match": {
+        "confidence": 1.0,
+        "reason": "Matches area (Karamadai/Mettupalayam road region context), property type (2BHK), price (50 Lakhs), and details from the caption.",
+        "video_id": "2CyMXzG8JfY"
+      },
+      "muse_caption": "FIXED sample Bright voice | Karamadai 2BHK ₹50 Lakhs | @smartbuycart7 | Video ID: a5107dd0-2a63-5025-aca3-90b40060ca63 | gate closed, no opening shot | awaiting confirmation",
+      "muse_channel_hint": "smartbuycart7",
+      "muse_ref": "a5107dd0-2a63-5025-aca3-90b40060ca63",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/2CyMXzG8JfY.mp4",
+      "size": 13752220,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-27T03:07:34+00:00",
+      "telegram_message_id": 2673,
+      "uploaded_at": "2026-12-27T08:43:45.999941+00:00",
+      "video_id": "2CyMXzG8JfY"
+    },
+    "muse-tg-2674": {
+      "match": {
+        "confidence": 0.95,
+        "reason": "Matches Karamadai location, 2BHK property type, and ₹50 Lakhs price point from the caption.",
+        "video_id": "2CyMXzG8JfY"
+      },
+      "muse_caption": "BGM v2 | Karamadai 2BHK ₹50 Lakhs | Video ID: a5107dd0-2a63-5025-aca3-90b40060ca63 | your BGM, voice high / music high in gaps | awaiting confirmation",
+      "muse_channel_hint": "",
+      "muse_ref": "a5107dd0-2a63-5025-aca3-90b40060ca63",
+      "paired_by": "muse_caption_match",
+      "r2_key": "muse-inbox/2CyMXzG8JfY.mp4",
+      "size": 13894496,
+      "status": "uploaded_exact_video_id",
+      "telegram_date": "2026-12-27T03:14:16+00:00",
+      "telegram_message_id": 2674,
+      "uploaded_at": "2026-12-27T08:43:12.921964+00:00",
+      "video_id": "2CyMXzG8JfY"
+    },
+    "muse-tg-2675": {
+      "match": {
+        "confidence": 0.0,
+        "reason": "None of the listings match the Karamadai property priced at ₹50 Lakhs mentioned in the caption.",
+        "video_id": "a5107dd0-2a63-5025-aca3-90b40060ca63"
+      },
+      "muse_caption": "v3 | Karamadai ₹50 Lakhs | music low, no footer, number top+bottom, follow CTA | Video ID: a5107dd0-2a63-5025-aca3-90b40060ca63",
+      "muse_channel_hint": "",
+      "muse_ref": "a5107dd0-2a63-5025-aca3-90b40060ca63",
+      "paired_by": "",
+      "r2_key": "muse-inbox/unmatched-a5107dd0-2a63-5025-aca3-90b40060ca63.mp4",
+      "size": 16887889,
+      "status": "uploaded_awaiting_video_id",
+      "telegram_date": "2026-12-27T03:17:03+00:00",
+      "telegram_message_id": 2675,
+      "uploaded_at": "2026-12-27T08:42:37.885315+00:00",
+      "video_id": ""
     }
   },
   "last_update_id": 789574152

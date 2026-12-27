@@ -4298,8 +4298,10 @@
     },
     {
       "prompt_message_id": 2350,
+      "r2_key": "muse-inbox/2CyMXzG8JfY.mp4",
       "sent_at": "2026-12-22T19:17:33.093477+00:00",
-      "status": "pending_mobile_upload",
+      "status": "assigned_to_r2_upload",
+      "uploaded_at": "2026-12-27T08:45:15.496157+00:00",
       "video_id": "2CyMXzG8JfY"
     },
     {
@@ -4609,22 +4611,22 @@
       "video_id": "7RS6DNqMH74"
     },
     {
-      "video_id": "fRjASGp_sKo",
+      "prompt_message_id": 2573,
       "sent_at": "2026-12-27T06:38:56.592840+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2573
+      "video_id": "fRjASGp_sKo"
     },
     {
-      "video_id": "mI9dSAv71vg",
+      "prompt_message_id": 2575,
       "sent_at": "2026-12-27T06:39:07.197668+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2575
+      "video_id": "mI9dSAv71vg"
     },
     {
-      "video_id": "OKqvB5iJ310",
+      "prompt_message_id": 2579,
       "sent_at": "2026-12-27T07:10:42.531648+00:00",
       "status": "pending_mobile_upload",
-      "prompt_message_id": 2579
+      "video_id": "OKqvB5iJ310"
     }
   ]
 }
