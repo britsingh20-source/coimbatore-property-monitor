@@ -1,0 +1,64 @@
+{
+  "channel": "veeducbe7",
+  "caption": "🏠 ₹60 Lakhs 2BHK Duplex Independent House in Papampatti, Coimbatore — would you visit this property?\n\nKeezha oru master bedroom, mela oru master bedroom, unga sontha duplex! 🏡\n\n📍 Papampatti, Coimbatore\n🏠 2BHK G+1 duplex independent house\n📐 2.75 cents land • 1515 sq.ft built-up\n🛋️ 16x16 hall • 8x16 kitchen cum dining\n🛏️ 2 master bedrooms with attached bathrooms • first-floor living room • open terrace\n🧭 North facing land, East facing main door\n🚗 Car parking (11x20) • 25 ft road\n✅ DTCP approved\n🏦 75–80% home loan available\n💰 ₹60 Lakhs (negotiable)\n\n👉 Follow for daily Coimbatore homes\n📞 Site visit: 7845844721\n\n#CoimbatoreProperty #PapampattiProperty #CoimbatoreRealEstate",
+  "yt_title": "2BHK Duplex House ₹60 Lakhs | Papampatti Coimbatore #Shorts",
+  "yt_description": "2BHK G+1 duplex independent house in Papampatti, Coimbatore.\n2.75 cents • 1515 sq.ft • DTCP approved • North facing land, East facing main door • 25 ft road • car parking\n16x16 hall, 8x16 kitchen, 2 master bedrooms with attached bathrooms, first-floor living room, open terrace.\nPrice: ₹60 Lakhs (negotiable) • 75–80% home loan available\n\nSite visit / details: 7845844721\nFollow for daily Coimbatore homes.\n\n#Shorts #Coimbatore #Papampatti #HouseForSale",
+  "hook": {
+    "type": "two-master-bedrooms-duplex",
+    "angle": "own-duplex-every-floor-master",
+    "format": "aspirational-floor-picture"
+  },
+  "property": {
+    "location": "Papampatti, Coimbatore",
+    "type": "Independent House (G+1 duplex)",
+    "bhk": "2",
+    "land": "2.75 cents",
+    "built_up": "1515 sq.ft",
+    "facing": "North facing land, East facing main door",
+    "approval": "DTCP",
+    "price": "60 Lakhs (negotiable)",
+    "source": "https://www.youtube.com/watch?v=jVHEJh7zy2Q"
+  },
+  "batch": "20261227",
+  "voice_text": "Keezha oru master bedroom, mela oru master bedroom, terrace oda unga sontha duplex! Enga irukku theriyuma... Papampatti la, rendu point ezhubathanju cent, DTCP approved. Mukkiyamaana vishayam... pathinaaru by pathinaaru hall, ettu by pathinaaru kitchen, rendu bedroom attached bathroom oda, car parking. Aruvathu lakhs, negotiable, loan undu! Daily oru nalla veedu kaattuvom, follow pannunga. Seven eight four five, eight four four, seven two one ku call pannunga.",
+  "turns": [
+    {
+      "at_text": "Enga irukku theriyuma",
+      "text": "PAPAMPATTI • DTCP APPROVED"
+    },
+    {
+      "at_text": "Mukkiyamaana vishayam",
+      "text": "2BHK DUPLEX • ₹60 LAKHS"
+    }
+  ],
+  "music_index": 46,
+  "job_id": "20261227-01",
+  "status": "preview_ready",
+  "rendered_revision": 1,
+  "rendered_at": "2026-12-27T06:25:38+05:30",
+  "branch": "autopost/20261227-01",
+  "r2_clip": "autopost/20261227-01/clip.mp4",
+  "r2_final": "autopost/20261227-01/final-r1.mp4",
+  "r2_final_nobgm": "autopost/20261227-01/final-r1-nobgm.mp4",
+  "r2_story": null,
+  "render": {
+    "channel": "veeducbe7",
+    "slow_factor": 1.5,
+    "voice_seconds": 27.6,
+    "video_seconds": 28.45,
+    "turns": [
+      {
+        "t": 5.77,
+        "text": "PAPAMPATTI • DTCP APPROVED"
+      },
+      {
+        "t": 11.33,
+        "text": "2BHK DUPLEX • ₹60 LAKHS"
+      }
+    ],
+    "nobgm_file": "final-nobgm.mp4"
+  },
+  "trending_audio": null,
+  "error": null,
+  "created_at": "2026-12-27T06:25:38+05:30"
+}
