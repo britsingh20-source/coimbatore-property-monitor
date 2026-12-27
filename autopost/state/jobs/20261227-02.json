@@ -29,7 +29,7 @@
   ],
   "music_index": 47,
   "job_id": "20261227-02",
-  "status": "preview_ready",
+  "status": "approved",
   "rendered_revision": 1,
   "rendered_at": "2026-12-27T11:25:52+05:30",
   "branch": "autopost/20261227-02",
@@ -65,5 +65,9 @@
     "volume": 1
   },
   "error": null,
-  "created_at": "2026-12-27T11:25:52+05:30"
+  "created_at": "2026-12-27T11:25:52+05:30",
+  "approved_at": "2026-12-27T05:56:38Z",
+  "approved_revision": 1,
+  "auto_approved": true,
+  "clip_r2_key": "muse-inbox/2tQE2UF-Ge4.mp4"
 }
