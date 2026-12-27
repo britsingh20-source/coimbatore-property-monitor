@@ -823,6 +823,42 @@
       "channel": "@cbepropertyprompts",
       "message_id": 106,
       "posted_at": "2026-12-27T14:02:12.296010+00:00"
+    },
+    {
+      "video_id": "CYDocDwMfcc",
+      "key": "|85lakhs|karamadaicoimbatore",
+      "area": "Karamadai",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 107,
+      "posted_at": "2026-12-27T20:47:12.700623+00:00"
+    },
+    {
+      "video_id": "7RFvLLpHDqo",
+      "key": "|170crorenegotiable|vadavallicoimbatore",
+      "area": "Vadavalli",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 108,
+      "posted_at": "2026-12-27T20:47:14.609394+00:00"
+    },
+    {
+      "video_id": "0_YA8xjkoo4",
+      "key": "|125crore|saravanampatticoimbatore",
+      "area": "Saravanampatti",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 109,
+      "posted_at": "2026-12-27T20:47:16.787248+00:00"
+    },
+    {
+      "video_id": "nAvM78FLTLM",
+      "key": "|95lakhs|idikaraicoimbatore",
+      "area": "Idigarai",
+      "source": "area_backfill",
+      "channel": "@cbepropertyprompts",
+      "message_id": 110,
+      "posted_at": "2026-12-27T20:47:18.784481+00:00"
     }
   ]
 }
