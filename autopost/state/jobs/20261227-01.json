@@ -33,7 +33,7 @@
   ],
   "music_index": 46,
   "job_id": "20261227-01",
-  "status": "approved",
+  "status": "partial",
   "rendered_revision": 1,
   "rendered_at": "2026-12-27T06:25:38+05:30",
   "branch": "autopost/20261227-01",
@@ -64,5 +64,17 @@
   "approved_at": "2026-12-27T00:56:32Z",
   "approved_revision": 1,
   "auto_approved": true,
-  "clip_r2_key": "muse-inbox/jVHEJh7zy2Q.mp4"
+  "clip_r2_key": "muse-inbox/jVHEJh7zy2Q.mp4",
+  "posted_at": "2026-12-27T07:43:33+05:30",
+  "slot": "2026-12-27 07:30",
+  "post_results": {
+    "youtube": {
+      "video_id": "cs2TUvM1Yjc",
+      "url": "https://youtube.com/shorts/cs2TUvM1Yjc"
+    }
+  },
+  "post_errors": {
+    "instagram": "Meta HTTP 400: {\"error\": {\"message\": \"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\", \"code\": 190, \"type\": \"OAuthException\", \"error_subcode\": 460, \"fbtrace_id\": \"Ax68fyaaJgy_EykYfD53bmh\"}}",
+    "instagram_story": "Meta HTTP 400: {\"error\": {\"message\": \"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\", \"code\": 190, \"type\": \"OAuthException\", \"error_subcode\": 460, \"fbtrace_id\": \"AClV6GB6cY8VIBnHjOGC1pe\"}}"
+  }
 }

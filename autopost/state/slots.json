@@ -1,12 +1,4 @@
 {
-  "2026-12-12": {
-    "ungal-veetu-pillai 07:00": "empty-queue",
-    "ungal-veetu-pillai 11:00": "empty-queue",
-    "12:30": "20261211-01",
-    "ungal-veetu-pillai 20:00": "empty-queue",
-    "19:00": "20261211-02",
-    "21:00": "20261211-03"
-  },
   "2026-12-13": {
     "ungal-veetu-pillai 07:00": "empty-queue",
     "ungal-veetu-pillai 11:00": "empty-queue",
@@ -133,5 +125,8 @@
     "ungal-veetu-pillai 20:00": "empty-queue",
     "21:00": "empty-queue"
   },
-  "2026-12-27": {}
+  "2026-12-27": {
+    "ungal-veetu-pillai 07:00": "empty-queue",
+    "07:30": "20261227-01"
+  }
 }
